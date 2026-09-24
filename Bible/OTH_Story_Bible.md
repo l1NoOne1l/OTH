@@ -1,0 +1,537 @@
+# ON THE HORIZON — Story Bible v15
+ 
+*Living reference document for the novel. Updated to reflect the completed Theo arrival, the Barren City integration chapters, the Vulpes family sequence, and Hana's entry into the Office of Anomalous Research.*
+ 
+**What changed from v14:** Eight chapters have been written or rewritten since v14 (Ch16 through Ch22). The Barren City day count has been corrected — **Theo arrives Day Six, not Day Seven**, and *Beneath the Tree* moves to **Day Twelve**. The home timeline has advanced from December 9th to **December 14th**. Major new canon: the **registry closing-over**, the **nine doors**, **Ada Fenn and the watch that came back**, the **intake discovery** (objects are pulled in while debris is pushed out), the interior of the **Office of Anomalous Research**, **Hana's conditional employment**, and **Naomi's February review**. New characters on the page: **Marisa, Clara and Junie Vulpes**, **Ost**, and **Marguerite**. **Kevin's and Naomi's narrative voices are now locked canon.** The word *load-bearing* is retired from prose.
+ 
+---
+ 
+## 0. CHAPTER MAP (current numbering — read this first)
+ 
+The numbering shifted when Theo's arrival was split and a Hana chapter was inserted between the halves. Current order:
+ 
+| # | POV / Timeline | When | Title | Status |
+|---|---|---|---|---|
+| 15 | Silas — Barren | Day Six, morning | *The Names of Things* | written (ends on Luna's radio call: *"He has a collar."*) |
+| 16 | Hana — Home | Dec 9 | *(Chapter Sixteen — Hana)* | written, merged |
+| 17 | Silas — Barren | Day Six, late morning | *The Second Collar* | written |
+| 18 | Kevin — Home | Dec 9, evening | *What I Didn't Say* | written |
+| 19 | Silas — Barren | Days Seven–Eleven | *The Fifth Chair* | written |
+| 20 | Aiden — Home | Dec 10 | *The Bad Ones* | written |
+| 21 | Silas — Barren | Day Twelve | *Beneath the Tree* | revised |
+| 22 | Hana — Home | Dec 14 | *What Came Back* | written |
+| 23 | — | — | — | **NEXT — to brainstorm** |
+ 
+**"Chapter Seventeen (disambiguated)"** in the v8 doc is the *old* Chapter Seventeen, preserved as reference. **"Chapter Fifteen (disambiguated)"** preserves the uncut original Ch15 containing the Theo material. Both are reference-only and should be deleted once their content is fully migrated.
+ 
+**Discarded:** the December 11th Kevin chapter (the diffuser/hoodie errand). Cut on the grounds that it offered nothing Kevin's POV had not already delivered in Ch18.
+ 
+---
+ 
+## I. CORE CONCEPT
+ 
+Two timelines, five hundred years apart, running in parallel after a single event splits them.
+ 
+**Silas** — a white snow fox, an Empowered (a magic user chosen by the Tree of Sovereignty), gold-tier Director Deluxe — is pulled through a reality tear in the greenhouse of Eldergrove Academy on December 3rd, 2809. He wakes up in the same physical location, five hundred years forward, in the Barren City — a ruined post-Scorch version of his home of Skyview. He is the first person known to have transited a reality tear.
+ 
+The novel alternates between Silas's life in the Barren City (where he integrates with a small survival group and works to understand the tear phenomenon) and the home timeline (where his closest friends Hana and Aiden, joined by suite-mate Kevin, investigate his disappearance and discover that the tears are a pattern, accelerating, and have happened before).
+ 
+The eventual engine of the novel is the question of whether the two timelines can ever rejoin.
+ 
+---
+ 
+## II. TIMELINE
+ 
+### Eldergrove Side (Home Timeline)
+ 
+- **December 3rd, 2809 — Late afternoon.** Silas falls asleep on the greenhouse bench. The tear occurs. Hana's passive biometric monitor of his channel goes flat at approximately 6:47 PM.
+- **December 3rd evening.** Hana reaches the greenhouse eleven minutes after the flat signal. She runs the composite four times — none converge. Calls Aiden. Aiden arrives in seven minutes. They agree to exclude the Network, plan to recruit Kevin, send Aiden to Ebon.
+- **December 3rd night.** Aiden talks to Ebon on the greenhouse terrace. Ebon reveals he believes Silas is alive but refuses to say what he knows. Tells Aiden to walk Hana home and stand at her door.
+- **December 4th.** Aiden walks to Silas's suite, recruits Kevin in Silas's bedroom. The *"we are going to find him because I have to"* line lands. Kevin sees what Aiden feels and says nothing. Aiden returns to his dorm, sits in the dark, and recognizes that he is in love with Silas. Depressive gray begins to form.
+- **December 6th.** Hana finds the pattern: the greenhouse data cycles through five reconstructions probabilistically, with flat distribution and no autocorrelation. She and Aiden visit the library terrace, the closest thin spot. They confirm the thin spot has grown from half a meter to a meter and a half in one month — an order of magnitude thinner. **Ch14 also plants the *Key*:** the implants are ears; what is needed is a hand. She labels a blank screen window with the word.
+- **December 7th.** Hana gives Kevin a key to her lab. He tells no one.
+- **December 9th — Saturday (Ch16).** Naomi Tessen visits Hana's lab through a door not on the building chart. Reveals six confirmed transits over twenty years, no recovery method, families never told. Offers Hana a position; Hana declines. Grants a one-to-two-month grace period from the misconduct office; warns that Aiden is being watched. Hana goes to Thornfield alone, breaking her promise, and reads the geometric crack at Vulpes & Daughters at full intensity. Witnesses Samuel reporting his son missing to community relations — the wrong office — and routes the family to Naomi by Director message. Returns to Aiden's dorm and tells him everything. Naomi's parting hint about the *Key*: the Office built better ears for thirty years and never tried to **reach in and hold**. *"It is not an instrument that does it. It is a hand."*
+- **December 9th, evening (Ch18).** Hana and Aiden tell Kevin in the dining hall, after insisting all three eat first. Kevin asks the question neither of them could: **what happens if you don't find him.** Hana promises that if it is ever finished she will say so out loud rather than let it become a hobby. Walking back, Kevin nearly tells Aiden what he saw on the fourth and stops. At the suite he nearly tells Marcus and stops. He apologizes to an empty room for the courtyard, and refills the lavender diffuser badly, leaving a ring on the shelf.
+- **December 10th — Sunday (Ch20).** Samuel asks for *the person who comes on Saturdays*. Aiden and Hana go to the shut bakery. Naomi has taken every fragment of the window glass. **Samuel's testimony changes the model: Theo was pulled *in* while the glass was pushed *out*.** Naomi reveals **Samuel's Director is absent from the central registry**, and that four of the six prior transits show the same absence. Naomi names her professional cost specifically. Hana does not accept, but sets a Thursday appointment. Marisa asks Aiden what he remembers of Theo; the only time the boy ever looked up, he looked at Silas.
+- **December 11th–13th.** Hana specifies the *Key* in fourteen pages, tests it on the twelfth, and holds a single greenhouse state still for **411 milliseconds** before it slips. Searches public commercial inventories for absences and finds nothing — proving the work cannot be done from outside the Network.
+- **December 14th — Thursday (Ch22).** Hana goes to the Office. Ost demonstrates the **closing-over**. Site plotting reduces forty-one events to **twenty-three addresses**, nine of which carry twenty-seven events — the **nine doors**. Number eleven Thornfield is one of them; in 2734 it was a linen-draper's and a woman named **Ada Fenn** vanished from its back room. Ost then finds Fenn's silver watch **re-entered in a pawnbroker's stock book in 2771**, thirty-seven years later and three districts west. No return record exists for Fenn herself. Naomi drives Hana to the Cormorant and makes the second offer. **Hana takes the position on conditions.**
+### Barren City Side
+ 
+*All entries are written canon. Days count from Silas's arrival. Day One ≈ December 3rd/4th home-side.*
+ 
+- **Day One — arrival (Ch8).** Wakes in the ruined greenhouse under an ordinary blue afternoon sky. Walks the ruined campus and Thornfield; feels the central-city pull and refuses it. Rook flags the shopping center. Deep mall traverse to the second-story bookstore; Lucas attacks; Void filament cuts the rebar; Silas repairs it as a peace offering. He withholds the people. The group deliberates privately among the shelves. He sleeps in the courtyard, visible. Luna brings stew and a blanket and asks only practical questions.
+- **Day Two — capabilities and the repair list (Ch10).** The briefing; *"I can do what I told you. And I can learn more. If I choose to."* Lucas's forty-two-item list, written between three and dawn during the vigil in which he was deciding whether to kill Silas. The **hearth-lattice** invented that evening. Ends on Scarlett's unanswered *"How much more."*
+- **Day Three — the supply run (Ch11).** Rook adopted permanently. The Eclipse sweep spotted incoming — seven, not six. Window drop, force crater, six inches of a coyote's pipe erased. *"Be visible, be loud, be impressive."* Evening demonstration including the Void sphere, then the confession that his Void **resonates with stressed reality** and makes tears worse.
+- **Day Four — the collar inventory and the guitar (Ch13).** Scarlett offers a choice rather than a position; Silas says *"I'm in"*; she seals it by taking food off his plate. Full Director inventory; the drone named **Rook**. Junk room reconfigured and given to Luna. Both drone maps. The archives, the Tree illustration, *"each leaf is a thought it hasn't finished yet,"* and Lucas's standing offer on the **anomaly stack**. The guitar repaired — the first thing fixed because it was nice rather than useful — and **Aiden's grandmother's song**, all four verses. Scarlett calls *"Welcome home"* up the stairs.
+- **Day Five.** Unwritten. Available.
+- **Day Five night / Day Six — the rooftop (Ch15).** Silas cannot sleep and goes up. Luna performs her ritual of saying things out loud to nobody; tonight's subject is how fast his trust opened. He describes Skyview alive, then Kevin, Marcus, Dex, Hana — and then **Aiden, and does not stop.** Luna counts the minutes and names it: **"What you are experiencing is love."** He denies it in single lines and cracks: *"Oh."* Naming does not start a clock; it stops the lying. She grants him standing roof access. Sanctioned time skip to the next morning. At **11:12** Luna radios: a boy at the Lighthouse, **and he has a collar.**
+- **Day Six, late morning — Theo arrives (Ch17).** Twelve minutes of preparation; Scarlett allocates. Silas moves his chair so the gold stays dull. Luna brings Theo in behind her arm. The truth delivered in order — five hundred years, the Scorch, *I don't know* about his parents. Silas says Theo's name before it is given, which detonates the recognition: *"You're the one who's on the wall in the tram station."* Theo's account, with **Lucas writing it down**; the square-cornered crack; the collar off the hook because steam swells the leather. Theo holds his father's collar for four hours. Silas and Lucas privately conclude the pattern is **propagating**, and neither says Hana's name aloud. Theo will not put the collar down until bedtime, when he asks Silas to put it *somewhere it cannot be lost*; Silas puts it in **Director storage**. Luna's vigil: the door left open a hand's width, the name practiced into the dark. Scarlett's three points, ending with the way home becoming the household's work rather than Silas's grief.
+- **Days Seven–Eleven — integration (Ch19).** Theo wakes at 5:30 with nowhere to put it. Luna teaches him to cook by asking him for something rather than offering him something, and cuts down an apron badly, in nine minutes, with the wrong thread. Silas realizes at the boarded east window that the pull is **not ambient but specific**. Scarlett chalks a seventh word on the board: **WAY BACK — four hours a day**, and states the reason out loud once, deliberately while Theo is upstairs. Lucas opens the anomaly stack; **Theo's sorting insight** (the long reports are the ones with a person in them) earns him a dragged-over work chair. Silas fabricates Lucas's carry-strap (reserve 63→61) and then, on Luna's advice, **a fifth chair** (61→52). Theo does not sit in it that night. The **holding-hand** is offered by Silas on the second morning, refused, then initiated by Theo at midnight when his father's collar goes back into storage. On the fifth night Theo sits down mid-argument, to point at a line in a file, and does not notice he has done it.
+- **Day Twelve — Beneath the Tree (Ch21).** Theo asks **"Can I come"** at the table and is refused with one real reason; Silas promises never to make him ask twice. Theo gives the **holding-hand in public** for the first time. Luna sees them off at the door and takes the roof from four. The civic square; the Tree dead upright; **the last living leaf** at the base. Lucas's grief at the painting-versus-the-thing. Vance and three enforcers; the leaf amplifies Silas's shield to Advanced grade; Vance withdraws and returns one step to deliver a warning — **Voidheart counts, two spikes in twelve days, assume she is a week behind and closing.** Afterward Silas's legs give out and he cannot stand for eleven minutes; Lucas answers Scarlett's radio for him twice. **On the walk home the pull stops entirely.** Lucas asks the exact question — *is it resting or is it spent* — and Silas cannot answer. Luna is the figure on the parapet who raises one flat hand. At the door, before Silas speaks, Theo says **"You're not facing it."**
+### RECOGNITION — CANON STATE (unchanged from v14, still governing)
+ 
+- Silas's recognition happened **on the roof, Day Five night**, named by Luna. It is **recognition, not resolution.**
+- Luna **declines to interpret Aiden's side**. That question stays open.
+- Only **Luna and Silas** know. Home-side, Aiden knows his own feelings (Ch12), Hana has seen them and chosen not to name them (Ch14), and **Kevin has seen them and chosen not to name them** (Ch4 recruitment, reaffirmed Ch18). None of them knows what the others know.
+- **As of Ch21 the Aiden thread is past re-planting.** Silas has already said it out loud; the work is consequence, not seeding. Ch21's closing beat is deliberately brief for that reason.
+### THE INTERIORITY COLLAPSE — STYLE PRECEDENT (Ch15)
+ 
+Available for reuse at comparable emotional peaks: Silas's dense narration **collapses progressively into isolated single lines** as a scene closes on a feeling, and does not recover until later, in a different location, changed. Luna's *dialogue* stays long during the collapse; it is Silas's narration that breaks.
+ 
+---
+ 
+## III. MAIN CHARACTERS
+ 
+### Silas
+ 
+- **Species:** White snow fox. The contrast against most others he meets matters visually.
+- **Age:** 21. Third-year at Eldergrove Academy.
+- **Designation:** Empowered, gold-tier, Director Deluxe. One of seven gold-tier Empowered alive in 2809.
+- **Magic:** Standard (warm white shield, levitation, repair), force (kinetic blasts and shaped force), Void (dark category, unravels matter, hardest to master). Specializes in combinations, especially the *breach punch*.
+- **Repair magic:** His easiest and gentlest. Surfaces an object's molecular memory. Cannot improve, only restore. Cannot clean. Cannot work on living tissue.
+- **Voice (POV):** Observational, sensory, slightly more interior than active. Long continuous sentences. Notes texture — light, temperature, smell, sound. Does NOT flag his own narration with analytical meta-statements. Thinks in events and people.
+- **Personal context:** His grandmother played guitar and taught him a little, badly, by moving his fingers on the strings. His parents are alive in 2809 but distant. He has carried the weight of the gold collar since he was sixteen.
+- **Current arc:** Recognition complete and named. Integrated as a full member of the household. **As of Ch21 the way home is no longer his private grief — Scarlett has made it the household's work.** He has still never said out loud in the hotel that he intends to leave.
+- **Established Barren City habits:** double-taps the tag on waking; watches the **fabrication reserve** and spends it deliberately; **faces east-northeast toward the pull without noticing he is doing it** — at the board, at the table, indoors; plays the guitar in the wooden chair by the door after dinner. Standing roof access.
+- **NEW (Ch21):** **The pull has gone silent.** He keeps reaching for it the way a tongue goes to a gap. He does not know whether the leaf is resting or spent. Theo noticed before he could say it.
+- **NEW (Ch19/21):** Fabrication reserve at **52%** and falling. He has started noticing that it will feel like a lot every time, right up until it does not.
+### Hana Vega
+ 
+- **Species:** Hyena. Cybernetic gunmetal implants for eyes. Compact, athletic, hair cropped to her skull.
+- **Age:** 21. Third-year, Practical Innovation track.
+- **Skills:** Reads biometric signals, magical signatures, energy gradients, residue maps in real-time overlay. Quarter (passive), half, or full intensity. Full produces a six-to-ten-hour headache. Private database, unmonitored basement lab, sensors she disabled in October.
+- **Voice (POV):** Clipped, analytical, then cracking under pressure. Logs things. Itemizes. Numbered decomposition is her native form. **Calibration note (Ch22 revision):** the *"I want to be precise about X because Y"* construction is hers, but it is **capped at two uses per chapter** — it was over-used to seven in the Ch22 first draft and turned scenes into filed reports. Anchor her in physical sensation first, analysis second.
+- **Care language:** *Catches things before they land.* Has spent four years building a language of catching-things for the people she loves. **Naomi has now named this to her face as a flaw that will eventually cost her Aiden.** Hana did not argue.
+- **The *Key*:** her implants can only sample; what is needed is a **spell** that selects one state and holds it coherent long enough to be read, opened, or answered. *"The implants were ears. What I was describing was a hand."* **Status as of Dec 12: she can close the hand for 411 milliseconds.** The failure is instructive, not humiliating — the hand closes and reopens because there is nothing on the other side to brace against. She needs three minutes.
+- **NEW — employment (Ch22):** **Research Associate, Grade II, seconded** to the Office of Anomalous Research, accepted December 14th **on four conditions**:
+  1. **The *Key* stays hers** — in writing, before the review. Cost named by Naomi: an unowned specification cannot be defended, and she will be a private citizen with a dangerous idea and no institution behind her.
+  2. **Aiden off the wellness pipeline** — *refused as impossible*; replaced by disclosure (see Aiden).
+  3. **She may keep telling Aiden and Kevin** — granted, with a hard boundary: **findings yes, addresses never.**
+  4. **The six families told** — *refused*, and replaced by Naomi's February plan (see Naomi). Hana's counter-condition: do it, don't intend to, or she publishes from outside without warning.
+### Aiden
+ 
+- **Species:** Border collie. **Age:** 21. Third-year, workshop track.
+- **Established texture:** Warm, associative, sensory, more physical than analytical. Notices smells, the weight of doors, the temperature of rooms. Walks beside people. Holds doors. Brings croissants.
+- **Voice (POV):** Long associative sentences that interrupt themselves. Mid-paragraph memory tangents. *"I want to be careful about how I describe…"* IS his — but his pauses are **emotional, not analytical.**
+- **Aiden's grandmother:** Crossed an ocean during a population exodus. Taught him the song he sang to Silas once on a balcony. Said the trees were "friendliest at dusk." **Her photograph — nineteen, on a dock, coat over her arm, squinting — sits on his dorm shelf and he looks at it every morning.**
+- **The Box on the High Shelf:** his metaphor for unacknowledged feelings. The box fell in his Ch12 breakdown.
+- **Romance seeding (standing rule):** subtle, intermittent, deniable tells from Ch1 forward; Silas observes and misattributes. Not every chapter. **This is now retrospective only — do not plant new tells.**
+- **Current arc:** In love, confessed only to himself. Grieving and gray. **Ch20 gave him a function again** — Samuel asked for *the person who comes on Saturdays* — and then took something from him: asked what he remembered of Theo, he discovered he had never looked either, and the one memory he had ended in the fact that the boy looked up for Silas.
+- **NEW — the pipeline mechanics (Ch22).** Naomi cannot remove him. The flag de-escalates on published, dull criteria: *sustained engagement with routine obligations, stable social contact, no unexplained absences.* **Second review threshold: second week of January.** If he attends workshops, eats with people, sleeps in his own bed and goes nowhere his file cannot account for, he drops a tier. **One visit to a thin spot and he does not.** Naomi's instruction to Hana was to **tell him**, not manage him.
+### Kevin
+ 
+- **Species:** Goat, with upward-curving horns. **Age:** 21. Third-year. Suite-mate with Marcus and Dex.
+- **History with Silas:** Said *"you take up so much space"* in the central courtyard two months pre-tear. Has been quietly orbiting him since.
+- **VOICE (POV) — LOCKED CANON as of Ch18.** Kevin must not sound like Hana. Specifically:
+  - **Hedges constantly** — *"I think," "probably," "or something," "I couldn't have told you."* Hana never hedges; Kevin always does.
+  - **Contractions throughout.** Hana writes in full forms; Kevin does not.
+  - **Observes environment spatially and physically** — chairs that don't fit his shoulders, doorways, how much room he takes up, where his hands are. He notices rooms, not data.
+  - **Never itemizes.** No numbered decomposition, no *"the first piece / the second piece."*
+  - **Refuses to narrate his own pain** — *"I'm not going to lay out every sentence of it… writing it down in order feels like I'd be organizing it, and it wasn't organized when it landed on me."*
+  - **BANNED for Kevin:** *"I want to be specific/clear/careful/precise,"* *"for the record,"* *"I logged."* The self-deprecating *"I'd like to say X — actually Y"* is fine and is his.
+- **Current arc:** Recruited Dec 4. Given a lab key Dec 7 and told no one. Told the whole truth Dec 9. Asked the question nobody else could. **Carries two unsaid things:** what Aiden feels, and everything about Silas that Marcus and Dex don't know. He has now nearly said each of them once and stopped.
+### Scarlett
+ 
+- **Species:** Cheetah. Tall, narrow at the shoulders. **Age:** Late twenties. Group leader for at least four years.
+- **Texture:** Tactical, controlled, professional. Speaks plainly without warmth, then reveals warmth through small gestures. **She does not discuss; she allocates.** A number, and four people become a mechanism.
+- **The board:** a slate behind the worktable with the day's allocations in chalk. Six standing categories — watch, water, food, repair, route, OTHER. **Ch19 added a seventh: WAY BACK, four hours a day.**
+- **Recent reveal:** Thinks of Luna as her younger sister. Window-watching when Luna is on a long route is "what my body does on its own."
+- **Relationship with Silas:** Accepted him Day Four as a choice rather than a position. Cancelled his watch and called *"Welcome home."* **Ch17: she made Theo a member of the household at 11:25 on the morning he arrived — "not a guest, not a case" — and made Lucas say it as a sentence.** **Ch19: she took the way home off Silas as a private grief and made it the household's work**, stating the reason aloud once, deliberately while Theo was upstairs, and forbidding anyone to tell him he is the reason.
+- **Physical tic:** she turns a cup a quarter turn instead of taking a breath. **This tic belongs to Scarlett and must never be given to Naomi** (it was, in the Ch22 first draft, and was removed).
+### Luna
+ 
+- **Species:** Hyena. Younger than Scarlett. Compact, restless, athletic.
+- **The roof ritual:** when something will not settle she climbs up at night and **says it out loud to nobody**, because *"inside your head everything sounds true — it is a very agreeable room."* Scarlett and Lucas know and never come up. She keeps the hinges oiled. Silas has standing permission.
+- **Distance as her dialect:** four feet on Silas's first night; the width of a person at the lobby fire; an arm's length uninvited on the roof; shoulder to shoulder by the end. **Four feet from Theo on his first afternoon, closing to three and a half without comment.** Track her distances deliberately.
+- **Her method:** she does a thing that takes real attention and then **knocks the value off it on the way out** so the other person does not have to carry the debt. The plate of food in the courtyard; the apron cut down in nine minutes with the wrong thread and *"do not thank me, I did it badly."*
+- **NEW (Ch17):** **The vigil.** She sleeps on a bedroll between Theo and the door, leaves the door open a hand's width, and teaches him to say her name into the dark and have it said back. Her stated reason is that she sleeps badly alone and he is doing *her* the favor — *"about forty percent true."*
+- **NEW (Ch19):** She diagnoses the fifth chair. Theo is not standing at the counter because he doesn't want to sit; he's standing there because **nobody built him a seat**, and a thirteen-year-old cannot pull up a chair uninvited.
+- **What she does with people:** she names things so they stop being nameless — landmarks, the drone, another person's feeling.
+- **Relationship with Silas:** companion, explicitly not romantic. The only person in either century who knows what he feels about Aiden.
+- **Texture:** Kinetic, restless, the small private pleased-smile at the corner of her mouth. Getting incrementally better at cooking — a private project nobody comments on.
+### Lucas
+ 
+- **Species:** Wolf. Lean, gray-black fur. **Age:** Late twenties.
+- **Texture:** Chatty, restless, fascinated. Rapid-fire questions about material memory, structures, archives. His processing goes external in safety. **His tell is his ears going flat** — seen twice: over the unopened anomaly stack, and when Theo said *square corners.*
+- **Tree thread:** Loved a hand-painted illustration of the Tree as a child in the bunker. Has now seen the Tree itself. *"The leaves were thinking."*
+- **Carries:** the repaired rebar, now in a **carry-strap Silas fabricated for him** on Day Ten so he would stop losing a hand to it. He wore it indoors and while eating on the first day.
+- **The lists:** forty-two broken things (Day Two); the make-what's-gone list (Day Four); **the anomaly stack, opened at last in Ch19.**
+- **NEW (Ch17):** He explains himself to Theo before writing anything down — *"I am not writing you down. I am writing down what the world did."*
+- **NEW (Ch19):** He gives Theo the archive work, as promised, and when Theo produces the sorting insight he drags a chair around to the worktable — a **work chair, not a table chair**, which matters.
+### Theo Vulpes
+ 
+- **Species:** Orange fox kit (normal orange, not snow). Visual contrast with Silas is deliberate.
+- **Age:** 13. Seventh-year at Eldergrove Secondary. Was to sit the Academy entrance in the spring; his mother bought the paperwork folder in August.
+- **Family:** Son of **Samuel** and **Marisa** Vulpes. Two older sisters: **Clara** (19, technical college) and **Junie** (16, weekend counter).
+- **Background:** Watched Silas pass the bakery every Saturday for years. Knew he was the Elected because his father pointed once and his mother told him not to.
+- **The transit:** **Day Six, approximately 7:00 AM.** Grabbed his father's standard-tier Director off the hook on instinct — the collar was off because oven steam swells the leather — and was **pulled in** through the window's geometric crack while the glass was pushed out.
+- **His own Director:** Standard tier, awake, NO NETWORK PRESENT.
+- **Current state:** Wakes at 5:30. Cooks breakfast for the group. Borrowing habits from each of the four adults. **Has sat at the big table since the fifth night** (Day Eleven) — he ate standing at the counter for five days first. Sorts archive material by thickness, having worked out that the long reports are the ones with a person in them.
+- **The Odyssey:** his favorite text. *"He gets home."*
+- **Father's collar:** **in Silas's Director digital storage**, not on a shelf. Retrievable on request at any hour, including the middle of the night, which Theo has done once. **If Silas dies the storage opens to the group and Scarlett gets it out** — a promise Silas made in a doorway and has not regretted.
+- **NEW (Ch21):** Asked **"Can I come"** at the table, was refused with one reason, and was promised he will never have to ask twice. Noticed before anyone that Silas came home **not facing east.**
+### Samuel Vulpes
+ 
+- **Species:** Fox (regular orange, like Theo). **Age:** Late forties.
+- **Profession:** Owner of Vulpes & Daughters, Thornfield. The bakery Aiden bought croissants from every Saturday for three years. **The family has held the lease eighty-one years; Marisa's father is buried on the money from that shop.**
+- **Collar:** Standard tier, name in plain white lettering. **Issued 2787. Absent from the central registry.**
+- **As of Ch20:** Aged visibly in eight days. Has told the story six times. **His testimony is the single most valuable piece of evidence in the home timeline:** Theo was *going backwards* — feet still travelling toward his father, the rest of him pulled to the window — *"like the water going out."* The glass went out; the boy went in.
+- **What he does not know:** that number eleven Thornfield is one of the nine doors, or that a woman vanished from that address in 2734. Naomi is withholding it deliberately (see Naomi).
+### Marisa Vulpes — NEW
+ 
+- Theo's mother. Smaller than Samuel, moves faster. Carries a tea towel she isn't using.
+- Knows Aiden's order and that he is the only customer who ever asked what the door wedge was for.
+- **Her practice since the transit:** she asks everyone who was in the shop what they saw of her son, because she was working every morning and *"you don't look at your own child when you're working."* She has four mornings out of six years. **The people who weren't working looked.**
+- Puts a hand flat on an arm instead of speaking when something has cost the other person too much.
+### Clara Vulpes — NEW
+ 
+- Eldest, 19, technical college across the river. Deliberately near-silent on the page. **Closes her eyes every time someone says Theo's name.** Available for development.
+### Junie Vulpes — NEW
+ 
+- 16, works the counter weekends, has taken Aiden's order since she was thirteen and never once got it wrong. **Baked a batch badly because she couldn't sit down any longer** — cold oven, rushed proof, heavy. Samuel gave them to Aiden because the shop was shut and he had nothing else to give anybody.
+### Vance
+ 
+- **Species:** Jackal. Tall, narrow-shouldered, dark sand fur.
+- **Role:** Senior officer of the Eclipse Order, reporting directly to Lady Voidheart. First encountered in person on **Day Twelve**.
+- **Texture:** Polite, professional, accurate, measured. Cold but not cruel. Apologized for the courtyard rebar. Has read Silas's file. Withdraws when the risk calculation changes.
+- **Status:** Withdrew from the Tree encounter, then **came back one step** — the only unrehearsed thing he did — to deliver a warning: **Voidheart counts. Two spikes in twelve days, from two different districts. Assume she is a week behind you and closing.** He did not confirm knowledge of Theo; that remains the author's card.
+### Naomi Tessen
+ 
+- **Species:** Fennec. Small, narrow-shouldered. **Age:** 53.
+- **Role:** Director of the Office of Anomalous Research. Twenty years on the phenomenon.
+- **VOICE — LOCKED CANON as of Ch22.** She must not sound like Hana. Specifically:
+  - **A director, not a researcher.** She manages people and outcomes. She hands every number to Ost and **never enumerates**.
+  - **Contractions throughout.** Short sentences. Sentence fragments. Instructions rather than explanations.
+  - **She talks in people, not data** — Marguerite who lost a nephew in 2798, Delia who owns the Fell Street laundry, Trin behind the bar, Adelia Frost who does not exist.
+  - **Gallows humor.** Nine weeks without leaving the office once, then crying on a corner about a rebuilt interchange.
+  - **Her tic is her ears** — held absolutely level as a discipline; when something lands, one moves. **She does not turn a cup; that is Scarlett's.**
+  - She **sits inside a silence** without filling it, and knows it is the most persuasive thing about her.
+- **Her stated mandate:** observation and analysis, not search-and-recovery. **The policy of not telling families was hers personally**, held for twenty years against the advice of her own researchers.
+- **NEW — the review (Ch20/22).** Opened Saturday December 9th over disclosure to Samuel. **Scope widened Tuesday the 12th** to directorial judgment across the current term. Sits **February, possibly March.** Likely outcome three in four: directorship retained with a supervision requirement. One in four: moved sideways into policy. She will be found to have run site instrumentation eleven percent over budget for four years, signed off a sensor variance in 2806, and twice declined to refer an anomaly upward.
+- **NEW — the February plan (her counter to Hana's fourth condition).** She will **enter the six files, the Fenn file, and Ost's reconciliation work into the review record**, state on the minute that the disclosure policy was hers and was wrong, and **decline the closed session** — a right she may use once in a term and has never used. Either the policy is found sound, and a Ministry observer heard the whole of it and let it stand (a document someone will use later), or it is found unsound and dies at the finding, with the families contacted by an **instructed** office. She is explicit that this is not nobility: she was going to arrive at February in trouble regardless, and Hana has given her something to spend it on.
+- **Why she has not told Samuel about the 2734 event:** if he learns the address is a door, he sells an eighty-one-year lease inside a month and spends his life knowing he sold the shop his son vanished from — or he keeps it and never sleeps again. She will tell him when she can say *the address is a door and here is what we are doing about it.* Ost gave her the second half of that sentence on the 14th.
+- **What she does NOT know:** the leaf. The Barren City as the destination. Anything about Silas's survival.
+### Lady Voidheart
+ 
+- **Species:** Tiger. **Role:** Antagonist, based in the central towers, leader of the Eclipse Order.
+- **Tree status:** **Blessed** — a plain leaf, a limited portion, *"enough magic to be told I had it, and never enough to matter."*
+- **The loss:** her **partner**, taken by a reality tear roughly four years ago, after release from the bunkers. They survived the end of the world underground together and one ordinary afternoon the air opened and closed and there was nothing to bury.
+- **Ascension:** she and her partner were **students, not creators,** of the ancient method. After the loss she **killed people for their Directors** and spent the collars on repeated failed attempts before the one that held. She states this plainly; the delivery is the horror.
+- **Her collar:** a Standard collar spiraled blue-and-gold. **The gold is glittering and textured, like the actual leaf** — unmistakably not the static flat gold of a Deluxe. She was never Elected and never Empowered; she forced it, and the collar kept the receipt.
+- **What she wants, in order:** to reach the partner the tear took; to stop the tears taking anyone else; to contain Silas, whose living Void she has correctly identified as a tear accelerant. **She is tragically correct**, which is the engine: she is the home timeline's grief five hundred years and one ruined heart later.
+- **The ask:** to use Silas as the living instrument to open a tear on command. When he refuses she turns to forcible containment in the same courteous register.
+- **NEW as of Ch21:** She is **counting**. Two energy spikes in twelve days from two districts. Vance's parting message establishes she is roughly a week behind and closing.
+---
+ 
+## IV. SUPPORTING CHARACTERS
+ 
+### Ost — NEW
+ 
+- **Species:** Badger. **Age:** 65, three years from retirement.
+- **Role:** Thirty-one years on the **Director registry** at the Office of Anomalous Research.
+- **Texture:** Two pairs of reading glasses simultaneously, sometimes three. **Cleans his lower glasses on his sleeve instead of pausing.** Flat, unjudging statements of fact — told Hana her implants were *"an appalling thing to do to a person and I expect it was your own idea."* Falls asleep in his chair and is instantly awake. **Walks differently when carrying something he does not want to drop.**
+- **His insight — the method:** you cannot search for an absence. You can only search for **the place where a clerk noticed one, could not explain it, and wrote *clerical* in the margin.** Nobody had ever looked at reconciliation discrepancies because they are the least interesting documents in a city.
+- **His warning:** *"Do not name it before you have measured it. Once a thing has a name people stop looking at it."*
+- **His arc:** thirty-one years describing a thing that had already finished happening. On December 14th, for the first time, he was given a different job: looking for something that might come **back**.
+### Marguerite — NEW
+ 
+- Researcher at the Office, about seventy, works estate inventories under a magnifier on an arm with a steel ruler. **Lost a nephew in 2798 — the prosthetic hand.** Asked to be assigned to estate inventories and was told no twice before Naomi gave in. Eleven years on it. **Two of the six families have relatives working in that room.**
+### Ada Fenn — NEW (historical)
+ 
+- 31 years old. Vanished in **2734** from the back room of a linen-draper's at **number eleven Thornfield pedestrian street** — the address that is now Vulpes & Daughters. The Office did not exist. Nobody investigated. Her file is four pages and three of them are a coroner refusing an inquest.
+- **Her silver watch** (maker Aubrey & Wills, serial 714022, inscribed) was recorded *not found* in her estate inventory, and closed over in the maker's schedule and the guild assay register, with a *clerical* reconciliation note in 2735.
+- **In 2771 the same serial re-enters the record** — Ellory and Son, pawnbrokers, Wick Street, three districts west — with an assay stamp and a guild re-registration in 2772.
+- **There is no return record for Ada Fenn** in any registry after 2734: no re-registration, no probate reversal, no marriage, lease, license, or death. Ost refuses to let the record pretend it can distinguish between *she never came back*, *she came back and could not be registered*, and *she came back and lived under another name in a city that had buried her.*
+### Professor Ebon
+ 
+- Void specialist at Eldergrove. Told Aiden on December 3rd: *"He is alive in a place the Network does not have access to."* Refused to say what he knew. **Has not appeared since.** His hint that the Network had done this before was confirmed by Naomi. **Still the least-developed open thread.**
+### Marcus and Dex
+ 
+- Silas's suite-mates with Kevin. **Marcus:** easygoing, makes the coffee, does the dishes that aren't his without ever mentioning it, shrugs at most things. **Dex:** usually on his Director, less engaged.
+- **Both still unaware as of December 14th.** The cover story has been *busy this week.*
+- **NEW (Ch18):** Marcus has poured a **second mug** every morning for a person who does not come and drink it, and puts it back in the pot. He set the observation down in front of Kevin in the mildest possible words — *"you've been a different quiet for about a week"* — and then went back to the dishes so it could be picked up or not. **He knows something. He has no facts. He is not asking.**
+### Elara Voss
+ 
+- Network official who tried to recruit Silas via the Outreach Program before the tear. Hana logged a data-burst pattern suggesting live observation from elsewhere. Has not appeared since; the surveillance she represented is now formally confirmed.
+---
+ 
+## V. WORLDBUILDING — ESTABLISHED CANON
+ 
+### The Tree of Sovereignty
+ 
+- A massive silver-barked tree at the center of Skyview's civic square. In life the canopy functioned as **a single slow mind** — each leaf a thought of the same mind, continuously, for over a thousand years. The Tree "saw" people who stood under it, not personally but as warm presences in its awareness.
+- **The Season of Choosing:** leaves drifted down to touch the back of a hand. A **normal leaf** made the person **Blessed** — real but limited magic. A **gold leaf struck mid-descent by the Empowering Light Ray** made the person **Empowered** — effectively unlimited. Most Seasons produced Blessed in numbers and Empowered almost never.
+- **The Tree's choosing is entirely separate from the Network's systems.** Nothing about being Blessed or Empowered appears on a collar or affects Network standing.
+- The Tree died approximately one year after the Scorch when its ecosystem failed. No new Blessed or Empowered since.
+- **In 2809 the Tree is alive** and holds everything it has ever stood over. Hana's September calibration on the south walkway bench found the fabric **warm** where two people had sat and a hand had been laid on a hand — the Tree had been *present* to it and is holding it still. **This is the origin of the *Key*:** she is trying to build a hand that will do once, on purpose, into a torn room, what a living presence does without trying, always, over a whole city. **Never write the Tree as dead in a home-timeline chapter.**
+- **In the Barren City:** standing in the ruined civic square, bark gray-black, branches stripped, trunk cracked vertically up the east face. It died upright.
+- **The Last Leaf:** a single dark green leaf about the size of a thumb, alive at the base under collapsed wall debris. It awakened to Silas's arrival because his Void is the lineage the Tree gave him.
+### The Leaf's Established Functions
+ 
+- **Calls:** a small, steady, patient pull. Felt at any distance in the city. **Correction (Ch19): the pull is not large, it is *specific*** — it reaches him because it has his name on it, not because it is strong. It is about the size of a single leaf.
+- **Senses:** aware of Silas's Void specifically. Brightens at proximity, then settles.
+- **Remembers:** atmospherically, not narratively. On contact it opened into a wash of what it had been to be one leaf of the canopy — the slow vast awareness, the warmth of sun, and the *seeing* of people who had stood at the trunk, **including the day Aiden put his hand on top of Silas's on the south walkway bench in early September.**
+- **Amplifies (with cost):** raised Silas's shield to Advanced grade during the Vance encounter and thickened the Void in his palm. **The cost is now established and is not only the leaf's.** After the encounter Silas's legs gave out, he sat down hard, and his hands shook for eleven minutes; he could not stand and Lucas answered the radio for him twice.
+- **NEW — the silence (Ch21).** **On the walk home the pull stopped.** Not quieted — stopped. Silas keeps reaching for it like a tongue going to a gap. Lucas's question is the open one: *is it resting or is it spent?* Neither of them can tell, and Silas does not know whether he satisfied the thing or used it up.
+### Functions NOT Yet Established
+ 
+Reserved and not to appear in prose until deployed: *Teaches, Echoes, Chooses, Transmits, Refuses, Anchors.* None should be invented without a brainstorming pass.
+ 
+### The Director Collar
+ 
+- **The sole device.** No phones, handhelds, tablets, secondary units, or "scrolls." Every call, message, purchase, stored object, feed and readout runs through the collar. (Sanctioned exception: Hana's cybernetic eye implants.)
+- **Physical form:** a collar with a circular name tag. **Interface:** double-tap the tag; holographic screens project into the air. The collar never leaves the neck in normal use.
+- **Activated form:** blue ring = Standard. **Gold = Deluxe.** Deluxe gold is **static, flat, uniform — no texture, no movement.**
+- **The Elected:** a Network decision about a device, completely independent of the Tree's choosing. Silas is both, separately.
+- **Residential integration package:** purchasable by anyone, gatekept only by price. Not an Elected perk, not magical.
+- **In the Barren City:** local features work — **storage, fabrication, Rook, spatial reconfiguration.** Network features are dead. NO NETWORK PRESENT renders as **small red text at the top of the pane** (working canon).
+- **Rook:** the drone's name (Luna's rule that anything which works for the household gets one; Silas took two days and delivered it with a chess joke). Plate-sized, four near-silent rotors, half-mile radius. **Reports only to Silas's collar** — therefore **Scarlett cannot operate it.** When Silas is in the field he **anchors a projected feed pane over the worktable before leaving**, and she runs the operation from that. Use this mechanism; do not write her controlling it directly.
+- **The fabrication reserve:** a finite internal store that **cannot be refilled without the Network.** Tracked as a percentage; only goes down. **63% Day Four → 61% after Lucas's carry-strap → 52% after Theo's chair.** Limited to small, simple, plain objects. No food, nothing complex, nothing large.
+- **Spatial reconfiguration:** requires an enclosed space with the door shut. Maps and redistributes all matter in the volume — nothing added, nothing removed, cannot clean.
+- **Binding:** a Director binds to its holder and stays live until the holder dies.
+- **Damage states:** a **spent collar** (drained as Ascension fuel) burns out permanently — blue gone dead gray, ring dark, tag scratched blank. **The Ascended spiral** discolors the caster's own collar into blue and gold wound together, and **the gold is glittering and textured like the leaf**, not flat like a Deluxe. One is a grant; the other is a scar.
+- **Samuel's collar (SAMUEL, plain white lettering):** **in Silas's digital storage**, not on a shelf. Comes out exactly as it went in, crease and all. Theo may ask for it at any hour. **If Silas dies the storage opens to the group.** *(Superseded v14's shelf placement.)*
+- **Undercover Network vehicles — NEW (Ch22).** The city traffic grid is Network-maintained, so anything the Network drives is legible to any office that cares to look. The Office of Anomalous Research runs **six** ordinary-looking mid-range lease cars (previously three) that present to the grid as civilian leases held by a shell in the fourth district. Naomi maintains the fictitious lease-holder **Adelia Frost** personally. Precedent: the unmarked autonomous vehicle the Network containment team arrived in after Building C.
+### Magic System
+ 
+- **Who has magic:** the Tree's chosen. **Blessed** (normal leaf): real but limited. **Empowered** (gold leaf struck by the Ray): effectively unlimited. With the Tree dead, no new chosen can be made.
+- **Eldergrove's spell classification:** *Standard* (levitation, shape manipulation, flight); *Advanced* (force, teleportation, shield); *Dark* (time manipulation, hallucinations, mental control, invisibility); *Near-Impossible* (**Void**, **Sunbeam**, **Ascension**, **Glitch**).
+- **Ascension (Near-Impossible):** an ancient method older than the Academy, the Network and the Directors, written by the earliest Empowered. It forcibly upgrades a person to Empowered-equivalent power. **Cast by spending other people's Directors** — and because a binding releases only on death, gathering fuel means killing for it. Every attempt burns out every collar spent. Voidheart is the only known Ascended.
+- **Magic is described by feel, not mechanics.** Repair *surfaces molecular memory.* Void *is cold.* Force *is loud.*
+- **The Tree was the giver. The person is the battery.** A person's inner state shows in their magic — Aiden's grief runs his loop visibly low.
+- **Spell creation** is Eldergrove's core culture; the Exhibition is the annual showcase. **Four hundred years of invention went to exhibitions, combat and convenience, and never once to reaching into a space that will not resolve** — which is why the *Key* does not exist.
+- **The hearth-lattice:** Silas's first Barren City invention (Day Two). A woven lattice of the warm category over the fire pit that spreads heat sideways instead of losing it upward. Threads described as *closer to decisions* than filaments. Persists unattended for days.
+### The Reality Tears — SUBSTANTIALLY UPDATED
+ 
+- **Phenomenon:** thin spots in the magical fabric that grow over time. When one exceeds load it tears and a person (plus anything they are touching) is moved through.
+- **Direction:** Silas and Theo both went forward five hundred years.
+- **The geometric crack pattern:** the signature. Angular, ninety-degree turns, drawn-with-a-ruler quality.
+- **The pattern in the noise:** composite scans of a transit room do not converge. They cycle through **five distinct reconstructions** probabilistically, flat distribution, no autocorrelation.
+- **NEW — the intake (Ch20).** Samuel's testimony overturns the model. **The debris is pushed out; the person is pulled in.** The glass fell toward the street while Theo went backwards toward the window with his feet still travelling the other way — *"like the water going out."* A hole does not pull. **What Hana had been modelling as a hole is an intake**, and a thing that spends energy moving something in a direction implies **a destination**. This is the first physical evidence of a far side.
+- **NEW — the closing-over (Ch20/22).** Every object that goes through with a person **vanishes from the registry that should hold it** — and not as a deletion. **There is no gap.** The Director registry's continuous numbering runs unbroken; the manufacturing schedule lists one more unit than the registry does, with a *clerical* reconciliation note. **The world does not forget the object; the world rearranges very slightly so that there was never anywhere for the object to have been.** Confirmed six for six.
+- **NEW — the nine doors (Ch22).** Forty-one events with usable addresses resolve to **twenty-three addresses**; **nine addresses carry twenty-seven of the forty-one.** Thirty-nine thin spots is the *weather*; the nine are the *doors*. Worst is a **laundry on Fell Street — four events in ninety years.** Number eleven Thornfield is one of the nine.
+- **NEW — the return (Ch22).** **Ada Fenn's watch went out of the record in 2734 and came back into it in 2771** — thirty-seven years later, three districts west, with an assay stamp and a guild re-registration. **Back is a direction.** Open questions: whether thirty-seven years is a property of the channel or of one event; whether the displacement is a rule or an accident; whether the watch is *what came back* or only *the part the world could find room for*; and whether Ada Fenn came back at all.
+- **Acceleration:** the Office projected three-to-six-month intervals. Theo's transit was six days after Silas's. The projection is not merely wrong, it has aged catastrophically.
+### The Scorch (3301)
+ 
+A massive solar wave, larger than a normal flare. The Network tracked it for over a year and built underground bunkers. **Over two years underground.** When the doors opened the surface was as it is. The Tree died about a year later. **Bunker archives** were curated and partially propagandistic; the raw municipal records survived in basements like the one Lucas found three years ago.
+ 
+### The Office of Anomalous Research — SUBSTANTIALLY EXPANDED
+ 
+- **Location:** an eleven-story pale-stone building on **Aldermarch**, four blocks east of the core interchange. **A bank occupies the ground floor.** The brass plate lists four occupants, one of which is "the Office of Interdepartmental Review" — a name built so the eye slides off it.
+- **Access:** the lobby is beige, smells of floor polish and burnt coffee, and has an overwatered fig. A **marmot of about sixty in a gray cardigan** does crosswords at the desk and says *"there's nobody by that name in this building"* several thousand times. The password is **"Marrow."** He then verifies the visitor with a flat black pad — thumb in the recess, both eyes, and **it dislikes Hana's implants and takes four attempts** — which writes a **permanent credential to the visitor's Director**. Access is via the **third lift on the right**, narrow, no call panel, a steel plate and a STAFF sticker: hold the tag **against** the plate for a count of four. It rises about **nine seconds** to a floor near the middle of the building. That corridor has a water cooler and a faded social-committee notice; the double doors at the end are propped open with a wedge.
+- **Scale:** the room runs the length of the block, low ceiling, flat even lighting, **about sixty people.** Eleven senior researchers means eleven people who sign things. Rolling shelving units on rails that grind when wound open.
+- **The holdings:** physical registries, not copies — property registers, estate inventories, pawnbroker stock books, guild equipment schedules, harbor manifests, probate, municipal licensing — **back to 1652.** Eleven units of Director registry alone, coded. **Sixty feet of anomaly files** on the far wall. **A paper wall map** at the north end, the only non-ledger object in the room.
+- **Culture:** not an office that decided not to help. Sixty people who have been trying in the dark for twenty years with no method, who have attended the funerals. **The policy of silence was Naomi's alone**, held against her own researchers' advice. Its stability came from sixty people each knowing a piece and each being individually certain that speaking would end the whole enterprise.
+- **Known transits:** six confirmed, twenty more probable.
+- **Independent observation:** the Office has logged 27 of Hana's 39 mapped thin spots; the 12 they lack are in spaces their sensors do not cover.
+### The Eclipse Order
+ 
+- The faction led by Lady Voidheart from the central towers.
+- **Equipment:** detection scanners that register magical energy spikes — Silas's Day One arrival and the leaf's Day Twelve brightening.
+- **Rank structure:** Vance as named senior officer; three enforcers under him on Day Twelve. The Chapter 11 patrol was a routine sweep, not a strike team.
+- **Visual identifier:** red armband at the left bicep; rank insignia at the collarbone for senior officers.
+- **NEW:** they sweep the outer sectors on a rotation and have run a route near the Lighthouse twice since Silas arrived. Luna walked a child down that route in daylight on Day Six — done, not punishable, but a fact now in the world.
+### Locations — Barren City
+ 
+- **The hotel ("HOME").** Three stories, stone facade, fire-scarred. Lobby with worktable, guitar in the corner, fire pit with the hearth-lattice, drawings on the wall, sealed window brackets. **The big table — four chairs until Day Ten, five since.** A slate board with the day's allocations. A shelf by the door holding **Silas's commemorative copy of his own Director**, with an empty space beside it where Samuel's collar was nearly placed. Working kitchen, water system, stair. Luna's reconfigured room; **Theo's room at the end of the second-floor corridor**, reconfigured on Day Three, with a bed, chair, chest and a bracketed window that seals.
+- **The shopping center.** Where Silas met Scarlett, Lucas and Luna.
+- **The Lighthouse.** A tree growing up through a collapsed building, visible from anywhere in the sector. Where Luna found Theo. **He sat and watched it because it was the only thing that looked alive.**
+- **The Welcome Desk.** A dry fountain where the same bird nests every year.
+- **The Library.** A former shoe store with good afternoon light.
+- **The archives.** A pre-Scorch municipal records office in a basement Lucas found three years ago.
+- **The civic square.** The Tree, stone benches, bent sculpture, dry reflecting pool, sunken terraced garden.
+- **The central towers.** Voidheart's stronghold, four blocks from the civic square.
+### Locations — Eldergrove and Skyview
+ 
+- **The greenhouse.** Biology wing rooftop. Cracked ceiling, bent fig tree, empty bench with a body-shaped impression.
+- **The library terrace.** Closest thin spot; grew an order of magnitude in one month.
+- **Vulpes & Daughters, number eleven Thornfield pedestrian street.** **One of the nine doors.** In 2734 a linen-draper's. As of December 10th: shut, blind pulled crooked, a card in the door reading CLOSED and, in a second hand, *thank you for the flowers.* **The window pane has been removed entirely** — the Office took every fragment including the pieces on the street — and replaced with sanded board painted a gray that matches nothing. The white door wedge is still in the doorway, holding nothing open. The flat above is the family home: too much furniture, photographs up the stairwell in no order, four generations.
+- **Hana's lab.** Basement of the Arcane Theory building. Sensors disabled in October. Wall of composite printouts in five vertical columns. A **blank screen window labeled *Key*.**
+- **Silas's suite.** Top floor, unfolded by Silas in November into four equal bedrooms off a hallway. Lavender diffuser on the shared shelf — **run dry on the 8th, refilled badly by Kevin on the 9th, leaving a cloudy ring in the varnish.** Kevin's room small but tidy. **Silas's door closed since the third.**
+- **Aiden's dorm.** Small, water-stain ceiling he has memorized, old radiator that comes on at six and cooks the dust for an hour. **His grandmother's photograph on the shelf by the window.**
+- **The Aldermarch building.** See the Office of Anomalous Research.
+- **Wick Street — NEW.** Three districts west of Thornfield. Ellory and Son, pawnbrokers, licensed. Where Ada Fenn's watch reappeared in 2771.
+- **Fell Street — NEW.** A laundry. **Four transit events in ninety years** — the worst of the nine doors. Currently owned by a woman named Delia, about fifty, who has no idea.
+- **The Cormorant — NEW.** A jazz bar on the seaward tier at the bottom of the stepped city, where the tiers stop and the cliff starts. Frontage is a door between a tailor and a shuttered unit; the back wall is the **glass cliff barrier**, floor to ceiling, with no ground behind it — just the drop and the waves against rock two hundred feet down. A trio on a low stage. Naomi has been going nineteen years; the bartender is **Trin**. She uses it because live music covers a conversation and nobody in it works for anybody.
+- **Skyview transit.** Private autonomous cars called from charging bays with a tap on the Director, routed in real time by a Network-maintained city grid; they braid through interchanges without a single light. **Public shuttles** run fixed routes between the outer districts and the core for those who do not own a car — Hana takes one, fifty-one minutes on the low route under the elevated walkways. Pedestrians use elevated sidewalks and skyways above the vehicle lanes.
+---
+ 
+## VI. ACTIVE PLOT THREADS (current as of Ch22)
+ 
+1. **The path home.** Both timelines are now working the same problem from opposite ends and still do not know about each other. Home side: the *Key* at 411ms, the nine doors, the registry method, and one object that came back. Barren side: the anomaly stack opened, four hours a day chalked on the board, and a leaf that has gone silent.
+2. **Is the leaf resting or spent?** The single most urgent Barren City question. Silas cannot feel the pull and cannot tell whether he satisfied it or used it up.
+3. **Voidheart's response.** She is counting. Two spikes in twelve days. Vance put her roughly a week behind and closing. Her next move has not happened. **"The Center Holds" Parts One and Two sit after the current frontier.**
+4. **Silas's gold collar in the registry.** Ost is checking the coded Deluxe sequence and will have an answer on **December 15th**. He has warned Hana to be sitting down. Whichever way it goes it is a confirmation, and the reader already knows where that collar is.
+5. **Thirty-seven years and four kilometers.** If the interval is a property of the channel, Silas returns in 2846. If the displacement is a rule, the *Key* opens a door that somebody else may or may not be standing behind. Both numbers are single measurements.
+6. **Naomi's February review.** She intends to be taken apart on the record to kill the disclosure policy. Hana's condition is that she actually does it. One in four chance the office changes hands first.
+7. **Hana's grace period.** The hold on her misconduct file survives Naomi by about a month, then passes to whoever inherits the desk.
+8. **Aiden's January threshold.** Second week of January. He clears the wellness flag by being boring, or he does not. He has not yet been told — Hana promised to tell him on the morning of the 15th, unsoftened.
+9. **Marcus and Dex.** Marcus knows something and is not asking. The second mug is still being poured and put back.
+10. **Ebon.** Knows more than he has told. Still has not appeared. **The most under-developed thread in the book.**
+11. **The three recognitions.** Aiden confessed to himself; Hana saw and chose not to name; Kevin saw and chose not to name; Silas had it named by Luna. **Four people now hold pieces and none knows what the others know.** Kevin has nearly said it once, to Aiden, and stopped.
+12. **Theo's family.** Samuel has the truth about the office but not about the address. Marisa is collecting fragments of her son from strangers. Clara is nearly silent. Junie bakes badly because she cannot sit still.
+13. **The six families.** Still untold. Two of their relatives work in the room where the files are kept.
+14. **The historical six.** Now partially characterized through their objects — a wall clock in 2791, a prosthetic hand in 2798 (Marguerite's nephew), a collar in 2803, estate keys in 2806. None of the people are named yet.
+15. **The nine doors.** Seven of the nine are unexamined on the page. The Fell Street laundry with four events is the obvious next one.
+16. **Silas's unspoken intention to leave.** Still never said out loud in the hotel — and now materially harder to say, because Scarlett has made the way home the household's project and Theo has asked to be on the next trip.
+17. **Theo's promise.** *"When there's a next time I'll tell you straight whether you're on it. I won't make you ask twice."* A promise the book can collect on.
+18. **The leaf's unexplored functions.** Teaches, echoes, chooses, transmits, refuses, anchors.
+---
+ 
+## VII. WRITING RULES & STYLE GUIDE
+ 
+### Voice Differentiation — Hard Rule
+ 
+The POVs must read distinctly different. **Bleed between them is the highest-priority error to avoid.** Four POVs are now established.
+ 
+**Hana's voice:**
+- Clipped sentences. Itemized observation. Numbered analytical decomposition is her native form. Minimal contractions.
+- May pause to flag precision — *"I want to be precise about this"* — but **capped at two uses per chapter.** Beyond that the chapter stops being a scene and becomes a filed report.
+- Logs things as they happen. Maps the world by data. Lab terminology.
+- **Anchor her in the body first.** She has implants that hurt, a headache that lasts ten hours, cold hands, a forehead against glass. Perception before analysis.
+**Silas's voice:**
+- Long continuous sentences. Sensory and atmospheric. Notes texture — light, temperature, smell, the way a room holds heat.
+- Does NOT flag his own narration with analytical meta-statements. Thinks in events and people, uses memory and association, not lists.
+- The *"I want to be specific"* construction may appear **once or twice per chapter and only when doing emotional work.**
+**Aiden's voice:**
+- Warm, associative, sensory, physical. Long looser sentences that interrupt themselves. Mid-paragraph memory tangents.
+- Notices smells, the weight of doors, the temperature of rooms, his own body.
+- *"I want to be careful"* is his — but **emotional, not analytical.**
+**Kevin's voice — LOCKED (Ch18):**
+- **Hedges constantly.** *"I think," "probably," "or something."* Contractions throughout.
+- **Spatial and physical observation** rather than analytical itemization — chairs, doorways, how much room he takes up.
+- **Never itemizes. Never numbers.**
+- **Refuses to narrate his own pain.** He will say he is not going to describe something, and then not describe it.
+- **Banned for Kevin:** *"I want to be specific/clear/careful,"* *"for the record,"* *"I logged."* The self-deprecating *"I'd like to say X — actually Y"* is his and is fine.
+**Naomi's voice — LOCKED (Ch22):**
+- **A director, not a researcher.** Contractions, short sentences, fragments, instructions rather than explanations. **She never enumerates and hands every number to Ost.**
+- **She talks in people, not data.**
+- **Gallows humor.** Her tic is her ears; **she does not turn a cup** (that is Scarlett's).
+- She sits inside silences without filling them.
+### No Fourth-Wall References — Hard Rule
+ 
+Characters do not think in chapter numbers, and narration does not use author-facing day counts.
+ 
+**Banned in narration:** *"Ch14," "in Chapter Nine," "the events of Day Three."* **Good:** *"ten days after I arrived," "the day Hana found the greenhouse," "the morning the boy came through."*
+ 
+**CLARIFIED (v15): diegetic day-counting is permitted.** Characters who are genuinely keeping a calendar in their heads may say a day-number out loud, and the narrator may register it — the Lucas *"Day Three"* exchange in Ch21 is sanctioned and should be kept, because the passage is explicitly *about* the fact that both men are counting and one of them intends to stop. The ban targets **author-convenience references**, not characters who count.
+ 
+**Chapter subtitles may use day numbers** (*Barren City — Day Twelve*); they are apparatus, not narration.
+ 
+**SWEEP NOTE:** the canon sweep must include a **meta-reference pattern** (`\bCh[0-9]`, `Chapter [A-Z]`). Two pre-existing *"Ch14"* references survived a merge into the Ch16 file because the sweep had no such pattern.
+ 
+### Dialogue Attribution — Hard Rule
+ 
+**The stacked-no-attribution pattern is forbidden beyond two exchanges.** Use physical action as attribution where possible — it doubles as character work and scene grounding.
+ 
+**Every line must do something.** The *"Okay" / "Okay"* exchange is overused and should appear only when the agreement carries real weight. **Information must fit** — dialogue is not where characters re-explain things the reader knows.
+ 
+### Formatting (Restructured Standard)
+ 
+- Chapter title as Heading 1: *Chapter Twenty-One — Beneath the Tree*.
+- Subtitle (date / location) as Heading 3 below it: *Barren City — Day Twelve*, or *Hana — December 14th, 2809*.
+- Body at 12pt. **Paragraphs joined directly**, no blank line between them, **first-line tab indentation** in the Word-import version.
+- **No internal scene-break headers.** **Exception:** a horizontal rule may mark an author-approved time skip.
+### Prose Density
+ 
+- Match V8 density. Long sensory paragraphs. Full dialogue exchanges with characterization in the action tags.
+- **8,000–10,000 words** for ordinary chapters, up to 12,000+ for major plot or expedition chapters. **The author's standing preference is bulk.** **Interludes are exempt from the range** (Ch18 ran 5.4k by design).
+- **Time skips within chapters require explicit author approval**, marked with a horizontal rule. Sanctioned instances: Ch15 (rooftop night → morning) and Ch19 (three days across two rules).
+### Emotional Calibration
+ 
+- **Emotional delivery is through implication and silence, not declaration.**
+- **Endings do not wrap cleanly**, and do not recycle a prior chapter's closing shape.
+- **The "breath of fresh air" tone** is an established mode. Acoustic-guitar energy. Simple, grounded, dialogue-heavy prose.
+- **The romantic undertone is past seeding.** All four holders have their piece. **The work now is consequence.**
+- **Give each major beat its own physical mode.** A finding that arrives as a well-constructed sentence blurs into the next one. A page of unbroken numbers, pins in a paper map, a ledger turned around on a desk, a chair carried across a room — different senses, different rooms, different objects. **Beats should escalate, each raising the stakes of the next, rather than arriving in parallel.**
+### Process Rules
+ 
+- **Brainstorming sessions produce no prose.** Plot ideas are delivered as numbered lists for selection.
+- **Flaws are critiqued explicitly before any rewriting**, as a numbered list, followed by lettered decision points the author can mix and match. Give an honest opinion including disagreement, and flag structural risks (two climaxes, etc.) before drafting.
+- **Check for existing material before brainstorming anything net-new.** Three times now a "new" chapter turned out to duplicate banked or written material. Search the manuscript first.
+- **Two versions delivered for every chapter** — phone-readable markdown (no tabs, blank lines between paragraphs) and Word-import markdown (tab-indented, paragraphs joined).
+- **Bible updates happen on user request**, not automatically.
+- **Continuity collisions are separate patch artifacts**, never silently absorbed into a chapter file.
+- **MANDATORY PRE-DELIVERY CHECK.** Before presenting any chapter, **read Section VII of this Bible directly and cross-reference it against the draft.** Then run the grep sweep for: banned sky language, the reserved gesture, retired cadences, sole-device violations, meta/fourth-wall references, *load-bearing*, attribution stacks, voice-bleed constructions, and date/number continuity. Re-run after every fix.
+- **Revision passes preserve dialogue verbatim.** The author edits dialogue manually; expansion happens in narration, interiority and description around it. New dialogue is permitted only where a new scene has been commissioned.
+---
+ 
+## VII-b. RESERVED AND RETIRED ELEMENTS (hard rules)
+ 
+- **The palms-open-on-the-knees gesture is reserved to exactly one moment in the novel:** Silas on the bookstore bench during the first encounter, on Scarlett's instruction. It must never appear again, for anyone.
+- **The sky is always ordinary.** Ordinary blue, ordinary sun, clouds, stars, honest dawns and dusks, in both timelines and every post-Scorch scene. **The sky's indifference is the horror, not its appearance.** All *wrong-gray*, *gray-green*, *gray-white* and *sourceless light* language is banned, including incidental uses and including compound-grays describing interior light.
+- **Sky-indifference is a Barren City device only.** Do not write the ordinariness of the sky as an insult or an affront in a **home-timeline** chapter. Nothing has ended there; an ordinary December dusk is just an ordinary December dusk.
+- **Retired closing cadences:** *"sat with all of it,"* any abstract *"sat with X,"* and *"I did not turn on the light."* Literal uses (*"he had not sat with us at the table"*) are fine.
+- **Retired phrase:** *"the drawer of small unnamed things."*
+- **RETIRED WORD (v15): *load-bearing*.** Overused as a fragility descriptor. Do not use it, and do not substitute *load-tested* or *the load I hang it on*. Rewrite the image.
+- **Sole-device rule:** no phones, handhelds, tablets, scrolls, or second units anywhere, for anyone, in either timeline. Hana's implants are the only exception. **Corollary: no character without a Director may operate a Director feature.** Scarlett has no collar and therefore cannot run Rook; Silas anchors a feed pane for her before leaving.
+---
+ 
+## VIII. RECURRING MOTIFS
+ 
+- **"You take up so much space."** Kevin's line in the courtyard, two months pre-tear. **Paid off in Ch18:** Kevin apologizes to an empty room and reframes it — what Silas took up was *the space where somebody looks after you.*
+- **The box on the high shelf.** Aiden in Ch12, Silas independently in his own POV. Neither knows the other used it.
+- **The acoustic guitar.** Repaired Day Four, the first thing fixed because it was nice rather than useful. **A clock:** Lucas holds it in the mornings without playing, Luna hums in the afternoons, Silas plays after dinner, Scarlett listens at the window without turning. *"A place that has a guitar in the corner is a different kind of place."*
+- **The roof.** Luna's ritual space, now shared. Where true things are said out loud so they have to stand on their own. Counterpart to Scarlett's window.
+- **"The agreeable room."** Luna's name for the inside of one's own head.
+- **Distance as dialect.** Luna's physical distance is her statement about a person. Track it.
+- **The plate.** Food kept warm under an inverted second plate; Scarlett taking food off Silas's plate as the household's only ceremony of acceptance.
+- **The list.** Lucas's lists — broken things, gone things, the unopened stack, now opened.
+- **The bench was warm.** The Tree was *present* to two boys on a bench in early September. **The origin of the *Key*.**
+- **"Each leaf is a thought it hasn't finished yet."**
+- **The Odyssey.** Theo's favorite. *"He gets home."* Ten years, the whole crew lost, and nobody knows him but the dog.
+- **The cooking surface / breakfast.** Domestic continuity. Theo's egg thing, the flat potatoes his mother makes, Luna's hash improving in increments.
+- **Rook above.** Scarlett's eye when Silas is in the field.
+- **The holding-hand.** The small contained gesture parents teach kids. **Offered by Silas and refused on Day Seven; initiated by Theo at midnight on Day Nine; given in public, in front of the whole household, on Day Twelve.** Its escalation from private to public is the motif, not the gesture.
+- **The collars.** Silas's commemorative copy of his own Director on the lobby shelf — **and the empty space beside it** where Samuel's nearly went, before Silas put it somewhere it could not be lost instead.
+- **The fifth chair.** Built for nine percent of an unrefillable reserve, empty for two nights, then sat in mid-argument by a boy who did not notice he had done it. **A question asked at every meal that never gets louder.**
+- **The second mug.** Marcus pouring coffee for a person who does not come, and putting it back in the pot.
+- **The ring on the shelf.** Where Kevin spilled the diffuser oil refilling it badly. Not coming out.
+- **Facing east.** Silas turning toward the pull without noticing — at the board, at the table, indoors. **Now broken**, and Theo was the one who saw it.
+- **"He had been doing things in his own order since the third day, and the order he was using was a good one."** Could be inverted or broken when Theo's order eventually fails him.
+---
+ 
+## NOVEL REVISION PROTOCOL (v9 full-manuscript overhaul — standing rules)
+ 
+**Pacing and bulk:** every scene gets the expansion treatment — long paragraphs, slow turns, interiority and sensory texture between dialogue beats. Benchmark growth +50–90% on revision passes. No time skips within chapters without approval.
+ 
+**Reveal discipline:** the reader learns Silas is Elected ONLY at the gold-collar moment in Chapter One.
+ 
+**Romance seeding:** retrospective only. Do not plant new tells.
+ 
+**Canon sweep per chapter:** sole-device; interface is double-tap → holographic screens; Deluxe gold static and flat, glitter belongs only to the leaf and the Ascension spiral; Tree-choosing and Network-Election never cross; Hana's implants are sanctioned; retired cadences; **plus the v15 additions — meta-references, *load-bearing*, home-timeline sky-indifference, and Director features in the hands of characters who have no Director.**
+ 
+**Workflow and file discipline:**
+ 
+- Manuscript is **"[ V8 ] Novel"**, Google Doc ID `1MmQZYkMbxJoh5CswcTrzfY8YrEle1VxEVI7AoBbAwVI`. **`read_file_content` returns the entire document** (~840k characters) to a local file — fetch **once per session** and slice locally rather than re-fetching. Beware: naive offset slicing can swallow an adjacent chapter, which caused a wrong word count for *Beneath the Tree* (reported 11,284; actual 8,125).
+- One chapter per session-step; author approves before the next.
+- Each chapter delivered as its own new file; never overwrite a previously delivered file.
+- Critique flaws explicitly before rewriting; plot options as numbered lists.
+## REVISION PROGRESS TRACKER
+ 
+- **View Into The Future:** audited — clean.
+- **Prologue through Chapter Seven:** REVISED and approved.
+- **Chapter Eight — REWRITTEN and approved** (~11.4k). Palms-open gesture appears here once, its only sanctioned use.
+- **Chapter Ten — REWRITTEN and approved** (~4.9k, short by design).
+- **Chapter Eleven — REWRITTEN and approved** (~7.7k).
+- **Chapter Twelve (Aiden) — SURGICAL PASS, approved** (~10.7k), *Small True Things*.
+- **Chapter Thirteen — REWRITTEN and approved** (~13.1k), *The Guitar in the Corner*.
+- **Chapter Fourteen (Hana) — SURGICAL PASS, approved** (~8.5k), *Watching*.
+- **Chapter Fifteen — REWRITTEN, v2 approved** (~7.8k), *The Names of Things*. Ends on *"He has a collar."*
+- **Chapter Sixteen (Hana, Dec 9) — MERGED and delivered** (~10.3k). Built on the existing manuscript chapter with three transplants (the *Key*/Tree meditation; Naomi's hand-not-instrument exchange; the Kevin dining-hall threshold, appended so *"I will find you both"* survives) plus fixes: ten sole-device violations (Naomi's and the officer's tablets, Aiden's "Director scroll"), the first/second-versus-eighth count reconciliation, five retired cadences. **Author integrated; two pre-existing "Ch14" meta-references removed by the author.**
+- **Chapter Seventeen — WRITTEN and delivered** (~9.4k), *The Second Collar*. Day Six. Delayed recognition, Lucas's notebook, the collar into storage, Luna's vigil, Scarlett's three points, the roof ending.
+- **Chapter Eighteen (Kevin, Dec 9 evening) — WRITTEN and delivered** (~5.4k), *What I Didn't Say*. Interlude length by design. **Kevin's voice locked here.**
+- **Chapter Nineteen — WRITTEN and delivered** (~7.9k), *The Fifth Chair*. Days Seven–Eleven. Two sanctioned time skips.
+- **Chapter Twenty (Aiden, Dec 10) — WRITTEN and delivered** (~8.5k), *The Bad Ones*. The Vulpes family; the intake testimony; the registry absence; Naomi's cost; Hana's near-yes.
+- **Chapter Twenty-One — REVISED and delivered** (~9.4k), *Beneath the Tree*. Moved to Day Twelve. Dialogue preserved verbatim; expansion in narration. Fixes: day counts, the big-table line cut, the holding-hand made the first public use, Theo's *"Can I come"* scene added, Rook mechanism, Vance's parting warning, the leaf's cost paid three ways, twenty attribution stacks broken, three sky hits and one retired cadence removed.
+- **Chapter Twenty-Two (Hana, Dec 14) — WRITTEN, v2 delivered** (~8.4k), *What Came Back*. **v1 exists and is superseded.** v2 changes: Hana's retrospective framing cut from seven to two; Naomi's voice rebuilt as a director who talks in people; the shared cup tic removed; the location restaged (shuttle in, biometric credential, buttonless staff lift, mid-building floor) with the negotiation moved to the Cormorant via undercover car; the findings reordered to escalate and each given a physical object.
+- **DISCARDED:** the December 11th Kevin chapter (diffuser/hoodie errand).
+- **Continuity patch outstanding:** `patch_ch8_dateline_v1.md` — Ch8's "November 2809" becomes "the third of December, 2809." **Author integration pending.**
+- **Reference-only sections to delete once migrated:** *Chapter Fifteen (disambiguated)* and *Chapter Seventeen (disambiguated)* in the v8 doc.
+- **NEXT: Chapter Twenty-Three — to brainstorm.** Open candidates: the Barren City side picking up after the leaf's silence (Day Thirteen onward, with Voidheart a week behind and closing); Ost's answer on Silas's collar on December 15th; or the Fell Street laundry. Structural note: Ch22 was a home chapter, so the alternation wants Barren next.
+- **Barren City two-parter ("The Center Holds" Parts One/Two):** drafted, canon-corrected, approved. Sits after the current frontier; day-numbering provisional and must be set against Day Twelve.
+---
+ 
+*End of Story Bible v15.*
+ 
