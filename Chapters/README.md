@@ -1,4 +1,4 @@
-# Chapteres
+# Chapters
 
 Chapters of "On The Horizon" live here, one Markdown file per chapter.
 

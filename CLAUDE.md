@@ -16,14 +16,12 @@ consistent.
 ```
 OTH/
 ├── CLAUDE.md      # This file: guidance for Claude
-└── Chapteres/     # Story chapters, one file per chapter
+└── Chapters/      # Story chapters, one file per chapter
 ```
-
-The folder name `Chapteres` is intentional; keep it as-is so paths stay stable.
 
 ## Chapter conventions
 
-- One Markdown file per chapter inside `Chapteres/`.
+- One Markdown file per chapter inside `Chapters/`.
 - Name files with a zero-padded number so they sort in reading order:
   `01-chapter-title.md`, `02-chapter-title.md`, ... (lowercase, hyphens, no spaces).
 - Start each file with a level-one heading: `# Chapter 1: Title`.
