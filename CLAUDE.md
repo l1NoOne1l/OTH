@@ -4,19 +4,29 @@ Reference notes for Claude when working in this repository.
 
 ## Project
 
-**OTH** is the manuscript repository for **"On The Horizon"**, an original story
-featuring a fictional organization called **The Focus Network**.
+**OTH** is the manuscript repository for **"On The Horizon"**, an original
+dual-timeline sci-fi/fantasy novel featuring a fictional organization called
+**The Focus Network**.
 
 This is a writing project, not a software project. There is no build, test, or
 lint step. Work here is drafting, revising, organizing, and keeping the story
 consistent.
 
+**The Story Bible is the source of truth.** `Bible/OTH_Story_Bible.md` holds the
+full canon: chapter map, timelines, characters, worldbuilding, open threads and
+motifs. This file summarizes the *rules*. Where this file and the Bible disagree
+on canon, the Bible wins. Read the Bible's chapter map (Section 0) at the start
+of every session.
+
 ## Repository layout
 
 ```
 OTH/
-├── CLAUDE.md      # This file: guidance for Claude
-└── Chapters/      # Story chapters, one file per chapter
+├── CLAUDE.md              # This file: guidance for Claude
+├── Bible/
+│   └── OTH_Story_Bible.md # Full canon reference (currently v15)
+├── Chapters/              # Story chapters, one file per chapter
+└── Patches/               # Continuity patches, kept separate from chapters
 ```
 
 ## Chapter conventions
@@ -24,28 +34,201 @@ OTH/
 - One Markdown file per chapter inside `Chapters/`.
 - Name files with a zero-padded number so they sort in reading order:
   `01-chapter-title.md`, `02-chapter-title.md`, ... (lowercase, hyphens, no spaces).
-- Start each file with a level-one heading: `# Chapter 1: Title`.
-- Scene breaks inside a chapter use a line containing only `***`.
+- Heading 1 is the chapter title, written out:
+  `# Chapter Twenty-One — Beneath the Tree`
+- Heading 3 directly below is the subtitle (POV/timeline and date):
+  `### Barren City — Day Twelve` or `### Hana — December 14th, 2809`
+- **No internal scene-break headers.** A horizontal rule (`***`) is used only to
+  mark an **author-approved time skip**. Do not add one without approval.
+- Plain Markdown only; no HTML in chapter files. No emojis anywhere.
+
+### Delivery versions
+
+The author reads chapters in two forms. When delivering a chapter, produce both:
+
+- **Phone-readable:** no tabs, blank line between paragraphs.
+- **Word-import:** paragraphs joined directly (no blank line), first-line tab
+  indentation.
+
+Each delivered chapter is a new file. **Never overwrite a previously delivered
+version** — add a suffix (`-v2`) instead.
 
 ## Working with the story
 
 - **The author owns the story.** Do not invent major plot events, character
   backstory, or lore for The Focus Network unless asked. When a gap needs
   filling, suggest options rather than committing them to the manuscript.
-- **Preserve the author's voice.** When editing, keep tone, tense, and point of
-  view consistent with the surrounding text. Prefer light-touch edits unless a
-  rewrite is requested.
+- **Preserve the author's voice.** Keep tone, tense, and point of view
+  consistent with the surrounding text.
 - **Stay consistent.** Before writing or revising a chapter, read the chapters
-  around it so names, timelines, and established facts line up.
-- **Flag, don't silently fix.** If you notice a continuity error or contradiction
-  outside the scope of the request, point it out instead of changing it.
+  around it and the relevant Bible sections so names, timelines, day counts and
+  established facts line up.
+- **Flag, don't silently fix.** Continuity collisions outside the scope of the
+  request go into a separate patch file in `Patches/`, never absorbed into a
+  chapter file.
+- **Check before inventing.** Search the manuscript and Bible before
+  brainstorming anything net-new. Several "new" chapters have turned out to
+  duplicate existing or banked material.
+- **One chapter per step.** The author approves before the next chapter begins.
+- **Bible updates happen only on request**, not automatically.
 
-## Style
+## Process rules
 
-- No emojis in manuscript files or commit messages.
-- Plain Markdown only; avoid HTML in chapter files.
+- **Brainstorming produces no prose.** Plot ideas are delivered as numbered
+  lists for the author to select from.
+- **Critique before rewriting.** List flaws explicitly as a numbered list, then
+  give lettered decision points the author can mix and match. Give honest
+  opinions, including disagreement. Flag structural risks (two climaxes, etc.)
+  before drafting.
+- **Revision passes preserve dialogue verbatim.** The author edits dialogue by
+  hand. Expansion happens in narration, interiority and description around it.
+  New dialogue is only permitted where a new scene has been commissioned.
+- **Time skips within a chapter require explicit author approval.**
+
+## Prose density
+
+- Long sensory paragraphs; full dialogue exchanges with characterization in the
+  action tags.
+- **8,000–10,000 words** for ordinary chapters; **12,000+** for major plot or
+  expedition chapters. The author's standing preference is bulk. Interludes are
+  exempt (the Kevin interlude ran ~5.4k by design).
+- Revision passes typically grow a chapter by **+50–90%**.
+
+## Voice differentiation (hard rule)
+
+The POVs must read distinctly. **Voice bleed is the highest-priority error.**
+
+**Silas**
+- Long continuous sentences; sensory and atmospheric (light, temperature,
+  smell, how a room holds heat).
+- Thinks in events and people, memory and association, not lists.
+- No analytical meta-statements. *"I want to be specific"* at most once or
+  twice per chapter, and only when doing emotional work.
+- Style precedent: at comparable emotional peaks his narration may collapse
+  into isolated single lines and not recover until a later, changed scene.
+
+**Hana**
+- Clipped sentences, itemized observation, numbered decomposition, minimal
+  contractions, lab terminology. Logs things as they happen.
+- *"I want to be precise about X because Y"* is hers but **capped at two uses
+  per chapter**.
+- **Anchor her in the body first** (implants that hurt, headaches, cold hands),
+  analysis second.
+
+**Aiden**
+- Warm, associative, physical. Long, loose sentences that interrupt
+  themselves; mid-paragraph memory tangents.
+- Notices smells, weight of doors, room temperature, his own body.
+- *"I want to be careful"* is his, but the pause is **emotional, not
+  analytical**.
+
+**Kevin — locked**
+- Hedges constantly (*"I think," "probably," "or something"*). Contractions
+  throughout.
+- Observes spatially and physically — chairs, doorways, how much room he takes
+  up, where his hands are.
+- **Never itemizes. Never numbers.**
+- Refuses to narrate his own pain; says he won't describe it, then doesn't.
+- **Banned:** *"I want to be specific/clear/careful/precise," "for the record,"
+  "I logged."* The self-deprecating *"I'd like to say X — actually Y"* is fine.
+
+**Naomi — locked**
+- A director, not a researcher. Contractions, short sentences, fragments,
+  instructions rather than explanations.
+- **Never enumerates**; hands every number to Ost.
+- Talks in people, not data. Gallows humor.
+- Her tic is her ears. **She never turns a cup — that tic belongs to Scarlett.**
+- Sits inside silences without filling them.
+
+## Dialogue
+
+- **No more than two consecutive unattributed exchanges.** Use physical action
+  as attribution where possible.
+- Every line must do something. *"Okay" / "Okay"* only when the agreement
+  carries real weight.
+- Dialogue does not re-explain things the reader already knows.
+
+## Emotional calibration
+
+- Deliver emotion through implication and silence, not declaration.
+- Endings do not wrap cleanly and do not recycle a prior chapter's closing
+  shape.
+- The "breath of fresh air" mode exists: simple, grounded, dialogue-heavy,
+  acoustic-guitar energy.
+- **The romance is past seeding.** Do not plant new Aiden/Silas tells. The work
+  now is consequence.
+- Give each major beat its own physical mode (a page of numbers, pins in a map,
+  a ledger turned on a desk, a chair carried across a room). Beats should
+  escalate rather than arrive in parallel.
+
+## Hard canon rules
+
+- **Sole device.** The Director collar is the only device. No phones,
+  handhelds, tablets, scrolls or second units, for anyone, in either timeline.
+  The only exception is Hana's cybernetic eye implants.
+- **Director interface:** double-tap the tag; holographic screens project into
+  the air.
+- **No Director, no Director features.** Scarlett has no collar and cannot run
+  Rook; Silas anchors a feed pane over the worktable before leaving.
+- **Deluxe gold is static, flat and uniform.** Glitter and texture belong only
+  to the leaf and to the Ascension spiral.
+- **Tree-choosing and Network Election never cross.** Blessed/Empowered never
+  appears on a collar or affects Network standing.
+- **The Tree is alive in 2809.** Never write it dead in a home-timeline chapter.
+- **Magic is described by feel, not mechanics.**
+- **Reserved leaf functions** (Teaches, Echoes, Chooses, Transmits, Refuses,
+  Anchors) must not appear in prose until a brainstorming pass deploys them.
+- **Reveal discipline:** the reader learns Silas is Elected only at the
+  gold-collar moment in Chapter One.
+
+## Reserved and retired elements
+
+- **The palms-open-on-the-knees gesture** belongs to exactly one moment (Silas
+  on the bookstore bench, first encounter). Never again, for anyone.
+- **The sky is always ordinary** in both timelines. All *wrong-gray*,
+  *gray-green*, *gray-white*, *sourceless light* and compound-gray interior-light
+  language is banned.
+- **Sky indifference is a Barren City device only.** In home-timeline chapters an
+  ordinary dusk is just an ordinary dusk.
+- **Retired cadences:** *"sat with all of it,"* any abstract *"sat with X,"* and
+  *"I did not turn on the light."* Literal uses are fine.
+- **Retired phrase:** *"the drawer of small unnamed things."*
+- **Retired word:** *load-bearing*. No substitutes (*load-tested*, *the load I
+  hang it on*). Rewrite the image.
+
+## No fourth-wall references
+
+- Narration never uses chapter numbers or author-facing day counts (*"Ch14,"
+  "in Chapter Nine," "the events of Day Three"*). Use *"ten days after I
+  arrived,"* *"the morning the boy came through."*
+- **Diegetic day-counting is allowed** when a character is genuinely keeping
+  count (e.g. Lucas's *"Day Three"* exchange).
+- Chapter subtitles may use day numbers; they are apparatus, not narration.
+
+## Mandatory pre-delivery check
+
+Before presenting any chapter:
+
+1. Re-read Section VII and VII-b of the Bible and cross-reference the draft.
+2. Run a grep sweep and fix every hit, then re-run after each fix. At minimum:
+
+```bash
+F=Chapters/NN-title.md
+grep -nE '\bCh[0-9]|Chapter [A-Z][a-z]+ ' "$F"                  # meta references (check hits by hand)
+grep -niE 'load-bearing|load-tested' "$F"                        # retired word
+grep -niE 'wrong-gray|gray-green|gray-white|sourceless' "$F"     # banned sky language
+grep -niE 'sat with (all of it|the|it)|did not turn on the light|drawer of small unnamed' "$F"
+grep -niE 'phone|tablet|handheld|scroll' "$F"                    # sole-device
+grep -niE 'palms? (open|up) on (his|her|my) knees' "$F"          # reserved gesture
+grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against voice caps
+```
+
+3. Check date and day-number continuity against the Bible's chapter map.
+4. Check attribution stacks (more than two unattributed exchanges in a row).
 
 ## Git
 
-- Keep commits focused (e.g. one chapter or one revision pass per commit).
-- Use clear messages such as `Add chapter 3 draft` or `Revise chapter 1 opening`.
+- Keep commits focused (one chapter, one revision pass, or one patch per commit).
+- Clear messages such as `Add chapter 23 draft`, `Revise chapter 1 opening`,
+  `Add ch8 dateline patch`.
+- No emojis in commit messages.
