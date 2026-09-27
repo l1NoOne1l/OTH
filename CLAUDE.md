@@ -24,16 +24,18 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v15)
-├── Chapters/              # Story chapters, one file per chapter
+│   └── OTH_Story_Bible.md # Full canon reference (currently v17)
+├── Beta Chapters/         # Drafts and revisions awaiting author approval
+├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
 ```
 
 ## Chapter conventions
 
 - One Markdown file per chapter inside `Chapters/`.
-- Name files with a zero-padded number so they sort in reading order:
-  `01-chapter-title.md`, `02-chapter-title.md`, ... (lowercase, hyphens, no spaces).
+- Name files `Chapter ##.md` with a zero-padded number so they sort in reading
+  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 24.md`. The front matter
+  (`00a-view-into-the-future.md`, `00b-prologue.md`) keeps its original names.
 - Heading 1 is the chapter title, written out:
   `# Chapter Twenty-One — Beneath the Tree`
 - Heading 3 directly below is the subtitle (POV/timeline and date):
@@ -50,8 +52,16 @@ The author reads chapters in two forms. When delivering a chapter, produce both:
 - **Word-import:** paragraphs joined directly (no blank line), first-line tab
   indentation.
 
-Each delivered chapter is a new file. **Never overwrite a previously delivered
-version** — add a suffix (`-v2`) instead.
+### Beta workflow
+
+- Every new chapter, expansion or revision goes into **`Beta Chapters/`** first:
+  `Beta Chapters/Chapter ##.md` (phone-readable) and
+  `Beta Chapters/Chapter ## (Word Import).md`. Never write a draft straight into
+  `Chapters/`.
+- **Only when the author says the chapter is good**, copy the phone-readable Beta
+  file over `Chapters/Chapter ##.md`.
+- **If the author has not explicitly said so, ask before overwriting.** Never
+  promote on inference.
 
 ## Working with the story
 
@@ -213,7 +223,7 @@ Before presenting any chapter:
 2. Run a grep sweep and fix every hit, then re-run after each fix. At minimum:
 
 ```bash
-F=Chapters/NN-title.md
+F="Beta Chapters/Chapter NN.md"
 grep -nE '\bCh[0-9]|Chapter [A-Z][a-z]+ ' "$F"                  # meta references (check hits by hand)
 grep -niE 'load-bearing|load-tested' "$F"                        # retired word
 grep -niE 'wrong-gray|gray-green|gray-white|sourceless' "$F"     # banned sky language
