@@ -43,6 +43,10 @@ OTH/
 - **No internal scene-break headers.** A horizontal rule (`***`) is used only to
   mark an **author-approved time skip**. Do not add one without approval.
 - Plain Markdown only; no HTML in chapter files. No emojis anywhere.
+- **Files in `Chapters/` are paste-ready for the V8 Google Doc:** one paragraph
+  per line, **no blank lines anywhere** (not between paragraphs, not after the
+  headings), and no tab indentation. The author copies from the raw file view, and
+  blank lines would have to be deleted by hand.
 
 ### Delivery versions
 
@@ -59,7 +63,8 @@ The author reads chapters in two forms. When delivering a chapter, produce both:
   `Beta Chapters/Chapter ## (Word Import).md`. Never write a draft straight into
   `Chapters/`.
 - **Only when the author says the chapter is good**, copy the phone-readable Beta
-  file over `Chapters/Chapter ##.md`.
+  file over `Chapters/Chapter ##.md` **with every blank line removed**
+  (`sed '/^[[:space:]]*$/d'`), and confirm the word count is unchanged.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 
@@ -235,6 +240,8 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 
 3. Check date and day-number continuity against the Bible's chapter map.
 4. Check attribution stacks (more than two unattributed exchanges in a row).
+5. When promoting into `Chapters/`, confirm no blank lines remain:
+   `grep -cE '^[[:space:]]*$' "Chapters/Chapter NN.md"` should print `0`.
 
 ## Git
 
