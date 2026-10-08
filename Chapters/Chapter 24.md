@@ -676,7 +676,7 @@ It was nearly midnight when I asked Kevin to open Silas's door.
 
 He did not ask why. He got his key and went down the even hallway with its four even doors, and he stood in front of the third one with his hand on the handle for about five seconds, which was the only part of the evening where he looked thirteen instead of twenty-one, and then he opened it and stepped back so that he was not the first one in.
 
-It smelled of lavender, faintly, and of nothing else. The bed was made. There was a jumper over the back of the chair and a book face-down on the desk with a receipt in it, and the pane of the window had the campus and the rain on it, and the whole room was a room that somebody had walked out of on a Tuesday afternoon intending to come back before dinner.
+It smelled of lavender, faintly, and of nothing else. The bed was made. There was a jumper over the back of the chair and a book face-down on the desk with a receipt in it, and the pane of the window had the campus and the rain on it, and the whole room was a room that somebody had walked out of on a Sunday afternoon intending to come back before dinner.
 
 It was the same temperature as the hallway, which I had not expected; I had thought a room shut for twelve days would be colder. The air had a stillness I could feel on my face. Nothing on the desk had been moved: a pen uncapped, the cap beside it; a mug with nothing in it; a folded workshop handout with a note in his handwriting in the margin that I did not read. The book was a novel. The receipt was sticking out of it about two-thirds of the way through, and I stood and did the arithmetic without meaning to, the number of pages left, and stopped.
 
