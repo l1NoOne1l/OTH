@@ -35,6 +35,10 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | ?? | Silas — Barren | — | *The Center Holds — Part Two* | drafted, **reference-only, will be altered** |
 
 **The `??` rows are deliberately unnumbered.** The author has decided that *The Center Holds* and its Home interlude come **later than directly after Ch24**, with exact positions undecided. Do not assign them numbers, and do not treat Ch25 as Part One.
+| 24 | Hana — Home | Dec 15 | *The Arithmetic of Rare Things* | **DRAFTED — NOT YET READ BY AUTHOR. Provisional; still open to brainstorming and rewriting until the author says it is good.** **Pacing revision in `Beta Chapters/Chapter 24.md`**, awaiting approval before it replaces `Chapters/Chapter 24.md`. |
+| ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
+| ?? | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
+| ?? | Silas — Barren | — | *The Center Holds — Part Two* | drafted, **reference-only, will be altered** |
 
 **"Chapter Seventeen (disambiguated)"** in the v8 doc is the *old* Chapter Seventeen, preserved as reference. **"Chapter Fifteen (disambiguated)"** preserves the uncut original Ch15 containing the Theo material. Both are reference-only and should be deleted once their content is fully migrated.
 
