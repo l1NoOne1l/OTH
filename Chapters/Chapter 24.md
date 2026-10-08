@@ -50,7 +50,7 @@ The tap ran for a long time. Somebody was filling something, a kettle or a basin
 
 "That is all of it," I said. "There is no part I held back and no part I have arranged to be easier."
 
-He put his hands flat on his knees and looked at the floor for a while. Then he said, without any heat at all, which was much worse than heat:
+He looked at the floor for a while. Then he said, without any heat at all, which was much worse than heat:
 
 "So for four weeks I have to look like a person who is not looking for him."
 
