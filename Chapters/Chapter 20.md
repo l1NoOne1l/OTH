@@ -26,7 +26,7 @@ Hana was at the gate with her coat collar up and her hands in her pockets.
 
 "Okay."
 
-"Naomi Tessen went to the Vulpes family. Friday afternoon, after I sent her the street." The words came out level and quick, the way she gets when she is delivering something she has already organized. "She's been with them since. Not continuously — she's been back to her office twice — but she's been the one carrying it. And this morning she asked whether the family would be willing to talk to me, because I was the one who read the site, and the family said yes, and then Samuel Vulpes asked whether the person who comes on Saturdays would come as well."
+"Naomi Tessen went to the Vulpes family. Yesterday afternoon, after I sent her the street." The words came out level and quick, the way she gets when she is delivering something she has already organized. "She's been with them since. Not continuously — she's been back to her office twice — but she's been the one carrying it. And this morning she asked whether the family would be willing to talk to me, because I was the one who read the site, and the family said yes, and then Samuel Vulpes asked whether the person who comes on Saturdays would come as well."
 
 I stopped walking.
 
@@ -260,7 +260,7 @@ She set her cup down. "It's gone."
 
 "I know it's gone. He had it when he — "
 
-"No." She said it gently but she did not soften the shape of it. "I mean it is gone from the registry. Every Director that has ever been issued has an entry in the central registry — issue date, tier, holder, service history, the lot. It's not a tracking system, it's an inventory. It has been maintained continuously for a hundred and sixty years and it does not lose things. On Friday I asked a colleague to pull the entry for your collar so I could get the service record and confirm the tier for my file."
+"No." She said it gently but she did not soften the shape of it. "I mean it is gone from the registry. Every Director that has ever been issued has an entry in the central registry — issue date, tier, holder, service history, the lot. It's not a tracking system, it's an inventory. It has been maintained continuously for a hundred and sixty years and it does not lose things. Yesterday I asked a colleague to pull the entry for your collar so I could get the service record and confirm the tier for my file."
 
 "And?"
 
@@ -284,7 +284,7 @@ Naomi looked at her.
 
 "How many."
 
-"Four of the six took something through. Two we're not certain about. Of the four — " She stopped. "I checked all four on Friday night. I was up until two in the morning doing it because once you have the idea you cannot go to sleep with it. All four objects are absent from every registry they should be in. A watch, in 2791. A prosthetic hand with a serial number, in 2798. A collar, in 2803. And a set of house keys that were registered because they were part of an estate inventory, in 2806."
+"Four of the six took something through. Two we're not certain about. Of the four — " She stopped. "I checked all four last night. I was up until two in the morning doing it because once you have the idea you cannot go to sleep with it. All four objects are absent from every registry they should be in. A watch, in 2791. A prosthetic hand with a serial number, in 2798. A collar, in 2803. And a set of house keys that were registered because they were part of an estate inventory, in 2806."
 
 "Nobody ever checked."
 
@@ -338,7 +338,7 @@ And there it was. Naomi did not answer immediately, and Hana saw the pause, and 
 
 "Why."
 
-"Because I have run an office for twenty years that does not tell families anything, and I told you everything on Friday afternoon before I had authorization to tell you any of it, and I have been back three times since, and none of those visits are in a system anywhere." She was still entirely level. "So no. It isn't normal. It's a departure from twenty years of practice, and the practice existed for reasons that were not all cowardly, and I broke it in about forty seconds standing in your shop door."
+"Because I have run an office for twenty years that does not tell families anything, and I told you everything yesterday afternoon before I had authorization to tell you any of it, and I have been back three times since, and none of those visits are in a system anywhere." She was still entirely level. "So no. It isn't normal. It's a departure from twenty years of practice, and the practice existed for reasons that were not all cowardly, and I broke it in about forty seconds standing in your shop door."
 
 "Why did you?"
 
@@ -380,15 +380,15 @@ I have thought a great deal about the next four minutes and I still do not know 
 
 "That's the pitch."
 
-"That's the pitch, and I want to be honest that I am making it in this room on purpose." She glanced, briefly, at Samuel. "Not to ambush you. Because you refused me in a basement where the only person in the room was you, and I don't think that was the wrong answer to the question I asked. I think I asked the wrong question. On Tuesday I asked whether you wanted to come and work for an office. I'm asking now whether you want the map."
+"That's the pitch, and I want to be honest that I am making it in this room on purpose." She glanced, briefly, at Samuel. "Not to ambush you. Because you refused me in a basement where the only person in the room was you, and I don't think that was the wrong answer to the question I asked. I think I asked the wrong question. Yesterday I asked whether you wanted to come and work for an office. I'm asking now whether you want the map."
 
 Hana did not answer.
 
-I have known her since I was seventeen. I have watched her turn down two research placements, one of them with a name on it that would have set her up for life, because they wanted her to work on somebody else's problem. I have watched her refuse to be helped in about a hundred smaller ways. And I sat in that flat and I watched her not answer for what must have been nine or ten seconds, and I understood that something in her had moved that had not moved on Tuesday.
+I have known her since I was seventeen. I have watched her turn down two research placements, one of them with a name on it that would have set her up for life, because they wanted her to work on somebody else's problem. I have watched her refuse to be helped in about a hundred smaller ways. And I sat in that flat and I watched her not answer for what must have been nine or ten seconds, and I understood that something in her had moved that had not moved yesterday.
 
-Because on Tuesday it had only been Silas.
+Because yesterday it had only been Silas.
 
-That is the whole of it. On Tuesday the reason she was doing this alone was that the work being hers was the only thing keeping him a person instead of a case number, and she had said no to Naomi to protect that, and she had been right. And then a boy went through a bakery window, and a man in a cold shop downstairs said *he was going backwards,* and four objects went missing from four registries between 2791 and 2806, and it is not only Silas anymore. It has not been only Silas since Saturday afternoon. It is eight people and a map and a family in a flat above a closed bakery.
+That is the whole of it. Yesterday the reason she was doing this alone was that the work being hers was the only thing keeping him a person instead of a case number, and she had said no to Naomi to protect that, and she had been right. And then a boy went through a bakery window, and a man in a cold shop downstairs said *he was going backwards,* and four objects went missing from four registries between 2791 and 2806, and it is not only Silas anymore. It has not been only Silas since Saturday afternoon. It is eight people and a map and a family in a flat above a closed bakery.
 
 She said, "I'm not going to answer you today."
 
