@@ -26,9 +26,9 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 22 | Hana — Home | Dec 14 | *What Came Back* | written |
 | 23 | Silas — Barren | Day Thirteen | *The Places That Keep Happening* | **written, v2 accepted** (v1 *Nothing to the East* superseded) |
 | 24 | Hana — Home | Dec 15 | *The Arithmetic of Rare Things* | **DRAFTED — NOT YET READ BY AUTHOR. Provisional; still open to brainstorming and rewriting until the author says it is good.** **Pacing revision in `Beta Chapters/Chapter 24.md`**, awaiting approval before it replaces `Chapters/Chapter 24.md`. |
-| 25 | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
-| 26 | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
-| 27 | Silas — Barren | — | *The Center Holds — Part Two* | drafted, **reference-only, will be altered** |
+| ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
+| ?? | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
+| ?? | Silas — Barren | — | *The Center Holds — Part Two* | drafted, **reference-only, will be altered** |
 
 **"Chapter Seventeen (disambiguated)"** in the v8 doc is the *old* Chapter Seventeen, preserved as reference. **"Chapter Fifteen (disambiguated)"** preserves the uncut original Ch15 containing the Theo material. Both are reference-only and should be deleted once their content is fully migrated.
 
