@@ -1,8 +1,12 @@
 # Patch — Chapter 24: "a Tuesday afternoon" weekday (v1)
 
-**Status:** proposed, awaiting author decision. Not applied to any chapter file.
+**Status: SUPERSEDED by `patch_calendar_weekdays_v1.md`.** This patch assumed the
+collision was confined to Chapter 24. A manuscript sweep found that Chapter 7 states
+"December 3rd was a Tuesday", so Chapter 24 agrees with Chapter 7, and the real
+collision spans Chapters 7, 16, 18, 20 and 24 against the Bible's calendar. Kept for the
+record only; do not act on it.
 
-**Applies to:** `Chapters/Chapter 24.md` (line 469) and `Beta Chapters/Chapter 24.md`
+**Applies to:** `Chapters/Chapter 24.md` (line 469 before promotion; now line 679) and `Beta Chapters/Chapter 24.md`
 (the Silas's-room paragraph, carried over unchanged), plus the Word Import companion.
 
 ## The collision

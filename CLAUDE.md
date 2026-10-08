@@ -24,7 +24,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v17)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v19)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -43,6 +43,14 @@ OTH/
 - **No internal scene-break headers.** A horizontal rule (`***`) is used only to
   mark an **author-approved time skip**. Do not add one without approval.
 - Plain Markdown only; no HTML in chapter files. No emojis anywhere.
+- **Files in `Chapters/` are paste-ready for the V8 Google Doc:** one paragraph
+  per line, **no blank lines anywhere** (not between paragraphs, not after the
+  headings), and no tab indentation. The author copies from the raw file view, and
+  blank lines would have to be deleted by hand.
+- **Every paragraph line ends with two trailing spaces** (a Markdown hard line
+  break). Without them GitHub's rendered preview runs the whole chapter into one
+  paragraph. Headings and `***` time-skip lines get no trailing spaces. The spaces
+  are invisible when pasted into the Google Doc.
 
 ### Delivery versions
 
@@ -59,7 +67,9 @@ The author reads chapters in two forms. When delivering a chapter, produce both:
   `Beta Chapters/Chapter ## (Word Import).md`. Never write a draft straight into
   `Chapters/`.
 - **Only when the author says the chapter is good**, copy the phone-readable Beta
-  file over `Chapters/Chapter ##.md`.
+  file over `Chapters/Chapter ##.md` **with every blank line removed** and **two
+  trailing spaces added to each paragraph line** (not headings or `***`), and
+  confirm the word count is unchanged.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 
@@ -150,6 +160,17 @@ The POVs must read distinctly. **Voice bleed is the highest-priority error.**
 - Her tic is her ears. **She never turns a cup — that tic belongs to Scarlett.**
 - Sits inside silences without filling them.
 
+## Cinematic rules and voice privileges
+
+Bible **Section VII-c (Cinematic Rules)** and **VII-d (Voice Privileges)** apply to
+Chapter One V9 and every new chapter. In short: scenes should be physically
+performable; cut a second explanation of a beat that already landed; one sharp
+image rather than three; name emotions less; long speeches need a reason nobody
+interrupts; vary chapter endings; recurring beats must change state; thin the
+shared tics (*"the way X does Y,"* corrective *"not X, but Y,"* placeholder
+*"something,"* stacked em-dash refinements). **Bulk still wins on length**; these
+rules decide what fills it. Read the Bible sections for the full text.
+
 ## Dialogue
 
 - **No more than two consecutive unattributed exchanges.** Use physical action
@@ -219,7 +240,8 @@ The POVs must read distinctly. **Voice bleed is the highest-priority error.**
 
 Before presenting any chapter:
 
-1. Re-read Section VII and VII-b of the Bible and cross-reference the draft.
+1. Re-read Sections VII, VII-b, VII-c and VII-d of the Bible and cross-reference
+   the draft.
 2. Run a grep sweep and fix every hit, then re-run after each fix. At minimum:
 
 ```bash
@@ -235,6 +257,8 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 
 3. Check date and day-number continuity against the Bible's chapter map.
 4. Check attribution stacks (more than two unattributed exchanges in a row).
+5. When promoting into `Chapters/`, confirm no blank lines remain:
+   `grep -cE '^[[:space:]]*$' "Chapters/Chapter NN.md"` should print `0`.
 
 ## Git
 
