@@ -2,8 +2,10 @@
 
 **Status:** proposed, awaiting author decision. Not applied to any chapter file.
 
-**Applies to:** `Chapters/Chapter 24.md` (line 41) and `Beta Chapters/Chapter 24.md`
-(the same sentence, carried over unchanged), plus the Word Import companion.
+**Applies to:** Chapter 24 only: `Chapters/Chapter 24.md` (line 53 since the pacing
+revision was promoted; line 41 in the original draft), plus the identical
+`Beta Chapters/Chapter 24.md` and its Word Import companion. Chapter 8's two lines are
+the sanctioned use and are not affected.
 
 ## The collision
 
