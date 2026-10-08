@@ -47,6 +47,10 @@ OTH/
   per line, **no blank lines anywhere** (not between paragraphs, not after the
   headings), and no tab indentation. The author copies from the raw file view, and
   blank lines would have to be deleted by hand.
+- **Every paragraph line ends with two trailing spaces** (a Markdown hard line
+  break). Without them GitHub's rendered preview runs the whole chapter into one
+  paragraph. Headings and `***` time-skip lines get no trailing spaces. The spaces
+  are invisible when pasted into the Google Doc.
 
 ### Delivery versions
 
@@ -63,8 +67,9 @@ The author reads chapters in two forms. When delivering a chapter, produce both:
   `Beta Chapters/Chapter ## (Word Import).md`. Never write a draft straight into
   `Chapters/`.
 - **Only when the author says the chapter is good**, copy the phone-readable Beta
-  file over `Chapters/Chapter ##.md` **with every blank line removed**
-  (`sed '/^[[:space:]]*$/d'`), and confirm the word count is unchanged.
+  file over `Chapters/Chapter ##.md` **with every blank line removed** and **two
+  trailing spaces added to each paragraph line** (not headings or `***`), and
+  confirm the word count is unchanged.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 
