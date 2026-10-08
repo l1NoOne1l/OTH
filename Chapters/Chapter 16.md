@@ -90,7 +90,7 @@ I had prepared for this question. I had prepared for the version of it that came
 
 "Have you tried to contact him."
 
-"His Director has been off the grid since Thursday evening. There is no contact to attempt."
+"His Director has been off the grid since Sunday evening. There is no contact to attempt."
 
 "Of course. That was a poorly phrased question. I apologize." She tapped something into the screen above her tag. "Let me try again. Have you, in the six days since Silas's Director was removed from the public grid, engaged in any activity intended to locate him."
 
