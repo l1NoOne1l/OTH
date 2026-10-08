@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v18
+# ON THE HORIZON — Story Bible v19
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v18:** **Chapter One V9 (cinematic rewrite, ~9.0k) is in `Chapters/Chapter 01.md`**, replacing the earlier ~10.0k version. The author's **V9 Cinematic Rules patch is integrated**: new **Section VII-c (Cinematic Rules)** and **Section VII-d (Voice Privileges)** govern Chapter One V9 and every new chapter from here on; the *"You take up so much space"* motif gains a recurrence log; and the tracker records the hybrid V9 plan and the approved Prologue compression. **All chapter files in `Chapters/` are now paste-ready**: one paragraph per line, no blank lines. **The calendar patch and the knees patch are applied** by the author, with one weekday line left in Ch20 (see tracker).
 
 **What changed from v17:** **Ch24 *The Arithmetic of Rare Things* is ACCEPTED** in its pacing revision (~16.8k) and now lives in `Chapters/Chapter 24.md`. Every Ch24 detail tagged *provisional* in earlier versions is now settled canon, including the names **Emery, Hedley and Helvin**, the figure of **417** gold Deluxes, Fell Street as the build site, and the withdrawn protection detail. **The Center Holds Parts One and Two, and the Home chapter between them, are now unnumbered (`??`)**: the author has placed them later than Ch25, with exact positions undecided. Ch25 is therefore a new chapter to brainstorm, not *The Center Holds*. A manuscript sweep found a **home-timeline weekday collision across Chapters 7, 16, 18, 20 and 24**, now filed as `patch_calendar_weekdays_v1.md`; it supersedes the narrower Ch24 Tuesday patch.
 
@@ -528,7 +530,8 @@ Characters do not think in chapter numbers, and narration does not use author-fa
 - **Check for existing material before brainstorming anything net-new.** Three times now a "new" chapter turned out to duplicate banked or written material. Search the manuscript first.
 - **Two versions delivered for every chapter** — phone-readable markdown (no tabs, blank lines between paragraphs) and Word-import markdown (tab-indented, paragraphs joined).
 - **Chapter file naming (v17).** Every chapter file is named **`Chapter ##.md`**, zero-padded: `Chapter 01.md` … `Chapter 24.md`, and the same for all future chapters. The Word-import companion is `Chapter ## (Word Import).md`. The front matter (`00a-view-into-the-future.md`, `00b-prologue.md`) keeps its original names. The heading inside the file is unchanged: *Chapter Twenty-Four — The Arithmetic of Rare Things*.
-- **Beta workflow (v17).** Every new chapter, expansion or revision is written first to the **`Beta Chapters/`** folder, never straight into `Chapters/`. Both delivery versions live there. **Only when the author says the chapter is good** is the phone-readable Beta file copied over the matching file in `Chapters/` (for example, `Beta Chapters/Chapter 24.md` → `Chapters/Chapter 24.md`). **If the author has not explicitly approved, ask before overwriting.** Never promote on inference.
+- **Paste-ready chapter files (v19).** Every file in `Chapters/` has **one paragraph per line and no blank lines anywhere** (not between paragraphs, not after the headings), and no tab indentation. The author copies chapters from the raw file view into the V8 Google Doc, and blank lines would have to be deleted by hand. The Beta phone-readable copy keeps its blank lines for reading. Note: GitHub's rendered preview runs paragraphs together in these files; the raw/code view shows them correctly.
+- **Beta workflow (v17).** Every new chapter, expansion or revision is written first to the **`Beta Chapters/`** folder, never straight into `Chapters/`. Both delivery versions live there. **Only when the author says the chapter is good** is the phone-readable Beta file copied over the matching file in `Chapters/`, **with every blank line removed** and the word count checked unchanged (v19), (for example, `Beta Chapters/Chapter 24.md` → `Chapters/Chapter 24.md`). **If the author has not explicitly approved, ask before overwriting.** Never promote on inference.
 - **Bible updates happen on user request**, not automatically.
 - **Continuity collisions are separate patch artifacts**, never silently absorbed into a chapter file.
 - **MANDATORY PRE-DELIVERY CHECK.** Before presenting any chapter, **read Section VII of this Bible directly and cross-reference it against the draft.** Then run the grep sweep for: banned sky language, the reserved gesture, retired cadences, sole-device violations, meta/fourth-wall references, *load-bearing*, attribution stacks, voice-bleed constructions, and date/number continuity. Re-run after every fix.
@@ -548,9 +551,60 @@ Characters do not think in chapter numbers, and narration does not use author-fa
 
 ---
 
+## VII-c. CINEMATIC RULES (adopted for Chapter One V9 and every new chapter going forward)
+
+*Added in v19 from the author's V9 Cinematic Rules patch. Nothing here retires an existing rule. Where a rule below seems to pull against bulk, **bulk wins on length and these rules decide what fills it.***
+
+**The governing principle.** A novel whose scenes feel physically performable — not a screenplay disguised as a novel. Keep interiority that gives the reader something the imaginary camera cannot. Cut interiority that only explains what the camera already caught.
+
+**1. The actor test.** For any sentence that interprets a beat: could an actor show this with face, hands, posture, movement or silence? If yes, the sentence is a candidate for cutting.
+
+**2. Cut the second explanation.** If a gesture, prop or line of dialogue has already landed, do not follow it with a sentence explaining what it meant. Never announce a choice before the character makes it (no "I felt the exact moment I made the wrong choice").
+
+**3. One sharp image over three accurate ones.** When a moment gets a comparison, give it one. Do not refine it with a second image and qualify it with a third.
+
+**4. Does the scene get weaker without it?** The V9 cutting question. Good sentences standing between two better moments are cut even when they are beautiful.
+
+**5. Name emotions less.** Prefer physical evidence (a cup set down on the grass, fingers unclenching one at a time) to emotional vocabulary.
+
+**6. Long speeches need a reason the listener does not interrupt** — fear, authority, shock, affection, a crowd. If there is no reason, let someone interrupt, deflect, or answer the wrong part. Informational dialogue becomes conflict when somebody resists it.
+
+**7. Let characters misunderstand, evade and push back.** Preferred shape: *A attempts → B deflects → A gets irritated → B reveals what they are actually afraid of*, over *A explains → B understands → B agrees.*
+
+**8. Vary chapter endings.** Not every chapter closes on a lyrical object or quiet realization. Rotate in: mid-argument, an unanswered question, an interruption, a joke, a hard cut after a reveal, a mundane action, one brutally simple sentence. *(Chapter One V9 now ends on a joke and a late laugh.)*
+
+**9. Recurring beats must change state.** A returning object, line or ritual should mean something different each time it appears, not prove the same feeling again.
+
+**10. Species physicality is an acting tool, not a tag.** Ears, horns, feathers, tails and body size can carry emotion, but no single cue (e.g., Silas's ears flattening) more than once or twice per chapter.
+
+**11. Every lore-heavy scene needs one simple emotional question underneath it.** The reader should not need to understand an anomaly to understand why the scene matters.
+
+---
+
+## VII-d. VOICE PRIVILEGES (extends the Voice Differentiation hard rule)
+
+Each POV owns certain sentence habits. Outside its owner's chapters, a habit should be rare or absent.
+
+| POV | Owns | Should borrow rarely or never |
+|---|---|---|
+| **Silas** | Rationalization, elaborate comparison, long sensory sentences, talking himself into things in real time | Itemizing, numbered decomposition, precision flags |
+| **Hana** | Exact correction, qualification, technical precision, itemized observation | Elaborate lyrical comparison, hedging |
+| **Kevin** | Concrete everyday analogies, hedges, spatial observation, self-deprecation, sentences he abandons and restarts | Polished rhetorical structures, itemizing |
+| **Aiden** | Emotional leakage, unfinished thoughts, circular and associative thinking, memory tangents | Clean analytical summary |
+
+**Under pressure, voices diverge further:** Hana becomes more precise and controlled; Kevin becomes more verbal and less organized; Aiden becomes shorter, more exposed, grammatically incomplete; Silas rationalizes harder and reaches for the solvable thing.
+
+**Shared tics to thin across all POVs:** "the way X does Y," corrective "not X, but Y," "something" as a placeholder noun, stacked em-dash refinements. *(Chapter One V9 benchmarks: "the way" 23 → 12; "something" 35 → 18.)*
+
+---
+
 ## VIII. RECURRING MOTIFS
 
 - **"You take up so much space."** Kevin's line in the courtyard, two months pre-tear. **Paid off in Ch18:** Kevin apologizes to an empty room and reframes it — what Silas took up was *the space where somebody looks after you.*
+  - **Recurrence log (v19).** Each return must change what the line means.
+    - *Chapter One (origin):* an accusation. Kevin means privilege and guilt that costs nothing.
+    - *Chapter Eighteen (payoff):* an apology to an empty room. What Silas took up was the space where somebody looks after you.
+    - *Future uses:* log here, with what the line means at that point.
 - **The box on the high shelf.** Aiden in Ch12, Silas independently in his own POV. Neither knows the other used it.
 - **The acoustic guitar.** Repaired Day Four, the first thing fixed because it was nice rather than useful. **A clock:** Lucas holds it in the mornings without playing, Luna hums in the afternoons, Silas plays after dinner, Scarlett listens at the window without turning. *"A place that has a guitar in the corner is a different kind of place."*
 - **The roof.** Luna's ritual space, now shared. Where true things are said out loud so they have to stand on their own. Counterpart to Scarlett's window.
@@ -594,6 +648,9 @@ Characters do not think in chapter numbers, and narration does not use author-fa
 
 - **View Into The Future:** audited — clean.
 - **Prologue through Chapter Seven:** REVISED and approved.
+- **Hybrid V9 plan adopted (v19).** Chapter One revised now as the cinematic test case; Sections VII-c and VII-d apply to every new chapter; the full V9 cinematic line pass across the manuscript is deferred until the draft is complete.
+- **Chapter One — V9 cinematic pass, brought into `Chapters/`** (~9.0k, down from ~10.0k) at the author's request. Ends on a joke and a late laugh. **Formatting note:** its heading reads `# **CHAPTER ONE**` rather than the house form `# Chapter One`; left as the author wrote it.
+- **Prologue:** compression to a short in-world Network document **approved in principle (Fork A3). Not yet drafted.**
 - **Chapter Eight — REWRITTEN and approved** (~11.4k). Palms-open gesture appears here once, its only sanctioned use.
 - **Chapter Ten — REWRITTEN and approved** (~4.9k, short by design).
 - **Chapter Eleven — REWRITTEN and approved** (~7.7k).
@@ -611,11 +668,10 @@ Characters do not think in chapter numbers, and narration does not use author-fa
 - **Chapter Twenty-Three — WRITTEN, v2 accepted** (~7.2k), *The Places That Keep Happening*. Day Thirteen. **v1 (*Nothing to the East*, ~9.8k) is superseded** — it was diagnosed as a reaction chapter in which six scenes asked one question and nothing changed state; the repetition the author flagged (eighteen uses of *I don't know*, nine hand references, five stutters) was the symptom. v2 changes four things on the page: the courtyard test, the reserve spend, the site map, and the Greave market sighting. Budgets held: **one stutter, three hand references, four uses of *I don't know*.** Cut from v1 and bankable: Theo asking for his father's collar in daylight, and Lucas washing a clean cup.
 - **Chapter Twenty-Four — WRITTEN, pacing revision ACCEPTED** (~16.8k), *The Arithmetic of Rare Things*. Hana, December 15th. **The first draft (~8.6k) is superseded**; the author found it too fast. Accepted as written, including its five-scene shape (Aiden's dorm, Ost's answer, the ledger-room build decision, Naomi as director, the suite) and the names **Emery, Hedley, Helvin** and the figure of **417** gold Deluxes. Silas still has no surname on the page.
   - **PACING REVISION — ACCEPTED and promoted to `Chapters/Chapter 24.md`**; the Beta copies remain, and the Word Import companion lives only in `Beta Chapters/` (~16.8k, up from ~8.6k, +95%; slightly over the +50–90% benchmark, with the author's go-ahead on length). The author found the first draft too fast. Diagnosis: about a dozen state changes in 8.6k words, findings delivered as speeches, summary standing in for scenes, retrospective framing, hard cuts between locations, and Hana's body dropping out mid-chapter. **Dialogue preserved verbatim** (all 242 original lines; none added). Changes are in narration only: Ost's answer is staged ledger by ledger, with Hana reading each figure herself and the printed Ministry return brought out last; the Eldergrove no-history finding gets its own beat (the parcel index with its tabs); Marguerite's four minutes are on the page; the site argument happens standing under the paper map, where the greenhouse has no pin; connective travel added (Hana's lab at dawn re-reading her own *brace against* note, the shuttle in and out, the empty lift lobby planted before the guards question); an envelope of six figures carries the findings into the suite; Hana's body is anchored throughout (cold hands, the implant ache, the half-intensity cost felt in the moment). Hindsight lines cut or moved into the moment. **Option G was declined:** the withdrawn protection detail stays in Ch24. Small narrative additions, accepted with the chapter: Hana visits her lab before the shuttle; Marguerite actually starts the estates on the 15th, not Monday; Hana leaves her written form with Ost because nothing leaves the floor; Hana learns the desk marmot's name from Naomi.
-- **Continuity patches outstanding (v18):**
-  - `patch_ch24_knees_gesture_v1.md`: **Chapter 24 only** (line 53). Aiden's *hands flat on his knees* sits close to the reserved bookstore-bench gesture; recommended cut. Chapter 8's lines are the sanctioned use and are unaffected.
-  - `patch_calendar_weekdays_v1.md`: **Chapters 7, 16, 18 (soft), 20 and 24.** December 9th is fixed as a Saturday by the bakery motif, which makes December 3rd a Sunday. Ch7 says Tuesday, Ch16 has Hana say Thursday, and Ch20 calls December 9th both Friday and Tuesday. Recommended: conform to the Bible calendar (Ch20's are mostly *yesterday*). Several lines are dialogue, for the author to edit by hand.
+- **Continuity patches (status as of v19):**
+  - `patch_ch24_knees_gesture_v1.md`: **APPLIED by the author** (option C: *"He looked at the floor for a while."*).
+  - `patch_calendar_weekdays_v1.md`: **APPLIED by the author** across Chapters 7, 16, 18, 20 and 24 (Ch7 took note A1, the Sunday workshop). The canon calendar now holds: Dec 3 Sunday, Dec 9 Saturday, Dec 10 Sunday, Dec 12 Tuesday, Dec 14 Thursday, Dec 15 Friday. **One line the patch missed is still outstanding:** Ch20, Naomi's dialogue *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"*. Dialogue, for the author to edit by hand.
   - `patch_ch24_tuesday_weekday_v1.md`: **superseded** by the calendar patch; kept for the record.
-  - **Author decision pending** on the active two.
 - **DISCARDED:** the December 11th Kevin chapter (diffuser/hoodie errand).
 - **Continuity patch outstanding:** `patch_ch8_dateline_v1.md` — Ch8's "November 2809" becomes "the third of December, 2809." **Author integration pending.**
 - **Reference-only sections to delete once migrated:** *Chapter Fifteen (disambiguated)* and *Chapter Seventeen (disambiguated)* in the v8 doc.
@@ -624,4 +680,4 @@ Characters do not think in chapter numbers, and narration does not use author-fa
 
 ---
 
-*End of Story Bible v18.*
+*End of Story Bible v19.*
