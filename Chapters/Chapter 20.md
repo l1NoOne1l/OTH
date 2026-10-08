@@ -394,7 +394,7 @@ She said, "I'm not going to answer you today."
 
 "I didn't expect you to."
 
-"I want to be clear about why, because I don't want you leaving here with the wrong version." Hana's voice was very steady. "It isn't that I'm weighing it. I've been weighing it since Tuesday and I've been losing. It's that if I say yes in this room, in front of them, on the afternoon their father gave me the best information I've had — then I'll never know afterward whether I meant it or whether I just couldn't stand to be the only person in the room not helping." She looked at Naomi. "I'd rather decide it in the basement. Alone. Where it's boring."
+"I want to be clear about why, because I don't want you leaving here with the wrong version." Hana's voice was very steady. "It isn't that I'm weighing it. I've been weighing it since yesterday and I've been losing. It's that if I say yes in this room, in front of them, on the afternoon their father gave me the best information I've had — then I'll never know afterward whether I meant it or whether I just couldn't stand to be the only person in the room not helping." She looked at Naomi. "I'd rather decide it in the basement. Alone. Where it's boring."
 
 Naomi Tessen looked back at her, and for the first time all afternoon something in her ears moved.
 
