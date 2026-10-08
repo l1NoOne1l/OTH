@@ -82,7 +82,7 @@ She had not raised her voice. The line about lying had been delivered in exactly
 
 I had prepared for this question. I had prepared for the version of it that came with a folder of evidence and a tone of accusation. I had not prepared for the version that came in a casual lab visit from someone who did not need a folder and was not accusing me of anything. I produced the rehearsed answer.
 
-"Thursday. The third. In the dining hall, at lunch. He went to the greenhouse afterward. I saw him walking that way. I did not see him after that."
+"Sunday. The third. In the dining hall, at lunch. He went to the greenhouse afterward. I saw him walking that way. I did not see him after that."
 
 "And you have not had contact with him since."
 
