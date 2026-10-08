@@ -24,7 +24,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v17)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v19)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -155,6 +155,17 @@ The POVs must read distinctly. **Voice bleed is the highest-priority error.**
 - Her tic is her ears. **She never turns a cup — that tic belongs to Scarlett.**
 - Sits inside silences without filling them.
 
+## Cinematic rules and voice privileges
+
+Bible **Section VII-c (Cinematic Rules)** and **VII-d (Voice Privileges)** apply to
+Chapter One V9 and every new chapter. In short: scenes should be physically
+performable; cut a second explanation of a beat that already landed; one sharp
+image rather than three; name emotions less; long speeches need a reason nobody
+interrupts; vary chapter endings; recurring beats must change state; thin the
+shared tics (*"the way X does Y,"* corrective *"not X, but Y,"* placeholder
+*"something,"* stacked em-dash refinements). **Bulk still wins on length**; these
+rules decide what fills it. Read the Bible sections for the full text.
+
 ## Dialogue
 
 - **No more than two consecutive unattributed exchanges.** Use physical action
@@ -224,7 +235,8 @@ The POVs must read distinctly. **Voice bleed is the highest-priority error.**
 
 Before presenting any chapter:
 
-1. Re-read Section VII and VII-b of the Bible and cross-reference the draft.
+1. Re-read Sections VII, VII-b, VII-c and VII-d of the Bible and cross-reference
+   the draft.
 2. Run a grep sweep and fix every hit, then re-run after each fix. At minimum:
 
 ```bash
