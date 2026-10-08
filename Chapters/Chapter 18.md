@@ -6,7 +6,7 @@ The dining hall chairs aren't built for me.
 
 That's not a complaint, it's just a fact I've had six years to get used to. You sit down and the back of the chair hits you across the shoulder blades instead of behind them, so you either hunch forward over the table or you sit up straight and lean on nothing. I sit forward. Everybody assumes it means I'm interested in my food.
 
-I'd been at the end of the near row for about twenty minutes with a tray I wasn't making much progress on. Chicken thing. Rice. The green beans they do on Tuesdays that have been in the warmer since lunch and have gone the color of an old coat. I ate it the way you eat when eating is on the list of things you have to get through before the day's over.
+I'd been at the end of the near row for about twenty minutes with a tray I wasn't making much progress on. Chicken thing. Rice. The green beans they do on Saturdays that have been in the warmer since lunch and have gone the color of an old coat. I ate it the way you eat when eating is on the list of things you have to get through before the day's over.
 
 The hall was maybe a quarter full. It empties out after five and doesn't fill again, so what's left at that hour is the people who don't have anywhere to be after, which lately is me. The light was coming in low and flat across the tables from the west windows and putting long shadows off everything, the salt shakers, the tray rails, all of it stretched out sideways. Outside the tall glass the trees along the walkway were starting to come up violet the way they do around five, and past them the tiered part of the skyline had already gone dark against the sky, and the sky was doing nothing special.
 
