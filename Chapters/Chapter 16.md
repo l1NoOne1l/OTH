@@ -296,7 +296,7 @@ I had promised him in November that I would not go to thin spot locations alone.
 
 I was breaking it now.
 
-I was breaking it because Aiden was thinner than he should be and because Aiden had been deferring small decisions and because Aiden was, at this exact moment in his Tuesday afternoon, in his dorm or in workshop or on the path between the two, carrying a weight that had been moving him forward only because nobody had asked him to set it down, and the version of this afternoon that involved bringing him to Thornfield to look at a thin spot with me was a version that would cost him more than I was willing to spend of him.
+I was breaking it because Aiden was thinner than he should be and because Aiden had been deferring small decisions and because Aiden was, in his Saturday afternoon, in his dorm or in workshop or on the path between the two, carrying a weight that had been moving him forward only because nobody had asked him to set it down, and the version of this afternoon that involved bringing him to Thornfield to look at a thin spot with me was a version that would cost him more than I was willing to spend of him.
 
 I would tell him later. I would tell him when I knew what I had found. I would tell him in a way that gave him the information without giving him the burden of having been the witness, because Aiden being the witness to one more piece of this was, today, more than I was prepared to ask of him.
 
