@@ -1,6 +1,6 @@
 # Patch — Barren City year arithmetic (v1)
 
-**Status:** for author decision. Nothing in any chapter has been changed.
+**Status:** **APPLIED (option A, author request).** `Chapters/Chapter 08.md` now reads "We're in 3307 now". The Barren City present is 3307; the Scorch stays 3301.
 
 **Found while:** revising Chapter 25 (Luna's account of the Halls and Lucas's mother).
 

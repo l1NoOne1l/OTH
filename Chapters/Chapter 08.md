@@ -161,7 +161,7 @@ Scarlett listened without interrupting. She had sat down on the edge of a table 
 When I finished, the silence lasted longer than any of the previous ones.  
 "So you're from the past," Scarlett said finally. Not a question.  
 "I think so. The campus records I would have access to stopped at November 2809. That's when I left."  
-"The Scorch happened in 3301," Scarlett said. "Almost five hundred years after you. We're in 3305 now — about four years after the bunker doors opened." She paused, letting the numbers settle. "You jumped five hundred years forward and landed in a heatwave's leftovers."  
+"The Scorch happened in 3301," Scarlett said. "Almost five hundred years after you. We're in 3307 now — about four years after the bunker doors opened." She paused, letting the numbers settle. "You jumped five hundred years forward and landed in a heatwave's leftovers."  
 Five hundred years.  
 I had braced for years. I had braced for decades. I had not braced for centuries. The number was too large to process. I filed it away and kept listening.  
 "The Scorch was a solar event," Scarlett continued. "A massive wave of heat from the sun — not a normal flare, something bigger, something the meteorologists tracked for over a year before it hit. The Network built underground bunkers across the planet. Everyone who could get in, got in. Everyone who couldn't —" She did not finish the sentence. She did not need to. "The bunkers held. We were underground for over two years while the surface burned. When the doors opened, this is what we found."  
