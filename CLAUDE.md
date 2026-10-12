@@ -24,7 +24,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v19)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v20)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -54,22 +54,31 @@ OTH/
 
 ### Delivery versions
 
-The author reads chapters in two forms. When delivering a chapter, produce both:
+**Two files for every piece of drafted story** (chapters, expansions, revisions,
+new scenes) in GitHub chapter work. Both carry identical text; only the layout
+differs.
 
-- **Phone-readable:** no tabs, blank line between paragraphs.
-- **Word-import:** paragraphs joined directly (no blank line), first-line tab
-  indentation.
+- **Reading copy** — `Chapter ##.md`: the clean, normal-looking version. No tabs,
+  a blank line between paragraphs, so it reads comfortably in GitHub's rendered
+  view and on a phone.
+- **Copy-paste copy** — `Chapter ## (Copy-Paste).md`: built for *Select All* and
+  paste into Google Docs. One paragraph per line, **no blank lines anywhere**,
+  no tab indentation, and two trailing spaces on every paragraph line (not on
+  headings or `***`). The author copies it from GitHub's **Raw** view.
+
+The older Word-import version (tab-indented) is retired for GitHub chapter work;
+the copy-paste copy replaces it.
 
 ### Beta workflow
 
-- Every new chapter, expansion or revision goes into **`Beta Chapters/`** first:
-  `Beta Chapters/Chapter ##.md` (phone-readable) and
-  `Beta Chapters/Chapter ## (Word Import).md`. Never write a draft straight into
+- Every new chapter, expansion or revision goes into **`Beta Chapters/`** first,
+  as the two files above: `Beta Chapters/Chapter ##.md` and
+  `Beta Chapters/Chapter ## (Copy-Paste).md`. Never write a draft straight into
   `Chapters/`.
-- **Only when the author says the chapter is good**, copy the phone-readable Beta
-  file over `Chapters/Chapter ##.md` **with every blank line removed** and **two
-  trailing spaces added to each paragraph line** (not headings or `***`), and
-  confirm the word count is unchanged.
+- **Only when the author says the chapter is good**, copy the Beta copy-paste
+  file over `Chapters/Chapter ##.md` (it is already in the paste-ready format:
+  no blank lines, two trailing spaces on each paragraph line), and confirm the
+  word count matches the reading copy.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 
@@ -257,11 +266,18 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 
 3. Check date and day-number continuity against the Bible's chapter map.
 4. Check attribution stacks (more than two unattributed exchanges in a row).
-5. When promoting into `Chapters/`, confirm no blank lines remain:
-   `grep -cE '^[[:space:]]*$' "Chapters/Chapter NN.md"` should print `0`.
+5. Confirm the copy-paste file has no blank lines, both in Beta and after
+   promotion: `grep -cE '^[[:space:]]*$' "Beta Chapters/Chapter NN (Copy-Paste).md"`
+   (and the same for `Chapters/Chapter NN.md`) should print `0`.
 
 ## Git
 
+- **Always hand the author a merge link.** Every time you create, change or
+  delete anything in the repo, commit it, push it, and open a pull request into
+  the repo's default branch (currently `claude/clever-pasteur-v1655k`; there is
+  no `main`), or update the open one for your branch. End your reply with a direct
+  link to that pull request so the author can review and merge in one click.
+  Never finish a repo task without that link.
 - Keep commits focused (one chapter, one revision pass, or one patch per commit).
 - Clear messages such as `Add chapter 23 draft`, `Revise chapter 1 opening`,
   `Add ch8 dateline patch`.
