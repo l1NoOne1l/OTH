@@ -223,7 +223,13 @@ rules decide what fills it. Read the Bible sections for the full text.
   how much; every spell is base magic shaped by visualizing and feeling it
   (elements like fire and ice, shields, force, other defensive and destructive
   spells). Categories rank difficulty, not source. Repair is the gentlest form
-  of Molecular Manipulation. See Bible, Magic System, for the open questions.
+  of Molecular Manipulation.
+- **Base magic is always white.** It takes color and shape only from an element
+  (fire is red and shaped like real fire; water is a reflective blue blob).
+  Shields, force, light, lattices, containment and repair stay white. **Void**
+  is shaped base magic (dark violet, cold), easy for Silas because the leaf
+  opened a cold, dark well in him. **Healing is Advanced** and needs some
+  concentration. In 3307 only a few (Lucas) recognize the term *base magic*.
 - **Magic is described by feel, not mechanics.**
 - **Reserved leaf functions** (Teaches, Echoes, Chooses, Transmits, Refuses,
   Anchors) must not appear in prose until a brainstorming pass deploys them.
