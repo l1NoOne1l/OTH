@@ -24,7 +24,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v21)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v22)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -207,7 +207,11 @@ rules decide what fills it. Read the Bible sections for the full text.
   handhelds, tablets, scrolls or second units, for anyone, in either timeline.
   The only exception is Hana's cybernetic eye implants.
 - **Director interface:** double-tap the tag; holographic screens project into
-  the air.
+  the air. Built-in utilities: camera, storage, payments, home integration,
+  flashlight, ruler, measuring tape, compass.
+- **Deluxe perks:** unlimited storage, Network transport (a car if needed),
+  on-call bodyguards, and buying services for others. **Nothing is free for
+  anyone else**; Silas paid for Kevin's upgrade himself.
 - **No Director, no Director features.** Scarlett has no collar and cannot run
   Rook; Silas anchors a feed pane over the worktable before leaving.
 - **Deluxe gold is static, flat and uniform.** Glitter and texture belong only
@@ -215,6 +219,17 @@ rules decide what fills it. Read the Bible sections for the full text.
 - **Tree-choosing and Network Election never cross.** Blessed/Empowered never
   appears on a collar or affects Network standing.
 - **The Tree is alive in 2809.** Never write it dead in a home-timeline chapter.
+- **Base magic is the universal mechanism.** The Tree decides who has magic and
+  how much; every spell is base magic shaped by visualizing and feeling it
+  (elements like fire and ice, shields, force, other defensive and destructive
+  spells). Categories rank difficulty, not source. Repair is the gentlest form
+  of Molecular Manipulation.
+- **Base magic is always white.** It takes color and shape only from an element
+  (fire is red and shaped like real fire; water is a reflective blue blob).
+  Shields, force, light, lattices, containment and repair stay white. **Void**
+  is shaped base magic (dark violet, cold), easy for Silas because the leaf
+  opened a cold, dark well in him. **Healing is Advanced** and needs some
+  concentration. In 3307 only a few (Lucas) recognize the term *base magic*.
 - **Magic is described by feel, not mechanics.**
 - **Reserved leaf functions** (Teaches, Echoes, Chooses, Transmits, Refuses,
   Anchors) must not appear in prose until a brainstorming pass deploys them.
