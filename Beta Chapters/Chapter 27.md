@@ -1,391 +1,279 @@
-# Chapter Twenty-Seven — Line of Sight
+# Chapter Twenty-Seven — The First One Burns
 
 ### Barren City — Day Twenty
 
-I woke with my door open.
+Scarlett gave the talk exactly as long as she had promised it, and not a minute longer.
 
-For a second I did not know why, and lay on the couch cushions looking at the hand's width of corridor between the door and the frame, at the pale strip of morning lying along the floorboards out there, and tried to remember what I had been afraid of. Then I remembered that I had not been afraid of anything. I had left it open for a boy who had not come, and then for no reason I could have defended to anybody, and the building had stood around it all night and let it be open, and nothing had come through it but the cold.
+She held it at the big table after breakfast, with the plates pushed to one end and the civic map unrolled at the other, weighted at its corners with four cups, and Lucas standing over it with his ears forward because he had been up all night on the roof with her and had spent most of it, I suspected, rehearsing. He did not need the map. He put his finger on the long thin oblong in the west, the old tram platform with its fat chalk smudge, and said what everybody at the table already knew, quickly and well, as though it might still be news. Eleven files in a hundred and forty years. Every one of them a person going in. Nobody ever coming out, not one, not ever, until a boy woke up on the concrete there two weeks ago and walked downhill to the Lighthouse.
 
-The cold was considerable. The panels kept the light in and they kept the dawn out, and the rooms on the second floor had lost the little warmth the top glass used to give them in the first hour of the morning, so that the air in the corridor had the stillness of a cellar. I could hear the lobby under me. Not voices; the fire. Somebody had already fed it and the lattice had taken the new heat and was pushing it out along the stones below, and the sound of that came up through the floor as a kind of low, contented tick, like a clock that is pleased with itself.
+"It's the only site on that wall where somebody came back out alive," he said. "The academy hill took Silas, but he came out of a greenhouse. Ferrow Halt put Theo down on its own platform. If there's anything to see, that's where it is."
 
-Down the corridor Theo's door stood open its own hand's width, and his bed was empty and made, the blanket squared at the corners like Luna's, because he had watched her do it once.
+"And the people asking about a boy from the west," Scarlett said, "are asking about him."
 
-He had been counting for both of us for a week. He would know exactly what day it was. I lay there and worked it out myself anyway, slowly, like a sum done on the fingers by somebody who has stopped trusting himself to do it in his head: the square, twelve; the map, thirteen; Vance's week, and the cart, and the tea; and this, the morning after, which was twenty. I said it under my breath. *Twenty.* It did not feel like anything. It felt like a number Theo would have said without looking up.
+She did not look at Theo when she said it. She did not need to. Theo was at the far end of the table in the fifth chair with his hands round his cup, and he did not look up either.
 
-Then I got up, because Scarlett had said *tomorrow*, and tomorrow had arrived without asking whether anybody was ready for it.
+"Nobody goes west," she said. "Not this week. Not this month. I'm not sending anybody to stand on the one place in the city with a description attached to it. That's the talk."
 
-The lobby in the morning, with the panels up, was a different room again. I had got used to it at night, when the cloth over the top glass made the place end at its own walls and the fire seemed bigger for having nothing to compete with. In the morning it was stranger. The light that came in came in only at the edges of the panels, where Luna's stitching had not quite met the frame, in thin bright slots along the tops of the windows like the gaps under a door, and the rest of the room was the color of the fire. You could not tell what time it was by looking. You had to ask somebody, or go up on the roof, or look at Theo, who was at the cooking surface with the apron on and a pan of potatoes going, and who therefore made it seven o'clock.
+Lucas opened his mouth.
 
-Scarlett and Lucas had come down off the roof. Lucas was at the big table with his coat still on and both hands round a cup, in the stunned, damp-eared silence of a wolf who has been awake all night on purpose and does not yet know what to do with the morning. Scarlett was at the board.
+"That's the talk, Lucas."
 
-She had not touched it yet. She was standing in front of it with the chalk in her hand, looking at the six categories down the left side and the stroke through ROUTE and the larger line underneath, WAY BACK, with nothing written after it. She had written nothing after it last night either. I watched her look at the empty space and not fill it, and then put the chalk down on the ledge, and turn round.
+He closed it. His ears went down a fraction and came back up, which was Lucas agreeing to something he hated, and he began rolling the map in from the corners, lifting the cups off one at a time.
 
-"Eat," she said to the room. "Then we talk."
+I should have let it end there. But the map was still half open and the platform was still showing, and something in me that had been sitting very still all through Lucas's speech wanted to put a fact on the table that the files did not have, and I said, "He was there for nearly an hour before he moved. In the rain. He thought he'd fallen at the shop and hit his head, so he sat on the concrete waiting for his dad to come out and shout at him. He grabbed the safety rail to get up and it came off in his hands. That's not in any of the eleven files. That's the only account anybody's ever had from the inside of one of those places, and it's —"
 
-We ate. Luna came down with her blanket round her shoulders and her hair flat on one side and sat on the end of the bench and ate potatoes off Theo's pan without waiting for a plate. Nobody talked very much. It was not a silence anybody had arranged. It was only that all five of us knew what the next hour was for, and nobody wanted to spend any of it early.
+"I can tell them myself."
 
-When the plates were stacked Lucas got up and went to the wall.
+Theo had not raised his voice. He had put his cup down, that was all, and said it to the table in the flat level tone he used when Scarlett asked him a question he already knew the answer to.
 
-The map was where he had put it on the thirteenth, the two fabricated sheets pinned between the board and the boarded east window, with his freehand charcoal city on them and the four thick chalk smudges where the files had piled up. In the daylight, before the panels, the map had been easy to read; the light from the top glass had fallen straight across it. Now it stood in the dimmest corner of the lobby, at the far edge of the fire's reach, and the charcoal lines had gone soft and brown and hard to separate from the shadows of the pins.
+"I know," I said. "I was only —"
 
-Lucas leaned in close to it, squinting, his nose almost on the paper.
+"You were telling it." He looked at me then. "It's mine. You weren't there. You were in a greenhouse."
 
-"I cannot see the west district," he said. "I drew the west district. I drew every street in it. And I cannot see it."
+There was a short silence at the table. Luna, on the end of the bench, had gone completely still, as she did when she had decided not to help. Lucas had stopped rolling the map.
 
-I got up and went over and stood beside him, and put my hand out flat a little way from the paper, and let the light come up.
+"I wasn't trying to take it," I said, and heard how it sounded, which was defensive and slightly hurt, the voice of somebody who had been holding a door open and been told he was standing in the way.
 
-I did not think about it. It is the smallest thing I do. The warmth comes up from somewhere under my breastbone and out through the palm the way breath comes out of your mouth on a cold morning, and it gathers above the hand into a soft, slow glow, white, a little loose at the edges, moving in itself like something poured. It does not do anything. That is the point of it. It sits there and it is light. I held it a hand's length off the paper and drew it along the west side of the city, slowly, and the charcoal came up out of the shadow street by street under it, and the tram lines Lucas had copied in from the old civic map, and the long thin oblong at the western edge where the first and fattest of his chalk smudges sat.
+"I know you weren't," Theo said, and that was worse.
 
-Ferrow Halt.
+Scarlett let it sit for exactly as long as it needed to and no longer. Then she stood up, picked up the cups Lucas had taken off the map, and put them in the wash.
 
-Lucas did not look at it. He was looking at my hand.
+"Talk's done," she said. "Cistern's two people. Silas, bird up. Lucas, you've got the stack. Theo's with you." She looked down the table at Theo, flat, not unkind. "Unless you'd rather be somewhere else."
 
-"That's base magic," he said.
+"The stack's fine," Theo said.
 
-I nearly let it go. The light flickered once and steadied. I turned my head and looked at him, and he was not joking, and he was not asking; he had said it the way you say the name of a bird you have only ever seen in a book, quietly, the first time you see one on a fence.
+And that was all it was. A thing that happened at breakfast. The household went back to being a household around it. Luna and I took the carriers out to the cistern and filled them, two by two as Scarlett had ruled, and came back. I put Rook up and anchored the pane over the worktable and watched the west road do nothing for an hour. Lucas opened the anomaly stack at the other end of the worktable and Theo sat in his work chair beside him with a pile of files in his lap, sorting them by street as he had taught all of us to, and within twenty minutes Lucas had said something about a clerk in 3211 who had spelled *Almsgate* four different ways in one report, and Theo had laughed, properly, the high startled laugh of a thirteen-year-old who did not expect to, and Lucas had done the fifth spelling out loud to make him do it again.
 
-"Where did you hear that?" I said.
+He had forgotten about breakfast. I could see that he had. I had not.
 
-"In the bunker. In the archive." He was still watching the light. "There is a primer. A children's one, I think, or a first-year one, I was eleven and I could not tell the difference. It had a drawing on the first page of a hand with a light over it exactly like that, white, a bit untidy round the edges, and under it, *Base magic. On its own it does nothing. Everything you will ever cast begins as this.*" He said the words carefully, as though they had been folded up in him for a long time and he was not sure they would open without tearing. "I read it nine times. I thought it was a story. Like the Tree. I thought it was the kind of thing the Network put in the shelters to make children feel there had once been more to the world than lamps."
+I watched the road and thought about it, like a word said wrong in a language I had thought I spoke. *You were telling it.* I had been. I had told it well. I had been proud of telling it, a little; I had thought I was giving the table something useful, a piece of evidence nobody else had. It had not occurred to me until he said *mine* that it was not mine to give, and it had not occurred to me until he said *you were in a greenhouse* that I had been telling his story as if it were a second version of my own.
 
-"It's not a story."
+In the afternoon he was at the cooking surface.
 
-"No." He laughed, a small surprised exhale. "No, apparently it is a light in my lobby."
+I came down from bringing Rook in and he was already there, with the apron on and his sleeves pushed up past the elbow and a big pot on the back of the surface with steam coming off it, and a bowl, and a fork, and the last six eggs in a row along the edge of the counter like a sentence somebody was in the middle of writing. He did not look round when I came down the stairs. He had a potato on the end of the fork and was pressing it, testing it, as you test a thing you have done a hundred times and know what it is supposed to feel like.
 
-I moved my hand along the map, toward the north. The light went with it. Lucas's eyes went with the light.
+I nearly went past. I had a reason ready; there is always something to do in that lobby. Then I did not go past, and stood at the end of the counter instead, and he glanced at me once and went back to the potato.
 
-"Everything begins as that," he said. "Is it true? The primer said a shield is that, shaped. Force is that, shaped. Fire is that, if you think fire hard enough. It said there was only one thing and a great many shapes. I thought it was a lovely idea and I assumed it was a lie."
+"What are you making?"
 
-"It's true." I did not know how to explain it better than a primer for eleven-year-olds, so I did not try. I let the light in my palm go still, and then I thought, very small, of a flame — the little blue-and-orange flame of a match, nothing more — and the white went warm and red at its heart and drew itself up into the shape of a flame, a real one, the size of my thumb, with a tremor at its tip and a flicker of blue at the root, and stood on the air above my palm and burned.
+"Rounds."
 
-Behind us at the cooking surface, Theo stopped scraping the pan.
+I waited. He drained the pot over the wash, standing back from the steam with his face turned away, and tipped the potatoes into the bowl, and picked up the fork.
 
-I let the flame go white again, and then let the white go out, because the panels were up and fire in my hand was fire in the room, and I had promised Scarlett anything bigger than a hinge went through her first. A match was not bigger than a hinge. I did not want to argue it.
+"Potato rounds," he said. "My dad's. He made them before we opened. In the pan on the back burner, the little one, the one nobody used for the shop." He started mashing, quick and rough, not trying to make it smooth. "Mum came in at six and I came down at seven and we had an hour before the counter, and he'd do these, and we'd eat them standing up. That's all. They're not a bakery thing. Nobody ever bought one. They were just breakfast."
 
-Lucas had his hand over his mouth.
+"Can I help?"
 
-"There is a section," he said through his fingers. "In the same archive. The one I told you about on the staircase, your second day in this building. Molecular templates. Objects that remember what they were. All the postwar texts called it fringe theory and my mother said it was leftover propaganda from the reconstruction." He took the hand away. "You told me then that your repair does that. Surfaces the memory. I have been thinking about that for three weeks. I have been thinking that you were a fringe theory walking around my kitchen."
+He looked at me sideways. It was not friendly and it was not unfriendly. It was the look of somebody deciding whether you were going to be more trouble than you were worth.
 
-"It's not fringe," I said. "It was a course. Second year at Eldergrove. Molecular Manipulation. You change what a thing is by changing what it remembers it is. Repair is the gentlest version. You don't tell the thing anything new. You only remind it." I looked at the map rather than at him, because his face was doing a thing I did not think he would want watched. "I got a merit in it. Professor said my water-to-metal was lumpy."
+"You can mash," he said, and handed me the fork.
 
-Lucas did not say anything for a while.
+I mashed.
 
-"It was a course," he said at last.
+I was bad at it, and Theo told me exactly how, at the time, in order. I held the fork the wrong way. I pressed straight down instead of across, so that the potatoes went flat under the tines and then sprang back up between them unharmed. I got a piece of skin on the end of my thumb and could not get it off and wiped it on the apron he was wearing, which he did not appreciate. After a minute and a half he took the bowl off me and looked into it, and then up at me, with the expression Lucas had worn the week before, when I told him I had the only working camera in the west district and did not know what kind of bird it was.
 
-"It was a course."
+"You don't know how to cook," he said.
 
-"People sat in rows. And took notes. On a thing my mother told me was a lie." He was not looking at the map any more either. He was looking at the floor between his boots, and his ears had gone flat, all the way flat, and stayed there. "I would have liked to tell her that. That's all. I would have liked to go up the corridor and tell her it was a course."
+"I know how to eat."
 
-Nobody in the lobby said anything. Luna, on the end of the bench, had put her cup down. She knew where the corridor went and who had gone up it; she had told me herself, on the roof, two nights ago. She did not get up. She did not go to him. She only sat very still with her hands round her knees and watched the back of his neck, and after a while Lucas breathed out, long, through his nose, and put the heels of both hands into his eyes, and took them away, and turned back to the map with his ears still down.
+"You can blow a hole in a pipe from across a room," he said.
 
-"Light, please," he said. "The west. I want to see the cutting."
+"That's different."
 
-I put the light back up, white and loose and doing nothing, and held it where he could see.
+"How is it *different*?" He was genuinely appalled. He held the bowl against his hip and went back to mashing it himself, faster, and properly, across the bowl and round, the potato giving under the fork into something rough and soft and steaming. "You were at the Academy. You were the *Elected*. You had a whole — Dad said you had a whole floor."
 
-The talk happened at the big table, and it took most of the morning, and Scarlett ran it as she ran everything, which is to say she let everybody say the thing they had come to say and then took the pieces off them one by one and laid them in a row.
+"I had a drone."
 
-Lucas went first, because Lucas could not have gone anywhere else.
+He stopped mashing.
 
-"I want to stand on it," he said. He had the civic map unrolled across the end of the table with four plates weighting the corners, and he had drawn on it in pencil, very lightly, the line of the old tram route coming out of the west district and running along the bottom of a long cutting to the platform at Ferrow Halt. "I have read eleven files. Eleven people went into that place over a hundred and forty years, and I know their names, and their ages, and what the weather was, and the clerks wrote it all down and none of it told me anything. I am done with paper. I want to put my feet on the concrete where he woke up and see what it is like."
+"It made breakfast," I said. "It came out of a cabinet. I said what I wanted and it made it."
 
-"No," Scarlett said.
+Theo looked at me for a long moment with the fork in the potato.
 
-"I have not finished."
+"That's the saddest thing I've ever heard," he said, and went back to mashing, and I could not tell whether he meant it, and then I saw the corner of his mouth, and he did.
 
-"I know. Finish. Then no."
+He cracked the eggs in with one hand, two of them, as Luna had taught him and as, I suspected from how easily he did it, somebody else had taught him first. Salt, from the jar. A pinch of the dried pepper from the bottom of Luna's jar, crumbled between his fingers. He stirred it through with the fork and then put the fork down and reached for the flour that was not there, his hand going to a place on the counter where in some other kitchen there must have been a tin, and closing on nothing, and coming back.
 
-Lucas looked at her. Then he laughed, short, and spread his hands over the map, and finished: the route, the cover, the time on foot, the cutting with its high banks that would hide anybody walking along the bottom of it, the way back up the old service stairs if the bottom was blocked. It was a good plan. It was a very good plan, and he knew it, and he laid it out as though it might still be accepted, and Scarlett listened to all of it with her chin on her fist and did not interrupt once.
+"Dad put flour in," he said. "A spoon. A big one."
 
-"Two hours on foot," she said, when he was done. "Two hours back. On a site that's taken eleven people. In the west, where two of Voidheart's people were asking a market about a boy from the west a week ago. With a man who can't cast anything bigger than a hinge without asking me, and the man who can't keep his voice down." She did not say it unkindly. "No. Not this week. Maybe not this month."
+"We haven't got flour."
 
-"Then what was the talk for?"
+"I know we haven't got flour." He stood and looked at the bowl. "It'll be softer. It'll fall apart a bit. You make them smaller and you don't turn them till they're ready." He said it the way you repeat something you were told, the cadence not quite your own. "That's what he'd say if we ran out. *Smaller, and wait.*"
 
-"For this." Scarlett turned her head and looked down the table at me. "How far does the bird go?"
+He set the little pan on the hottest part of the surface, then moved it a hand's width off toward the edge, where it was cooler, and put the fat in, and waited.
 
-"Half a mile," I said. "From me. A bit less, if there's a lot in the way. Past that the feed breaks up and then it stops."
+I asked him why not the middle.
 
-"And from here to the platform."
+"Because the middle's too hot."
 
-Lucas put his finger on the hotel and his other finger on Ferrow Halt and looked at the scale bar in the corner of the civic map and did the sum in his head, and his face did not like the answer. "Two kilometers and a half. A little more."
+"Wouldn't it cook faster?"
 
-"So the bird doesn't reach from the roof."
+"The *outside* would cook faster." He was patient, in a manner designed to show me how little patience he had. "The outside goes black and the inside's still potato. You want it slow so it goes gold all the way through." He looked at me. "Did your drone not know that?"
 
-"No."
+"My drone never burned anything."
 
-"So somebody walks." Scarlett nodded, as though she had expected that and was only making him say it. "But nobody walks to the platform. Somebody walks to a place where the bird can see the platform. And then the bird walks the rest." She leaned over and put her own finger on the map, on the north lip of the long cutting, about a third of the way back from the platform toward us. There was a small square there, printed in the old municipal red. "What's that?"
+"Then your drone never made these," Theo said. "The first one always burns."
 
-Lucas bent close to it.
+He wet his hands under the tap and took a lump of the potato out of the bowl and rolled it once between his palms, lightly, not pressing, and set it in the pan and flattened it with two fingers, not all the way, so it stayed thick in the middle and went thin and ragged at the edges. It hissed. He did another. They did not match. One was nearly round and the other was the shape of a thumbprint somebody had made in a hurry. He put a third in, smaller, and stood back with his wet hands held up in front of him, dripping, and watched them.
 
-"Signal box," he said slowly. "For the cutting. A little brick tower at the top of the bank, with a room at the top for the man who threw the switches." He measured with his thumb. "Seven hundred meters from the platform. Less, to the near end."
+"Do it," he said.
 
-"Is it standing?"
+I wet my hands and took a lump and rolled it, and it came apart in my palms and stuck to my fingers in a pale paste. He watched me try to get it off my hands and back into a shape and did not help. I got most of it into a ball. I put it in the pan and pressed it with two fingers as he had, and it went flat, all the way, a pale disc with no thick middle at all, and spread at the edges into a lace that started to brown at once.
 
-"It was in spring. I walked past it." He looked up. "Brick. Iron stairs on the outside. The glass is gone. You can see the whole cutting from the top, it's why they put it there."
+"Too hard," he said. "You squashed it."
 
-"Then that's the plan," Scarlett said. "Two of you go to the signal box. You go up the stairs. You put the bird up from the top. The bird goes down the cutting and looks at the platform, and nobody puts a foot on the concrete, and nobody goes within seven hundred meters of it, and when the bird has looked, you bring it down and you come home." She sat back. "That's walking. I know it's walking. I said talk. This is the smallest walk I can make it."
+"You said flatten it."
 
-Luna, who had not said anything yet, said, "And me."
+"I said *don't* flatten it all the way." He wet his own hands again. "Look." He took my wrist, not gently, and turned my hand palm up, and put a lump of potato in it, and closed my fingers over it with his own wet hand so that I could feel how little pressure he meant. "Like that. Like you're holding something that'll break if you squeeze. Then let go."
 
-"You're on the roof."
+I let go. It held its shape. I put it in the pan.
 
-"I am on the roof every day. I would like to be on a walk."
+It was not round. It was the shape of a small bad potato, which Theo pointed out, and then he said that was all right, they were not supposed to match.
 
-"It's west." Scarlett did not look away from her. "I said a month. It's been seven days."
+"Dad said if they all matched, you bought them," he said. "He said that every time Junie tried to do them in a ring. She had a ring from a jar and she'd cut them all out the same and he'd say, *where did you buy these, Junie,* and she'd get furious." He was watching the pan, not me. "Clara never made them at all. She said they were a waste of eggs. She ate the most."
 
-Luna's mouth went tight and then loose again. She did not argue. She had heard the reason the first time, on the night she came in with her lip split, and it was still the reason, and she was too much like Scarlett to argue with a reason that was true. She put her chin on her knees.
+I laughed. I had not expected to, and it came out loud in the lobby, and Theo looked up at me quickly, checking whether I was laughing at his family, and saw that I was not, and something in his shoulders let go.
 
-"Silas and Lucas," Scarlett said. "Silas because the bird only answers to him. Lucas because he has walked that bank and he will not shut up until he has seen it. Two people, there and back by dark, radio on the hour. I'm at the pane." She anchored it with a look at me, and I nodded. "Luna's on the roof. If anybody sees anything at all, the bird comes down and you come home, and we talk about it again in a month."
+"He'd always burn the first one," he said. "Every single day. He'd put it on too soon because he couldn't wait, and it'd burn, and he'd say, *that one's for the pan,* and eat it himself standing at the back door so Mum wouldn't see. Every day. Six years. He never once didn't burn the first one."
 
-That was when Theo, who had been sitting in the fifth chair at the far end of the table all morning without saying one word, put both his hands flat on the table.
+The first one in our pan, his nearly round one, had gone dark at the edge. He leaned over and looked at it, and then he flipped it with the flat knife, and it was black on the underside, properly black, a crust of it, with the gold coming in only at the very middle.
 
-"Am I on it?" he said.
+He looked at it for a while.
 
-He did not say it to Scarlett. He said it to me.
+"There," he said.
 
-I had known it was coming. I had known since the square, since a breakfast eight days ago and a question at this table — *can I come* — and my answer, which had been no, with one real reason, and then a promise I had made him in front of everybody so that I could not take it back later when it was inconvenient. *When there's a next time, I'll tell you straight whether you're on it. I won't make you ask twice.* He was not asking twice. He was asking once, the first time it counted, with his hands flat on the table like Scarlett's and his ears forward and his face showing nothing at all, as a face shows nothing when he has spent a week practicing for a no.
+I asked what else he remembered. About his father, I meant. Not the shop. I did not ask it well; it came out like asking somebody about the weather on a trip they have just come back from, and I knew as I said it that I was asking because I wanted to keep him talking, and that he could probably tell.
 
-Everybody at the table was looking at me. Scarlett was looking at me hardest.
+He did not seem to mind. He told me things while the rounds cooked. That his father sang in the mornings but only songs that he got the words wrong to, and refused to be corrected. That he had a scar across the back of one hand from the oven door that he claimed was a dog bite, for drama, and had never owned a dog. That he did the books on Sunday nights at the kitchen table with his tongue sticking out of the corner of his mouth and Marisa would sit opposite him and do the same with her own tongue to make him stop, and he never noticed, not once, in twenty years.
 
-I had thought about it at the map, while Lucas talked, and I had thought about it while Scarlett laid out the signal box and the seven hundred meters and the radio on the hour. I had known for most of the morning what the true answer was, and I had been waiting to see whether Scarlett would make it a different one.
+"And he'd indicate you," Theo said.
 
-"You're not on the walk," I said.
+"Indicate me."
 
-Theo did not move. His hands stayed flat.
+"When you went past. On Saturdays. You and the collie and the one with the eyes." He flipped the second round, which was gold. "He'd see you coming up the street and go, *there's the Elected,* and point at you through the window, with the tray in his other hand. And Mum would say *Sam, don't point,* every time. And he'd say, *I'm not pointing, I'm indicating.* Every single time. Every Saturday." He glanced at me, quick. "You were a joke. In our house. A good one."
 
-"There's one reason and it's the same as before. If anybody sees you in the west, you're the answer to the question they were asking in the market. That isn't going to change while they're still asking it." I made myself keep looking at him. "But you're on it."
+I stood there at the end of the counter with potato drying on my hands.
 
-His ears moved.
+I had walked past that window every Saturday for three years. I had known the shop had a white wedge in the door, and that the man inside had flour up to his elbows by seven, and that he said *cold one* about the weather whatever it was doing, because I had heard him say it to Aiden through the open door. That was all I had known. I had never once thought about what happened in that window after I had gone by. I had been the thing that went by.
 
-"Nobody else at this table has been there," I said. "Lucas walked past it. I've never seen it. You woke up on it. You sat on that concrete in the rain waiting for your dad to come and shout at you, and you held the rail, and you walked off it downhill. When the bird gets there, I'll be looking at a platform. You'll be looking at the place you woke up." I nodded down the table at the worktable, at the empty air above it where the pane would be. "I need you at the pane with Scarlett. Telling me where to look. That's not a job I'm making up for you. I can't do it without you."
+"What else do you remember about him?" Theo said. "Of him. When you went in. What was he like when you went in?"
 
-Theo looked at me for a long moment, the way he looked at things to find out whether they were true.
+And there it was, the thing I had been afraid he would ask, though I had not known until he asked it that I had been afraid.
 
-Then he looked at Scarlett.
+"I didn't go in," I said. "Not often. Aiden went in. I waited outside, mostly, or I went in behind him and stood by the door." I made myself keep going, because he had chosen the truth once, in this room, on the first day, and I did not think he would forgive me for giving him a smaller version now. "I know about the wedge. And the flour. And that he said *cold one.* That's — I think that's all of it. I'm sorry."
 
-Scarlett had her chin on her fist again. She looked back at him without any expression at all, and then she looked at me, and I saw her decide, and I saw her decide it in my favor, and I saw it cost her nothing she would admit to.
+He looked at me for a second longer.
 
-"He's at the pane," she said. "With me. Radio's in my hand, not his. He talks to me, I talk to you." She looked back at Theo. "That suit you?"
+"That's what everybody knows," he said. Not angrily. Just disappointed, the plain small disappointment of a boy who had asked somebody for a thing they did not have. He turned back to the pan.
 
-"Yes," Theo said.
+The third round was the one that went wrong.
 
-"Then that's everybody." She stood up. "We go at noon. Silas, the reserve?"
+It was one of mine. I had made it too big and too wet, and without the flour there was nothing to hold it, and when Theo went to turn it with the knife it came up in three pieces and a smear. The pieces lay in the pan in the fat, browning separately, a thick middle and two ragged arms, and the smear burned. Theo said something under his breath I did not catch. He tried to push the pieces back together with the edge of the knife and they would not go.
 
-"Forty-eight."
+"I can fix that," I said.
 
-"Keep it there." She went to the board and picked up the chalk.
+He did not look up. "It's fine."
 
-She wiped nothing. She went to the long line at the bottom, WAY BACK, with the empty space after it that she had looked at that morning and the morning before, and she wrote in it, in her flat, square, unhurried capitals, FERROW — LOOK. Not walk. Look. Then she put the chalk on the ledge and went to find the second radio.
+"No, I can. It's repair. It's the easiest thing I do." I already had my hand out, a little above the pan, and I could feel the warmth coming up into my palm as it does when I am not thinking about it, white and loose. "It doesn't make anything new. It only reminds a thing what it was a minute ago. That round remembers being one piece. I can put it back to before it broke, and you can turn it again —"
 
-Theo got up and took the plates to the wash. He did it at his ordinary pace. When he passed my chair on the way he did not look at me, and did not slow down, and the back of his hand touched the back of mine on the table for about the length of a step, which he did not acknowledge, and which I did not either.
+"Don't."
 
-Before we went I anchored the pane over the worktable, empty and dark, a rectangle of nothing hung in the air at the height of Scarlett's eyes, where it would wake when the bird did. Theo went and stood in front of it at once, though there was nothing on it to see, and did not move when Luna told him he had four hours to stand there and might as well sit.
+I stopped. The light in my palm hung there.
 
-We left at noon by the courtyard gate, Lucas first, because he knew the streets and because he had a way of moving through rubble that I had watched for three weeks and still could not imitate, a loose, low, forward-tipped lope that put his weight on the parts of the ground that would hold it before he had consciously looked at them. He had the rebar on his back in the strap I had made him, and a bag with water and the second radio and a lump of the cold potato, and he did not talk.
+"Don't," Theo said again. He was looking at my hand, and his face had gone very still. "Put it away."
 
-That was how I knew it mattered to him. Lucas talks when he is happy and when he is frightened and when he is bored and when he is sad; he talks the way other people breathe. The only time I had ever heard him stop was on the roof, at one in the morning, looking at the stars, and he had gone quiet then because he had run out. He had not run out now. He was saving it.
+I put it away. The warmth went back down. I stood with my empty hand over the pan, and then took it back, and did not know what to do with it, and put it on the counter.
 
-We went west through the old residential streets first, between the hollow blocks where the windows had gone and the doors had gone and in some places the fronts had gone, so that you could see straight into the rooms on three stories at once like the cutaway drawing of a house in a book for children, a kitchen on top of a kitchen on top of a kitchen, each with its table and its bad chair and its sink full of rubble. The sky above it all was the same rinsed, enormous, uninterested blue it always was out here, clear to the edges, with the noon sun standing in it like a coin on a table, and it lit the whole ruined district with the flat, even, unhurried attention of a light that has no idea anything has happened. I have stopped expecting it to notice. It still gets me sometimes, on a bright day, in a street like that.
+"It was going to fall apart," I said. "Without the flour. I was only trying to —"
 
-The streets climbed. The west district sits on a long rise of ground above the harbor road, and the tram line had run along the top of it in its own cutting, a deep straight channel blasted down through the rock so that the trams could run level while the city went up and down around them. Lucas brought us out at the top of it a little after one.
+"I *know* what you were trying to do." He put the knife down on the counter, hard. "You're always trying to. You fix things. You fixed Lucas's stairs and you fixed the pipe and you made my chair and you made the bag thing for his stick, and you put Dad's collar somewhere it can't get lost, and that's — I know. That's good. I know it's good." He was not looking at me now. He was looking at the pan, at the three pieces in the fat, and his voice had gone up and quick. "But they're *supposed* to fall apart when there's no flour. They're supposed to burn. That's what they *are*. If you fix them they're not his. They're just yours."
 
-It was bigger than I had imagined from the map. A long trench, perhaps fifteen meters deep, with steep sides of cut stone gone green-black with moss and weed and the slow seepage of water from the hill above, and at the bottom of it the two lines of the old track, rusted to the color of dried blood and buried in places in fallen stone. It ran away from us to the west, straight as a rule, for a long way. At the far end of it, where the cutting opened out and the ground fell away toward the harbor, there was a flat pale shape like a strip of paper laid along the bottom.
+I opened my mouth, and he went on before I could use it.
 
-"That's it," Lucas said, the first thing he had said in an hour. "That's the platform."
+"And this morning. You told them. About the platform. About me sitting in the rain." He took a breath that did not go all the way down. "Everybody's always telling it. Lucas puts me on the wall. *Two people in a fortnight.* I'm the second one. I'm the one who came out. Scarlett talks about the boy from the west. Everybody's always talking about what happened to me like it's a — like it's *evidence*. And they're nice about it. Everybody's so nice about it. I know they mean it." His hands were wet and he did not seem to know what to do with them either. "I just want to be the one who says it. Sometimes. Or not say it. I want to be the one who picks."
 
-I looked at it. From here it was nothing. A long low rectangle of something lighter than the track, the size of my thumbnail at arm's length. I did not feel anything when I looked at it. I reached for the pull out of habit, as I still reached for it every morning, like a tongue going to a gap, and there was nothing there, the same nothing as there had been since the square. I had not expected anything else. I noted it anyway, and kept it, to tell Scarlett, because she had asked me to tell her everything bigger than a hinge and I did not yet know how big a nothing was.
+I wanted very badly to say that I had only been trying to help. I had the sentence ready. I could feel the shape of it in my mouth, and I understood, holding it there, that it was the same sentence I had already said twice that day, once at the table and once over the pan, and that both times it had been true, and that both times it had been about me.
 
-The signal box stood on the north lip of the cutting about where the old map had put it. It was a narrow tower of dark brick, two stories tall, with a pitched roof that had lost half its slates, and a room at the top whose windows had all gone, so that from below it looked like a lantern with the glass taken out. An iron stair went up the outside of it in a tight zigzag, flaking orange, bolted to the brick at every turn.
+I did not say it. What I said instead was worse.
 
-Lucas tried the first step with his weight before he put his weight on it. Then the second. Then he went up the whole thing at his loping pace without looking back, and I followed him, and the iron rang very faintly under us in a way that made me want to apologize to it.
+"I thought you were doing better," I said. "You've been — you're doing so well, Theo. You've got the stack, you've got Luna, you laugh at Lucas. You don't even come for the collar anymore. You're sleeping. I thought that meant —"
 
-The room at the top was small and open on all four sides, and the wind came through it from the west with nothing to stop it. There was a lever frame along the cutting side, a row of tall iron handles in a rack, rusted solid, each with a brass plate at the foot that had once said what it was for. Lucas went straight to them. He ran his hand along the tops of the handles as you would run your hand along the backs of chairs in an empty room, and read the plates under his breath, *Up Main, Down Main, Ferrow Points, Ferrow Signal*, and then he went to the open window and put both hands on the sill and looked down the cutting, and I let him do all of that without saying anything, because it was his.
+"Don't say that."
 
-Then I took the second radio out of Lucas's bag and called Scarlett.
+It came out of him so fast and so sharp that the knife jumped on the counter where his hand had hit it.
 
-"We're up," I said. "Signal box. Nobody on the way. Nobody in the cutting that I can see."
+"Don't say I'm doing *well*." He had both hands flat on the counter now, and his ears had gone all the way back, and his eyes were very bright and he was furious about that too. "I don't come for it because some nights I don't want to see it. And then some nights I want it so much I can't — and I don't come anyway, because I didn't come the night before and I don't want you to think —" He stopped. Started again. "Yesterday I laughed at Lucas for an hour. A whole hour. About the bird. And I didn't think about Dad once until dinner. Not once. I counted after." His voice cracked on *counted*. "What kind of person does that? He's — they're all back there and they don't know where I am and I was *laughing*. If I'm doing *well* it means I'm forgetting him. That's what it means. It means it's stopped hurting enough and if it stops hurting I'll forget what he —"
 
-"Anything?" said Scarlett's voice, small and flat out of the radio.
+He stopped because he could not go on, and he was too angry to cry, and he stood there at the cooking surface breathing hard with the round burning in three pieces in the pan beside him and did not do anything about it.
 
-"No pull. Nothing. Same as every day."
+I took the pan off the heat. That was all I did for a moment. I moved it to the cool edge of the surface, and the fat stopped spitting, and the lobby went quiet around us.
 
-"All right." A pause. I could see her, as you see somebody you know when they are only a voice: standing at the worktable with the radio in her hand and the pane lit up in front of her and Theo at her elbow. "Bird."
+There were things I could have said. I knew them all. I had heard them said to me, in one form or another, in the three weeks since the greenhouse — by Luna on the roof, by Scarlett at the board, by myself at night on the cushions. *You'll get home. They'd want you to be happy. It's all right to laugh.* I could feel each one of them arrive and present itself, and I could feel how kind each one was, and how none of them was true, or at least that I had no way of knowing whether any of them was true, and that he would know that, because he had been able to tell a small version from a large one since the first morning I met him.
 
-I held my palm flat and let the white light gather, and gave the silent command, and the light drew itself together over my hand into Rook: the small plate-sized body and the four rotors that make no more noise than breath, hovering a hand's height above my palm, turning very slightly on itself as it found the wind. I opened my hand and it went up.
+"Your dad would want you to be happy," I said anyway. I said it because it was the one I believed most. "He'd want you —"
 
-I brought the feed up on my own pane, small, and knew without seeing it that the same feed had just come up in the air over the worktable at home, a long way east, in a room with the panels up and the fire low, with three people standing in front of it.
+"You don't know that."
 
-"Feed's up," Scarlett said. "Go."
+He said it quietly. He was not shouting any more. He was only telling me.
 
-I sent Rook out over the lip of the cutting and down.
+I looked at him. He looked back.
 
-From the signal box the cutting had been a trench. From Rook it was a corridor. The bird went down into it at the height of a tall man's head and the stone walls rose up on either side of the feed and the sky narrowed to a strip of blue overhead, and the old track ran away underneath in its two rusted lines, and I flew it west along the bottom, slowly, the way you would walk down a long hall in a house where people might be asleep.
+"No," I said. "I don't."
 
-It was very quiet. The feed has no sound, but even so I could tell it was quiet, the way you can tell from a photograph that a room is quiet. Nothing moved in the cutting but weeds. They had come up between the sleepers, thin and pale and tall, and they leaned in the wind that came down the trench, all at once, the same way, and stood up again. A long way along there was a place where the north wall had slipped and a fan of broken stone lay across both lines of track, and the bird went up over it and down again. Past it, an old tram car lay on its side against the south wall, its windows gone, its roof caved, a long green shell with the number 14 still legible on the end in white paint, and I did not look into it, and the bird did not either.
+He nodded, once. Scarlett's nod.
 
-Lucas had come to stand beside me at the window. He was not looking down the cutting now. He was looking at my pane, with his face very close to it, as he had looked at the map that morning.
+We stood there. The rounds in the pan cooled. Across the lobby I could hear Lucas at the worktable turning pages, much too slowly, and at the top of the stairs a board creaked and stopped, and I knew it was Luna, and I knew she had stopped on the landing and was not coming down, and that she was not going to.
 
-"Four hundred meters," I said, for the radio. "Five hundred."
+"Do you think he looked for me?" Theo said.
 
-The cutting began to open out. The walls came down on either side, lower and lower, the stone giving way to banked earth and then to scrub, and the strip of sky widened, and the flat pale shape at the end came up toward the bird out of the bottom of the feed and turned into what it was.
+He did not say *is he looking*. I heard that. He knew what five hundred years was; he had known it since the first day. He was not asking whether his father was out in the streets of a city that did not exist any more, calling his name. He was asking about a morning. A shop. A man with a tray in his hand and a window that had just gone out into the street in pieces, and a boy who had been coming toward him across the floor and then had not been there.
 
-A platform. Concrete, long and narrow, perhaps eighty meters from end to end, raised about the height of a knee above the rails on the north side of the track. There had been a roof over part of it once; the iron uprights of a canopy still stood along its middle at intervals, bare, like the ribs of something, with nothing on them. Weeds grew up through the concrete everywhere in lines where it had cracked, and in some places in clumps where it had broken, and along the back edge of it, the side away from the rails, ran a metal rail on short posts, a safety rail, the kind you hold on to when the tram comes in, painted once in a color that had gone.
+*Did he look. Did he see. Did he think I was dead. Did he go round the streets. Did anybody ever tell him.*
 
-The feed began to stutter.
+"I don't know," I said.
 
-It was small at first. A hitch in the picture, a half-second where the platform froze and then jumped forward to catch up with itself. Then another. A band of static rolled up the pane from the bottom and away. I brought Rook down lower and slower and it steadied, and then it did it again.
+He waited, in case there was more.
 
-"That's the edge," I said. "Six-fifty. It's not going to get much past seven."
+"I went before you did," I said. "Six days before. I wasn't there. I don't know what happened in the shop after, or what anybody did, or what anybody found out." I made myself say the rest, because it was the true one. "I want to tell you he did. I want to tell you he went out in the street in his apron and looked for you for days and never stopped. I think he probably did. But I don't know it, and you'd know I didn't, and then you wouldn't believe me about anything."
 
-"Hold it there," said Scarlett.
+Theo looked at the pan for a long time.
 
-I held it. The bird hung at the near end of the platform, over the rails, with the concrete running away from it toward the open end of the cutting and the harbor beyond, all of it shimmering a little in the feed as the signal struggled. I could see the near half clearly. The far half was a pale smear with a ghost of the railing along its back.
+"He would have," he said, at last, very low. "He'd have gone out in the street. In the apron."
 
-"I can't see the far end," I said.
+"Yes."
 
-Lucas made a sound beside me. "Then go closer."
+"With flour on."
 
-"I can't take the bird closer. It drops."
+"Up to here," I said, and touched my own arm above the elbow, and Theo made a sound that was not a laugh and not anything else, and wiped his face with the back of his wrist, hard, the way you wipe off something you are angry at for being on your face.
 
-"Then we go closer." He was already turning from the window. "Down the stairs, along the lip, a hundred meters, it puts the whole platform inside the half mile, I can be at the bottom of the stairs in —"
+Then he picked up the knife.
 
-"Lucas," said Scarlett's voice out of the radio, flat.
+He did not say anything about what had happened. Neither did I. He pushed the three pieces of my broken round to one side of the pan with the flat of the blade, not throwing them out, just moving them, and put the pan back on the heat, a hand's width off the middle, and waited for the fat to come back.
 
-He stopped.
+"What do you want to do with these?" I said. I meant the ones on the plate. Four of them, now, gold and uneven, and the black one, the first one, by itself at the edge.
 
-"Seven hundred meters," she said. "That was the walk. That was the whole walk. You stay where you are."
+He thought about it. He actually thought about it; I watched him do it.
 
-Lucas stood very still in the middle of the signal room with his hand on the rail of the stair and his back to me, and I watched him decide whether to argue, and I watched him decide not to, and I watched what that cost him, which was a great deal, and which he paid without turning round.
+"Eat them," he said. "Hot. Before Lucas gets them." He looked at the black one. "Not that one. That one stays."
 
-"Yes," he said.
+"All right."
 
-"Theo," said Scarlett, not to us, to the lobby. "You're looking at it. What's he not seeing?"
+"And you do the next one." He nodded at the bowl. "Small. And you don't squash it."
 
-There was a pause.
+I wet my hands under the tap. I took a lump out of the bowl, a smaller one than before, and rolled it once between my palms, holding it like a thing that would break if I squeezed, and let go. It held. I put it in the pan, and pressed it with two fingers, not all the way down, and it hissed and spread a little at the edges and stayed thick in the middle, and it was not round. It was not anything like round.
 
-The radio carries everything in that room when Scarlett holds it, because she holds it as she holds everything, close and steady, and so I heard the lobby behind her voice: the tick of the lattice and the small settling of the fire and, very close to the radio, somebody breathing in a way that was not quite even. I knew that breathing. I had heard it through a wall for two weeks.
+Theo looked at it.
 
-"He's looking along it," Theo's voice said. It came out of the radio small and a little too quick, very close, and I understood that Scarlett had held it out to him. "He's looking from the end, along. You can't see the far end because the far end's far. I didn't come in at the far end."
+"Better," he said.
 
-"Where did you come in?" Scarlett said.
+Scarlett came down the stairs while it was cooking. She came across the lobby without hurrying, as she always did, as though she happened to be passing, and stopped at the end of the counter, and looked at the plate.
 
-"The middle. Near the middle. By the third one of those posts. The tall ones." His voice steadied as he went, as it did when he was working something out on a page. "Tell him not to go along. Tell him to go up. If he goes up, he can look down at it. Then it's all close."
+She did not ask. She reached past the four gold ones and picked up the black one, the first one, the one Theo had said stayed, and Theo opened his mouth.
 
-Scarlett did not repeat any of it. She did not need to. I heard it and Lucas heard it and I had already started taking the bird up.
+"That one's burnt," he said.
 
-It was obvious once he had said it, and it had not been obvious to me at all. I had been flying Rook the way you walk into a place, at head height, along the ground, looking at things from the front, because that is how a person sees a platform. Theo had not been looking at a platform. He had been looking at a picture of the place he had sat in the rain, and he had seen at once that the picture was coming at it from the wrong side.
+"I know," said Scarlett, and ate it, standing up, in two bites, looking at nothing in particular.
 
-Rook went straight up. The feed swung, steadied, and the platform fell away underneath it, foreshortening as it went, the long narrow oblong turning from a corridor into a shape on the ground, flat, the whole of it at once, eighty meters of cracked pale concrete and its lines of weeds and its bare canopy posts and its railing, laid out under the bird like a drawing on a table. The far end came in. It was not far any more. It was only further down the page. The interference eased off, because the signal was going up through clear air now instead of along the ground through the scrub, and the picture cleared, and held.
+Theo watched her do it with his mouth still slightly open. Then he closed it.
 
-"There," said Theo, and his voice was not quick any more. "There. That's it."
-
-I did not have to ask him where. The feed showed it.
-
-About halfway down the platform, by the third of the tall canopy posts, the safety rail along the back edge stopped. For a length of about two meters there was no rail at all, only the two short posts it had been bolted to, standing up out of the concrete with nothing between them. And on the concrete, a little way out from the posts, toward the rails, lying in the weeds where somebody had let go of it, was the missing length of rail. A piece of old painted metal tube, two meters long, with a flattened bracket at each end where it had torn away from its bolts. It lay at a slight angle to the edge of the platform. The weeds had come up round it. They had not come up through it, because it was lying on top of them, and where it lay the weeds under it were flattened and yellow, and on either side of it they stood up green and tall.
-
-Nobody said anything for a long time.
-
-"That's the bit that came off," Theo said. "When I grabbed it. I grabbed the rail to get up and it came off in my hands and I fell over again and I let go of it." He stopped. "It's there. It's still there. It's exactly where I put it."
-
-I looked at it on my pane. The rail in the weeds. The two bare posts. Fourteen days of rain and sun and wind on a platform in the west of a dead city, and the length of rail a frightened boy had pulled off in his hands still lying exactly where he had dropped it, at exactly that angle, with the weeds under it gone yellow from the weight and the weeds round it grown tall.
-
-"Nobody's touched it," Lucas said. He was standing beside me again; I had not heard him come back from the stair. His voice was very low. "Look at the grass. Look at the grass under it. Nobody has picked that up and put it back down. Nobody's moved it an inch. Nobody's been on that platform since he walked off it."
-
-"Two weeks," said Scarlett.
-
-"Two weeks and nobody's been on it. Not Voidheart's people. Not anybody." Lucas put his hand flat on the window sill. "They're asking about him in a market a day's walk from here and they don't know where he came in. They don't know about the platform." His ears had come up, for the first time since the morning. "We're first. Scarlett. Nobody knows about it but us."
-
-"Or nobody's looked," Scarlett said. "Which isn't the same thing. Bring it round once, Silas. The whole platform. Slow. Then home."
-
-I brought it round once. Slowly. The bird turned on itself over the middle of the platform and the feed swept along the cracked concrete and the canopy posts and the railing, the tracks below, the scrub beyond, the open end of the cutting where the ground fell away and you could see, very far off and small, a pale line that was the harbor wall and beyond it the flat shine of the sea. There was nothing. No marks on the concrete but weathering. No cloth tied to anything. No ash, no tins, no footprints in the patches of silt along the back where the rain had washed the dust into the cracks. The weeds stood up everywhere, unbroken, except in one long flattened yellow strip two meters long and the width of a hand, where a piece of rail had lain on them for fourteen days.
-
-And in the middle of the platform, between the third post and the rails, a patch of concrete about the size of a sitting child where the weeds were thinner than anywhere else, and the surface was very slightly paler, as if something had kept the rain off it for an hour once and the concrete had remembered.
-
-I did not say that out loud. I was not sure I had seen it. I looked at it as the bird turned, and then it was behind the bird, and I did not turn it back.
-
-"Home," said Scarlett.
-
-"Can you keep it?"
-
-That was Theo. Not to Scarlett. To me. His voice had come up quick again, out of the radio, as the bird began to rise.
-
-"Keep what?"
-
-"The picture. The rail. Can you keep a picture of it?" A pause, and then, in a smaller voice, "You said the collar does photographs. You told Lucas. The day you made my chair."
-
-I had said that. I had forgotten I had said it. I had said it to Lucas at this table the day I made the chair, when he asked what else the collar could do besides spend its reserve, listing things — storage, the bird, the fabrication, the room trick, and a camera, and a light, and a compass, and a ruler, a little proud of all of it the way you are proud of a coat you did not pay for — and I had never once used the camera since I came through, because there had been nothing in this city I had wanted to keep a picture of that I did not already have.
-
-I brought the bird back down over the middle of the platform, high, steady, with the whole long pale oblong in the feed and the rail lying in its yellow strip by the third post, and I double-tapped the tag and took a picture of it.
-
-The pane did a small thing it had not done in three weeks. It made a soft white flash at its edge, and showed me, for a second, the still image it had taken — the platform from above, the posts, the rail, the bright square of the far scrub — and then put it away into storage with the faint tick it makes when something goes in.
-
-"It's kept," I said.
-
-There was a silence on the radio.
-
-"Okay," Theo said.
-
-I brought Rook home up the cutting at the height of a tall man's head, past the tram car and over the fallen stone and up out of the trench to the lip and the signal box and the window where we stood. It came in over the sill and settled toward my palm and I closed my hand on the light and it was gone into storage beside the photograph and the collar and everything else I carry that weighs nothing.
-
-Lucas was still at the window. He was looking down the cutting toward the platform, which from here was a pale thumbnail again at the bottom of the trench, the size of nothing.
-
-"I am going to want to stand on it," he said.
-
-"I know."
-
-"Not this month," he said, to the cutting.
-
-"No."
-
-"She is right. I know she is right. I hate it." He took his hands off the sill. "Let's go home. I want to tell Luna about the levers."
-
-We were home by four. The streets were the same going back, kitchens on top of kitchens and the indifferent sun going low and gold over all of it, and Lucas talked the whole way. He talked about the lever frame, and what *Ferrow Points* would have meant, and whether the man in the signal box had been able to see the platform from his window without the bird, which he decided he must have, because that would have been the point of putting him up there; and about whether the man in the signal box had seen any of the eleven, and decided he could not have, because they had all gone after the trams stopped; and about the primer, the drawing on its first page of a hand with a light over it, which he described to me three separate times in slightly different words as though he were afraid the description might fade if he did not keep using it.
-
-At the courtyard gate he stopped talking. Luna was at the parapet above us. She raised one flat hand. We went in.
-
-Theo was at the worktable. The pane had gone dark when the bird came home, and he was standing where it had been, in front of the empty air, with Scarlett's radio on the table beside him where she had put it down. He looked round when we came in. He looked at Lucas first, and then at me, the way you would count people coming back through a door.
-
-"Two," he said, to nobody. Then he went back to looking at the air.
-
-Scarlett was at the board. She did not turn round. She had the chalk in her hand again and she was looking at what she had written that morning on the long bottom line, FERROW — LOOK, and while I watched she put the chalk to the board and drew one short flat stroke through LOOK, not wiping it, just striking it, so you could still read what it had been, as she had struck ROUTE a week ago.
-
-She did not write anything after it.
-
-I went to the worktable. Theo did not move when I came and stood beside him, and did not look at me, and I did not say anything, and after a while he said, still to the air, "Can I see it."
-
-I double-tapped the tag. The screen came up, small and gold, and I found the picture in storage and brought it out and let it open on the pane in front of us: the platform from above, pale and long, the canopy posts, the rail lying in its yellow strip by the third one.
-
-He looked at it for a long time. He did not touch it; there was nothing to touch. He leaned in a little, toward the third post, and looked at the place in the middle of the platform where the weeds were thin, and I watched him find it and look at it, and I watched his face do nothing at all, and I did not ask him what he was seeing.
-
-"Okay," he said. "You can put it away."
-
-I put it away. The index ticked over. He watched it go, all the way, until the screen closed.
-
-Then he went to help Luna, who had come down off the roof and was doing something to the potatoes that involved the last of the dried peppers. He did not put his hand out flat for me. He did not need to. He had not needed to for three nights, and I had not noticed the first of them, and I had noticed this one.
-
-Lucas was at the wash.
-
-I had not seen him go there. He had taken his coat off and hung the rebar strap on its hook by the door, and he was standing at the basin with his sleeves pushed up, washing a cup. He washed it with great care, round and round with the cloth, inside and out and the rim and the handle. It was his cup, the chipped green one he drank his morning tea from, and he had washed it that morning; I had watched him do it. Nobody had used it since. It was clean before he picked it up.
-
-He rinsed it. He dried it, round and round. He looked at it, held up to the firelight.
-
-Then he put it down in the water again and picked up the cloth.
-
-Nobody said anything to him. Luna, at the cooking surface, looked over once and then looked at the potatoes. Scarlett, at the board, did not turn round. Theo glanced from Lucas to me and back, with the face he used for finding out whether things were true, and then went on cutting peppers.
-
-I sat down at the big table and watched Lucas wash the clean cup a second time, and a third, and dry it, and hold it up to the light, and put it on the shelf with the others, handle out, exactly where it lived.
-
-He stood there with the wet cloth in his hand for a while, looking at it on the shelf.
-
-Then he came and sat down across from me at the big table, and put his elbows on it, and said, "Second year?"
-
-"Second year."
-
-"What did you get for water-to-metal?" He had his chin on his hands now, like Theo listening to Scarlett.
-
-"A merit."
-
-"With a note," he said. It was not a question. He had read every clerk in the west district; he knew what a margin was for.
-
-"*Lumpy*," I said.
-
-Lucas put his face in his hands and laughed until Luna threw a potato at him.
+"Smaller," he said to me, without looking round. "The next one. That one's too big."
