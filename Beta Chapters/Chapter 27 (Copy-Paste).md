@@ -20,7 +20,19 @@ There was a short silence at the table. Luna, on the end of the bench, had gone 
 Scarlett let it sit for exactly as long as it needed to and no longer. Then she stood up, picked up the cups Lucas had taken off the map, and put them in the wash.  
 "Talk's done," she said. "Cistern's two people. Silas, bird up. Lucas, you've got the stack. Theo's with you." She looked down the table at Theo, flat, not unkind. "Unless you'd rather be somewhere else."  
 "The stack's fine," Theo said.  
-And that was all it was. A thing that happened at breakfast. The household went back to being a household around it. Luna and I took the carriers out to the cistern and filled them, two by two as Scarlett had ruled, and came back. I put Rook up and anchored the pane over the worktable and watched the west road do nothing for an hour. Lucas opened the anomaly stack at the other end of the worktable and Theo sat in his work chair beside him with a pile of files in his lap, sorting them by street as he had taught all of us to, and within twenty minutes Lucas had said something about a clerk in 3211 who had spelled *Almsgate* four different ways in one report, and Theo had laughed, properly, the high startled laugh of a thirteen-year-old who did not expect to, and Lucas had done the fifth spelling out loud to make him do it again.  
+On her way to the wash Scarlett stopped at the board, wiped last night's names off the WATCH line with the side of her fist, and chalked tonight's. LUNA / LUCAS.  
+Lucas looked up from the half-rolled map. "Again?"  
+"You'll talk," Scarlett said. "She likes it when you talk."  
+"I do not," said Luna, from the end of the bench.  
+"She likes it," Scarlett said, and put the chalk on the ledge.  
+And that was all it was. A thing that happened at breakfast. The household went back to being a household around it.  
+Luna and I took the carriers out to the cistern, two by two as Scarlett had ruled. It sits in the far corner of the courtyard under a lid of riveted plate that takes both hands to lift, and the water in it is black and very cold and smells of stone, and you let the bucket down on its chain until you hear it take the water, a flat soft sound like a door closing somewhere else in a house. Luna worked the chain. I held the carriers. She did not say anything until both of them were full and the lid was back down and she was sitting on it, which nobody was supposed to do, with her boots braced against the courtyard wall.  
+"I have the roof tonight," she said.  
+"I saw."  
+"He will say my name." She was looking at the wall, not at me. "Some time after one. He always does, the first time he wakes. On roof nights nobody says it back." She opened and closed her hands, which had gone red from the chain. "The night you answered him, he lay awake until four. He told me in the morning. Like a weather report."  
+I had not known that. I stood with a full carrier in each hand and tried to decide whether it was a good thing or a bad one, and could not, and Luna watched me fail to decide with the small private look she gets at the corner of her mouth.  
+"I am not asking you to do anything," she said. "I am telling you where I will be." Then she got off the lid and took the heavier carrier out of my hand and went in ahead of me.  
+I put Rook up and anchored the pane over the worktable and watched the west road do nothing for an hour. Lucas opened the anomaly stack at the other end of the worktable and Theo sat in his work chair beside him with a pile of files in his lap, sorting them by street as he had taught all of us to, and within twenty minutes Lucas had said something about a clerk in 3211 who had spelled *Almsgate* four different ways in one report, and Theo had laughed, properly, the high startled laugh of a thirteen-year-old who did not expect to, and Lucas had done the fifth spelling out loud to make him do it again.  
 He had forgotten about breakfast. I could see that he had. I had not.  
 I watched the road and thought about it, like a word said wrong in a language I had thought I spoke. *You were telling it.* I had been. I had told it well. I had been proud of telling it, a little; I had thought I was giving the table something useful, a piece of evidence nobody else had. It had not occurred to me until he said *mine* that it was not mine to give, and it had not occurred to me until he said *you were in a greenhouse* that I had been telling his story as if it were a second version of my own.  
 In the afternoon he was at the cooking surface.  
@@ -138,3 +150,41 @@ She did not ask. She reached past the four gold ones and picked up the black one
 "I know," said Scarlett, and ate it, standing up, in two bites, looking at nothing in particular.  
 Theo watched her do it with his mouth still slightly open. Then he closed it.  
 "Smaller," he said to me, without looking round. "The next one. That one's too big."  
+We made fourteen in the end, out of the pot of potatoes and two of the six eggs, and nine of them were mine, and you could tell which nine. Lucas ate four standing at the counter before anybody could stop him, and said with his mouth full that they were the best thing anybody had fed him since the doors opened, and then that one of them had just come apart in his hand and gone down his sleeve. Luna came in from the courtyard and ate one, slowly, and looked at Theo.  
+"Your father's had flour in," she said.  
+"I know," Theo said.  
+"Good. I would not like to eat a better one. I would get ideas." She took a second one and went back out.  
+Theo almost smiled. He put what was left on a plate and turned a second plate upside down over it to keep them for the morning, and did not touch the plate again all evening.  
+At ten Luna and Lucas went up. I heard the roof door, which made no sound because she oils it, and the third step from the top, which made its usual small complaint. Theo went along the corridor to the room at the end and his door stopped at a hand's width, as Luna always left it, and there was no bedroll on his floor tonight. I lay down on the cushions in my own room with my own door open and listened to the building settle.  
+I did not sleep. I had not expected to. I lay and went over the kitchen in the order it had happened: the fork and the eggs, *that one's for the pan*, the three pieces in the fat and my hand over them, white and loose, and his face when he looked at it. I had put that light over a hundred things in this city. Stairs and pipes and hinges, a guitar, a cup. Nobody had ever asked me to take it away.  
+Some time after one, through the wall and the length of the corridor, he said her name.  
+Once. Not loud. And then nothing, because the person it was for was a floor up and a door away, with a blanket round her and Lucas talking beside her and her eyes on the street.  
+I was on my feet before I had decided anything. I stood in my own doorway with my hand on the frame. The last time this had happened I had gone out into the corridor and said it to the dark at the end of the hall, *she's on the roof, it's Silas*, and he had said *okay*, and lain awake until four, and told Luna about it in the morning like the weather. I did not know what that had been for him. I had not asked. I had answered, because I had a thing to say and somebody to say it to, and I had gone back to bed pleased with myself.  
+I went down the corridor. I did not call out. I stopped outside his door, where it stood open onto the dark, and knocked twice on the frame, quietly, and then stood there with my hands at my sides and waited.  
+Nothing. Long enough that I thought he had gone back to sleep, or was letting me think so, and I had decided I would let him.  
+"What," Theo said.  
+"It's me," I said. "I heard you. I just wanted to know if you wanted anybody. You can say no."  
+There was a silence. I heard the blanket move as he turned over. I did not touch the door.  
+"You can stand in the door," he said.  
+I pushed it open as far as my own shoulder and stood in it. The room was dark except for a thin line of starlight along the top of the bracketed window, where the seal did not quite meet the frame, and by it I could see the bed and the shape of him in it, on his side, facing the door, with the blanket up to his ears; and the chair; and the chest; and on the floor beside the bed the bedroll, rolled tight and tied, where Luna had left it for the morning. I stayed where he had put me.  
+"Do you want it?" I said. "The collar. You don't have to. I'm only asking."  
+He was quiet for a long time.  
+"I don't know," he said.  
+I nearly said *that's all right*. I had it ready, the way I had had everything ready all day. I did not say it. I stayed in the door and let him not know.  
+"Not tonight," he said at last. "I think. Ask me tomorrow."  
+"I'll ask you tomorrow."  
+Another silence. Then, from the bed, in a different voice, smaller and more awake: "What did it look like? From outside. The shop. You said you waited outside."  
+I leaned my shoulder on the frame and told him.  
+I told him about Saturdays at a quarter past seven, in the autumn and then in the cold, coming down the narrow end of Thornfield where the pavement goes from the flat municipal stone to the old uneven blocks. How you could see the shop from three doors away because of the steam: the bottom third of the window was always fogged from the ovens, so that the trays on the other side looked as if they were underwater, and the light behind them was yellow and low, and everything above the fog line was clear. How the door stood open on its white wedge even when it was cold enough to see your breath, and the warm air came out of it onto the pavement and lay there, so that walking past the doorway was like walking through a room somebody had just left, and it smelled of butter and something burnt underneath, every single morning, faintly. How there was always a shape moving behind the steam, big, in an apron, going back and forth between the back of the shop and the counter, and how sometimes the shape stopped and an arm went up behind the glass.  
+"I thought he was waving at Aiden," I said.  
+In the dark Theo made a sound that was very nearly a laugh.  
+"He wasn't waving," he said. "He was indicating."  
+"I know that now."  
+He was quiet again for a while, and I thought that was the end of it, and then he said, "I looked at you once."  
+I did not move.  
+"You came in," Theo said. "In the autumn. You stood by the door behind the collie, and he was asking Dad about the ovens, and I looked up." A pause. "Do you remember?"  
+I went looking for it. I went back through every Saturday I could reach, the doorway and the warm air and Aiden's back in front of me at the counter, the trays, the man with the flour on his arms, and I looked for a stool and a boy on it with a book on his knees and his ears coming up, and it was not there. I could feel where it should have been. I had been standing in that doorway with my hands in my pockets thinking about something else, a lecture, a court, the weight at my throat, and a boy had looked up at me for two seconds and I had not seen him do it.  
+"No," I said. "I'm sorry. I don't."  
+"That's okay," Theo said. "I do."  
+He did not say anything else. After a while his breathing changed, slowed, went long and even, and caught once on something and let it go. I stayed in the door until I was sure. Then I stepped back into the corridor and drew the door to its hand's width, exactly where he had had it, and went back to my room.  
+In the morning the plate was still upside down on the other plate, and under it the rounds had gone cold and soft and stuck to each other at the edges, and Lucas, who had come down off the roof with Luna at first light with his voice gone hoarse from a whole night of talking, ate three of them standing at the counter before anybody could stop him, and said they were better cold, which nobody believed, and Theo told him he was holding it wrong.  
