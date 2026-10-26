@@ -24,7 +24,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v22)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v23)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
