@@ -289,8 +289,8 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 
 - **Always hand the author a merge link.** Every time you create, change or
   delete anything in the repo, commit it, push it, and open a pull request into
-  the repo's default branch (currently `claude/clever-pasteur-v1655k`; there is
-  no `main`), or update the open one for your branch. End your reply with a direct
+  the repo's default branch, `main`, or update the open one for your branch. End
+  your reply with a direct
   link to that pull request so the author can review and merge in one click.
   Never finish a repo task without that link.
 - Keep commits focused (one chapter, one revision pass, or one patch per commit).
