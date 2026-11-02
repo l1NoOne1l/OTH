@@ -56,15 +56,15 @@ I didn't think it like a decision. It was more like noticing a chair nobody was 
 
 I'm not on anything. Nobody's got a file on me, or if they have it's the most boring file in the city, the kind with a coffee ring on the cover. I've never been to Thornfield except to walk through it. Nobody at that shop knows my face. I could go and buy bread. That's all it would be. A big goat in a queue, buying bread on the first morning, because the bread exists again.
 
-I don't know what I thought it would do. I still don't, really. I closed the pane and sat there for a while and the radiator knocked twice and started.
+I didn't know what I thought it would do. I closed the pane and sat there for a while and the radiator knocked twice and started.
 
 Then I got my bag and went to my nine o'clock, and I left the mug on the counter.
 
-I didn't notice I'd done it. That's the honest version. I'd like to say I made a choice about it, some kind of statement, like I'd finally decided the thing with the pot was stupid. Actually I was thinking about the bakery so hard I walked straight past it. It was sitting there full, with the milk going to a skin on top, and I went out the door and down eleven floors in the lift and across the north lawn with my hands in my hoodie pocket and didn't think about it once.
+I didn't notice I'd done it. It wasn't a statement, or me finally deciding the thing with the pot was stupid. I was just thinking about the bakery so hard I walked straight past it. It was sitting there full, with the milk going to a skin on top, and I went out the door and down eleven floors in the lift and across the north lawn with my hands in my hoodie pocket and didn't think about it once.
 
 The nine o'clock's in the old lecture theater in the humanities block, which has the fold-down seats in rows, the kind with the little desk that swings up out of the armrest. I've had six years of those. The trick is the end of a row, on the aisle, so your knees can go out sideways and your horns aren't in anybody's view. If you get there late the aisle seats are gone and you end up in the middle with your knees up round the desk and somebody behind you leaning sideways to see the board past you, and you can feel them leaning, and you spend the hour trying to make yourself shorter, which doesn't work, because I've tried for twenty-one years.
 
-I got the aisle. I'd like to tell you what the lecture was about. It was something about public infrastructure financing in the late twenty-seventh century, I think, and there was a diagram with a lot of arrows on it, and at some point the lecturer said *the interchange model* and I wrote it down, and that's the only note on the page. The rest of the page is a drawing of a door wedge. I didn't mean to draw it. I've never seen it. Aiden told me about it once, months ago, in the dining hall, back when Aiden told you about things in the dining hall. A little triangle of wood painted white with the point chipped, and the baker props the shop door with it in the mornings when the ovens get the front too hot. He said he asked what it was for, the first Saturday he ever went in, and the baker looked at him like nobody had ever asked, and after that he was the Saturday one. I'd drawn it badly, from that, in the margin. It looked like a slice of cheese.
+I got the aisle. The lecture was something about public infrastructure financing in the late twenty-seventh century, I think, and there was a diagram with a lot of arrows on it, and at some point the lecturer said *the interchange model* and I wrote it down, and that was the only note on the page. The rest of the page turned into a drawing of a door wedge. I didn't mean to draw it. I'd never seen it. Aiden told me about it once, months ago, in the dining hall, back when Aiden told you about things in the dining hall. A little triangle of wood painted white with the point chipped, and the baker props the shop door with it in the mornings when the ovens get the front too hot. He said he asked what it was for, the first Saturday he ever went in, and the baker looked at him like nobody had ever asked, and after that he was the Saturday one. I'd drawn it badly, from that, in the margin. It looked like a slice of cheese.
 
 After the lecture I went to the library, because that's where I go when I don't know where to go. The library at Eldergrove's built for somebody about my size, which is maybe the only building on campus that is. High ceilings, wide aisles, the long reading tables with the big heavy chairs that were made back when somebody thought scholars ought to be able to put both elbows down. I sat at the end of one of those with a book open in front of me that I didn't read, and I took the pane out and read the digest line again, as if a sentence like that could have changed since breakfast.
 
@@ -74,11 +74,11 @@ I kept getting stuck on that. Thanks the street for what? The flowers, I guessed
 
 And now they were opening again, and saying thank you in small gray letters, and I kept thinking about how much it would cost to write that sentence if you were them.
 
-I'm not going to pretend I had some big idea about what I was going to do there. I didn't have a speech. I didn't have anything to say to anybody. I think it was mostly that somebody should be in the queue who was there because of Aiden, even if Aiden couldn't know it. Like holding a place for somebody in a line. That doesn't mean anything either. People do it anyway.
+I didn't have some big idea about what I was going to do there. I didn't have a speech. I didn't have anything to say to anybody. I think it was mostly that somebody should be in the queue who was there because of Aiden, even if Aiden couldn't know it. Like holding a place for somebody in a line. That doesn't mean anything either. People do it anyway.
 
 I didn't tell anyone. That was the other thing I decided in the library, or noticed I'd already decided. Not Aiden, because if I told Aiden I was going he'd either want to come and not be able to, or he'd ask me to bring him one back, and either way it would turn into his thing, and he's got enough things. And not Hana, because Hana would think about it. Hana would think about it properly, and she'd find the reason it was a bad idea, and she'd be right, because she always is, and then I'd have to not go, or go anyway and know she'd told me not to.
 
-I'd like to say that's a good reason. Actually I think it's mostly that I wanted one thing this week that was mine to carry and nobody else had handed me.
+I told myself that was a good reason. Mostly, I think, I just wanted one thing this week that was mine to carry, that nobody else had handed me.
 
 The library got dark early, the way it does in December, the lamps on the reading tables coming up one at a time down the room as people turned them on. I stayed until about five, and then I went back to the suite, because Hana had said Monday and she'd meant Monday, and she'd said the suite because Marcus would be out.
 
@@ -136,15 +136,15 @@ So the three of us were in the common room with the windows going dark, Hana at 
 
 "How was it?"
 
-"Ost did the talking about the ledgers, because when I do it I go too fast." She turned her mug a little on the table, not like a habit, more like she was finding where the handle had got to. "He did it in the order he found them, which is not the order that makes sense, and which is the only order Naomi trusts. It took forty minutes. She did not interrupt once. Ost said the Ministry return and she moved her ear."
+"Ost did the talking, because when I do it I go too fast." She turned her mug a little on the table, finding where the handle had got to. "He went through the books one at a time, slowly. Naomi did not interrupt once. When he got to the last one, the printed copy in the library that nobody can change, she moved her ear."
 
 "Her ear," I said.
 
-"She keeps them level. All the time. It is a thing she does on purpose. When something lands, one of them goes." Hana touched her own right ear, very briefly, as if to show which, and then put her hand back round the mug. "It went on the Ministry return. It has gone twice in front of me. The other time was in a bar."
+"She keeps her ears level. Always. On purpose. When something really lands, one of them moves." Hana touched her own right ear, very briefly, to show which, and then put her hand back round the mug. "I have seen it happen twice. The other time was in a bar."
 
 "Is that good?"
 
-"I do not know what it is. I know it is rare." She looked at the tea. "She said it goes in the record. All of it. In February, the method, Ost's name on it, Marguerite's name on it. She said if they are going to take her apart in a room, they are going to have to look at this while they do it."
+"I do not know. I know it does not happen often." She looked at the tea. "She said all of it goes in front of the review in February, with Ost's name on it and Marguerite's. She said if they are going to take her apart in a room, they can look at this while they do it."
 
 "That sounds like her," Aiden said. He's only met Naomi once, I think, at the Vulpes flat, but he said it like he'd known her for years, and he probably wasn't wrong.
 
@@ -152,23 +152,25 @@ So the three of us were in the common room with the windows going dark, Hana at 
 
 I'd felt it coming. You can feel it with her. She'd been sitting with her back very straight the whole time, straighter than usual, and she hadn't drunk any of her tea, and she'd come in out of breath on a night she had no reason to run.
 
-"Marguerite started on the estates on Friday," she said. "Not Monday. I told you Monday. She started at a quarter past twelve on Friday, before I had left the building, and I did not correct it because the sentence was already out." She said it flat, like she was handing in a form. "I am correcting it now."
+"Marguerite started looking on Friday," she said. "Not Monday. I told you Monday. She started on Friday, before I had even left the building, and I did not correct myself." She said it flat, like she was handing in a form. "I am correcting it now."
 
 "Okay," I said.
 
-"She has been through about four hundred estate inventories since. By hand. Under a magnifier on an arm. She is seventy and she did not go home on Saturday." Hana stopped. "This afternoon she found one."
+"She has been going through the lists they make of what people owned when they die. Hundreds of them. By hand, under a magnifying glass. She is seventy and she did not go home on Saturday." Hana stopped. "This afternoon she found one."
 
 Aiden put his tea down on the carpet.
 
-I didn't follow the next part. Not how Hana meant it, anyway. She gave it in order, and it had numbers in it, and I'm no good with numbers when somebody's saying them out loud at me in a quiet room; they go past like cars. There was a year. There was a maker, somebody who'd built a very small number of something, and one of them was in a dead woman's house and then wasn't. She said a number and then the same number one lower, from a different book, and then the higher one again, and I lost it somewhere in there and just watched her hands instead, which had come off the mug and were laying the thing out on the table in little flat movements, here and here and here, like she was setting places for people.
+"Found what?" I said. I'm no good when somebody's about to say numbers at me in a quiet room; they go past like cars. But she didn't give us numbers. Her hands came off the mug and started laying it out on the table in little flat movements, here and here, like she was setting places for people.
 
-What I did get was the end. I got the end because she slowed down for it.
+"A woman," she said. "She lived on her own, in a flat, and she owned a harp. A big one, the kind people play on a stage. Only a handful were ever made, so the company that made them kept a list of every single one." She put one hand flat on the table, then the other one next to it. "The company's list says her harp exists. The list of what was in her flat says it was never there. One harp, on one list and missing from the other." She looked up. "That is what happened to Silas's collar. And to the watch."
 
-"A harp," she said. "A concert harp. There were not many made. It was listed in her estate as *not located*. The maker's schedule and the guild schedule disagree about it by one. It is the same shape as the collar. It is the same shape as the watch." She put her hand flat on the table. "And there is no report."
+Aiden had gone very still on the carpet. "So she went through," he said. "Like him."
+
+"I think so. Yes." Hana pressed her hands flatter. "And there is no report."
 
 "No report of what," Aiden said.
 
-"Of her. Nobody reported her missing. There is no file in the Office and no file at the Network and no file at community relations. Her estate went to probate because she stopped paying her rent, and after three months the landlord applied to have the flat cleared, and a valuer came and wrote down what was in it, and the harp was not in it, and a clerk at the guild noticed a harp. That is the whole record. A clerk noticed a harp." She was looking at the table. "She lived on her own. She was sixty-one. Nobody came and said *she is gone*. The rent stopped, and then a man came and listed her furniture."
+"Of her. Nobody told anyone she was missing. Not the Office, not the Network, not anybody. Her rent stopped, so after three months the landlord had the flat cleared, and a man came and wrote down her furniture, and the harp was not on his list. That is the whole record." She was looking at the table. "She was sixty-one. Nobody noticed her. Somebody noticed a harp."
 
 Nobody said anything.
 
@@ -184,9 +186,9 @@ The radiator under the window ticked. Aiden had both his hands flat on the carpe
 
 I found I'd turned round. I hadn't meant to. I was standing at the counter facing it, with my back to the room, and the gray mug was right there by my hand with its skin of milk and its tide line, and I was looking at it like it was the thing Hana had been talking about.
 
-Because what I kept thinking, while she said *a clerk noticed a harp*, was Marcus.
+Because what I kept thinking, while she said *somebody noticed a harp*, was Marcus.
 
-Fifteen mornings, if I'm counting, which I'm not. Fifteen mornings of a big easy otter who's been told a story about Silas being busy and has never once said *that's a lie* out loud, standing at that counter getting down two mugs. Nobody told him to. Nobody told him anything. He doesn't have a single fact. He just noticed there was a person missing from the morning and he kept putting the coffee out for him, like the coffee was the report. Like that was the only form he had, so he filled it in every day.
+Fifteen mornings. I wasn't counting, except I was. Fifteen mornings of a big easy otter who's been told a story about Silas being busy and has never once said *that's a lie* out loud, standing at that counter getting down two mugs. Nobody told him to. Nobody told him anything. He doesn't have a single fact. He just noticed there was a person missing from the morning and he kept putting the coffee out for him, like the coffee was the report. Like that was the only form he had, so he filled it in every day.
 
 The woman with the harp didn't have that. She had a rent that stopped. She had a man with a clipboard three months later.
 
@@ -242,7 +244,7 @@ Hana's face did nothing. It did nothing so completely that I knew exactly what w
 
 Hana didn't answer. I don't think there was an answer, and I think she knew there wasn't, and that's the thing about Hana that people get wrong about her. They think she's always got the next sentence. She doesn't. She just doesn't fill the gap with a worse one.
 
-I didn't say anything either. I stood at the counter with my hands in my hoodie pocket and I didn't say *I'll go*, and I didn't say *I was already going*, and I didn't say *I read the same line this morning and I've been thinking about it all day*. I'd like to say I kept quiet so he wouldn't feel worse. Most of it was that. Some of it was that if I'd said it out loud in that room, in front of Hana, it would've stopped being a thing I was doing and started being a thing the three of us had decided, and then it would've needed a reason, and I didn't have one that would hold up if anybody leaned on it.
+I didn't say anything either. I stood at the counter with my hands in my hoodie pocket and I didn't say *I'll go*, and I didn't say *I was already going*, and I didn't say *I read the same line this morning and I've been thinking about it all day*. I told myself I was keeping quiet so he wouldn't feel worse. Most of it was that. Some of it was that if I'd said it out loud in that room, in front of Hana, it would've stopped being a thing I was doing and started being a thing the three of us had decided, and then it would've needed a reason, and I didn't have one that would hold up if anybody leaned on it.
 
 So that was the third one, I guess. The third thing I've had in my mouth in this suite and not said. You'd think I'd be better at saying things by now, with all the practice I've had not saying them.
 
@@ -260,7 +262,7 @@ He looked at it for a second longer. Then he put his hand on my arm, high up, ju
 
 I stood in the kitchen.
 
-I'm not going to make it into a thing. It was cold coffee with a skin on it. You can't put that back in the pot, Aiden was right, it'd ruin the pot and Marcus would taste it in the morning and know. So there were two options and one of them was the sink, and I'd spent fifteen days not doing that one, and now there wasn't another one.
+It wasn't a big thing. It was cold coffee with a skin on it. You can't put that back in the pot, Aiden was right, it'd ruin the pot and Marcus would taste it in the morning and know. So there were two options and one of them was the sink, and I'd spent fifteen days not doing that one, and now there wasn't another one.
 
 I tipped it in the sink.
 
@@ -278,7 +280,7 @@ He looked at it. He looked at the rack, at the gray mug upside down on it next t
 
 He didn't say anything else. He filled it with water to soak, which it didn't need, because I'd washed it, and he stood there with his hand on the tap for a second longer than you'd need to, and then he said "night, mate," and went to bed.
 
-I didn't sleep much. I'm not going to describe that either. I set the Director for ten to five and then lay there in the small room at the end with the good window and the shelf over the bed, looking at the ceiling, and the alarm didn't need to go off, because I was already awake when it did.
+I didn't sleep much. I set the Director for ten to five and then lay there in the small room at the end with the good window and the shelf over the bed, looking at the ceiling, and the alarm didn't need to go off, because I was already awake when it did.
 
 It was dark when I went out. Properly dark, the December kind, where five in the morning is just the night with a different number on it. The hallway was quiet. Silas's door was shut flush in its frame, but not locked, because I haven't locked it since Saturday, and I went past it with my boots in my hand so they wouldn't knock on the floor, and put them on in the lift.
 
@@ -312,7 +314,7 @@ OPEN
 
 That was all. Not *reopened*. Not *thank you*. Not the shop's name, which was already over the door in the same plain white lettering, older, worn back at the edges. Just the one word, on the board where the window used to be, about as big as a person. You could see where the brush had run a bit dry on the bottom of the N and they'd gone back over it.
 
-I stood in the queue and looked at that for a long time. I'm not going to say what it did. It's four letters on a board. People do it all the time.
+I stood in the queue and looked at that for a long time. It was four letters on a board. People do that all the time. My throat went tight anyway, and I looked at my boots till it stopped.
 
 The door was open. That's the part I should've noticed first and didn't. It was propped back flat against the inside wall to let the heat out, and holding it there, down at the bottom, jammed in under the edge of the door where it met the floor, was a little triangle of wood painted white. Chipped at the point.
 
@@ -326,9 +328,9 @@ It's a small shop. Smaller than I'd built it in my head. Two little tables pushe
 
 And the floor was just a floor.
 
-I'd like to say I felt something. I'd been thinking about it the whole walk, on the bad blocks, in the dark, trying to get ready for it. Hana's word. *Thin.* I'd half thought I'd step in and it'd be like standing on ice, or on one of those places in an old house where the boards give a little. It wasn't anything. It was red tiles, worn pale in a path from the door to the counter by eighty years of people walking in to buy bread, with flour in the grout. It was a floor. I stood on it with all my weight and it held me up the way floors do, and the only thing that gave was me.
+I'd been half waiting to feel something. I'd been thinking about it the whole walk, on the bad blocks, in the dark, trying to get ready for it. Hana's word. *Thin.* I'd half thought I'd step in and it'd be like standing on ice, or on one of those places in an old house where the boards give a little. It wasn't anything. It was red tiles, worn pale in a path from the door to the counter by eighty years of people walking in to buy bread, with flour in the grout. It was a floor. I stood on it with all my weight and it held me up the way floors do, and the only thing that gave was me.
 
-I stood in the queue inside and I looked at it anyway. I looked at the tiles between my boots, and at the path worn into them, and at where the path went, which was to the counter, where everyone had been going for eighty years, and I thought about the people in the line ahead of me, and the toddler asleep on her mother's shoulder, and that's all I'm going to say about that.
+I stood in the queue inside and I looked at it anyway. I looked at the tiles between my boots, and at the path worn into them, and at where the path went, which was to the counter, where everyone had been going for eighty years, and I thought about the people in the line ahead of me, and the toddler asleep on her mother's shoulder, and then I made myself look up.
 
 There was a stool behind the counter.
 
@@ -336,7 +338,7 @@ I noticed it because it was the only thing in the room nobody was using. Down at
 
 Nobody was sitting on it. Nobody had moved it.
 
-I didn't know. I should say that. I didn't know what the stool was. I just noticed that everybody in a small busy shop was going round a chair, and I'm a person who notices chairs.
+I didn't know what the stool was. I just noticed that everybody in a small busy shop was going round a chair, and I'm a person who notices chairs.
 
 The girl at the counter was sixteen, I thought. She had to be Junie. Aiden had said about her, a little, the youngest, the one who'd been taking his order since she was thirteen and never once got it wrong. She had her father's face, I guessed, though I hadn't seen her father yet, and her sleeves pulled down long over both her hands so only her fingers came out, which was strange in that heat, because the shop was so warm my horns were sweating at the base. She was serving fast and not talking. Bag, fold, pane up, a little chime as each person tapped their tag to it, *thank you*, next. She was taking the payments on her own collar. I noticed that. There wasn't any other way to take them. Her father's collar was gone.
 
@@ -372,7 +374,7 @@ She looked at me for another second. Then she looked past me, along the counter,
 
 "Yeah. Kevin." I didn't know what to do with my hands. I put them flat on the top of the counter and then took them off again because I'd left marks on the steel. "I saw it in the digest. That you were opening. I just — I heard the news, before. About your — I heard. And I wanted to come. I don't — I'm not here for anything. I just wanted to be in the queue, I guess. I don't know how to say it. Just to sort of be here. I'm not going to make it into a thing."
 
-That came out worse than it sounds written down. It came out in about four pieces with gaps in between, and I could feel the whole queue behind me listening and politely not listening, the way people do in a small shop.
+It came out in about four pieces with gaps in between, and I could feel the whole queue behind me listening and politely not listening, the way people do in a small shop.
 
 Marisa didn't say anything for a moment.
 
@@ -416,7 +418,7 @@ She didn't push that. She looked at me for a bit longer. Then she said the other
 
 "Is there something we ought to know?"
 
-I'm not going to write down everything that went through me. I'd be organizing it, and it wasn't organized. But some of it was the floor. The floor I was standing on, with the path worn in it to the counter, with the people going along that path, with her standing on it. Some of it was Hana's voice on Friday saying *not the bakery*, and the face Hana had made last night when Aiden said *they open tomorrow*, which was no face at all. Some of it was Naomi, who I've never met, who told Samuel not to ask Aiden anything he'd have to lie about, because he's bad at it. Aiden's bad at it. I'm bad at it too. I'm probably worse.
+A lot went through me at once, and none of it in any order. Some of it was the floor. The floor I was standing on, with the path worn in it to the counter, with the people going along that path, with her standing on it. Some of it was Hana's voice on Friday saying *not the bakery*, and the face Hana had made last night when Aiden said *they open tomorrow*, which was no face at all. Some of it was Naomi, who I've never met, who told Samuel not to ask Aiden anything he'd have to lie about, because he's bad at it. Aiden's bad at it. I'm bad at it too. I'm probably worse.
 
 And some of it was that I didn't know. Not really. I didn't know what a door was. I didn't know what thin meant. I knew a word Hana had said once and a list I'd never seen with this address on it somewhere. If I said anything, it'd be a word I didn't understand handed to a mother who'd understand it in the worst way, on the first morning, in her own shop, with the street in the queue. And then she'd carry it. And she wouldn't know what to do with it either, and nobody would be able to tell her, because nobody knew.
 
@@ -430,7 +432,7 @@ That's all I said. It wasn't a lie. It's the closest I've come all month to not 
 
 Marisa looked at me.
 
-She looked for a long time. Long enough that I heard the pane chime behind her twice more, and somebody at the back of the queue laugh, and the oven door behind the curtain open and shut with a heavy iron clang. I stood there and let her look. I didn't know what else to do. I've got a face that people say is easy to read, and I'd like to think I was keeping it still. Actually I don't think I was keeping it anything.
+She looked for a long time. Long enough that I heard the pane chime behind her twice more, and somebody at the back of the queue laugh, and the oven door behind the curtain open and shut with a heavy iron clang. I stood there and let her look. I didn't know what else to do. I've got a face that people say is easy to read. I tried to keep it still. I don't think it listened.
 
 Then she put her hand on my arm.
 
@@ -462,7 +464,7 @@ The oven door clanged again behind the curtain.
 
 "He made them this morning," Marisa said. "First morning back. Half past three. I came down and the pan was on and he was making them, and I didn't say anything, and he didn't say anything, and he burnt the first one." She folded the tea towel over once. "He didn't take it outside. He just stood there and ate it at the stove. And then he made the rest."
 
-I'm not going to say what I did then. I didn't do anything, really. I stood at the end of the counter with the paper bag and the stool by my elbow and the heat coming off the small oven against my side, and I didn't cry, which I'd like to say I'm proud of, and which actually I think was just because I was too surprised to.
+I didn't do anything, really. I stood at the end of the counter with the paper bag and the stool by my elbow and the heat coming off the small oven against my side, and I didn't cry, but I think that was only because I was too surprised to.
 
 "I've never told that one," Marisa said. "Not out loud. Not to somebody who didn't know him." She looked up at me. "I thought I'd see if it still worked, told to somebody who didn't."
 
@@ -474,7 +476,7 @@ She thought about it. Properly thought about it, standing in the busy shop with 
 
 Then she nodded at me, once, a short nod that meant *that's all*, and she turned round and went back behind the counter, and picked up her tray, and went into the queue of people saying kind things to her, and put her hand on the next arm.
 
-I stood there a second longer. Then I looked at the stool. I couldn't help it. A tall wooden stool with the varnish worn off the rung in two places on the side that faced the counter, where somebody had hooked their feet. I still didn't know whose it was. But I'm not stupid. I'd just been told about a kid standing on a back step so his dad wouldn't eat the burnt one alone, and there was a stool by the warm oven at the end of the counter that the whole family went round like a person, and I put that together standing there, and I'm not going to say any more about it than that.
+I stood there a second longer. Then I looked at the stool. I couldn't help it. A tall wooden stool with the varnish worn off the rung in two places on the side that faced the counter, where somebody had hooked their feet. I still didn't know whose it was. But I'm not stupid. I'd just been told about a kid standing on a back step so his dad wouldn't eat the burnt one alone, and there was a stool by the warm oven at the end of the counter that the whole family went round like a person, and I put that together standing there, and then I had to look at something else, anything, the bag in my hand.
 
 On the way out I passed the curtain, and the father was there.
 
@@ -498,7 +500,7 @@ I walked back the long way. I don't know why. I went down to the end of the pede
 
 I didn't think about very much, walking. I thought about the stool, a bit. I thought about Marisa saying *you can have one of mine*. I thought about her hand on my arm, and how much it had weighed, which was nothing, and how I could still feel exactly where it had been. I thought that I wasn't going to tell anybody about any of it. Not Aiden, because it was his order and his shop and his street and he couldn't go, and I wasn't going to hand him a morning he hadn't been allowed to have. Not Hana, because Hana would want to know what I'd said when Marisa asked, and I'd tell her, and she'd go very still and say I'd done the right thing, and I'd know she'd thought about it for a full second before she said it.
 
-So that's mine. I've got a few of those now. I'm keeping them somewhere.
+So it was mine. I was getting a few of those.
 
 It was ten past eight when I came up out of the lift. The hallway smelled of lavender, faintly, like it's supposed to, and of coffee. The radiator in the common room was going. Dex's door was shut. And Marcus was at the counter in his gray sweatshirt with the cuffs pushed up, with his green mug in one hand, looking out the windows at the campus going from blue to ordinary.
 
@@ -512,7 +514,7 @@ He picked up the gray mug, and held it out to me across the counter, handle firs
 
 "You've been out," he said. "Have that. It's still hot."
 
-I didn't take it straight away. I stood there in my coat with the bag and looked at it, the gray stoneware, the thumb-dip in the handle, the steam. Fifteen mornings, if I'm counting. Sixteen now. Every one of them poured for somebody who didn't come, and put back, and poured again. And here it was, held out to me, by Marcus, who doesn't have a single fact, and who'd stood at that tap last night with his hand on it for a second too long.
+I didn't take it straight away. I stood there in my coat with the bag and looked at it, the gray stoneware, the thumb-dip in the handle, the steam. Fifteen mornings. Sixteen, now. Every one of them poured for somebody who didn't come, and put back, and poured again. And here it was, held out to me, by Marcus, who doesn't have a single fact, and who'd stood at that tap last night with his hand on it for a second too long.
 
 I put the bag down on the counter. I took my coat off. I took the mug.
 
