@@ -15,8 +15,9 @@ consistent.
 **The Story Bible is the source of truth.** `Bible/OTH_Story_Bible.md` holds the
 full canon: chapter map, timelines, characters, worldbuilding, open threads and
 motifs. This file summarizes the *rules*. Where this file and the Bible disagree
-on canon, the Bible wins. Read the Bible's chapter map (Section 0) at the start
-of every session.
+on canon, the Bible wins. At the start of every session read the Bible's
+**Quick Start** section (where the story stands, what comes next, standing
+author requests) and then its chapter map (Section 0).
 
 ## Repository layout
 
@@ -24,7 +25,7 @@ of every session.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v23)
+│   └── OTH_Story_Bible.md # Full canon reference (currently v24)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -109,6 +110,11 @@ the copy-paste copy replaces it.
   give lettered decision points the author can mix and match. Give honest
   opinions, including disagreement. Flag structural risks (two climaxes, etc.)
   before drafting.
+- **Narration happens in the moment.** No narrator-to-reader framing (*"I'm
+  writing it down now," "that's the honest version," "I'm not going to say more
+  about that"*). Kevin especially must not read like a journal.
+- **Findings in plain words.** When a character explains a finding, the reader
+  must follow it on first read; keep ledger and archive jargon out of dialogue.
 - **Revision passes preserve dialogue verbatim.** The author edits dialogue by
   hand. Expansion happens in narration, interiority and description around it.
   New dialogue is only permitted where a new scene has been commissioned.
@@ -231,6 +237,11 @@ rules decide what fills it. Read the Bible sections for the full text.
   opened a cold, dark well in him. **Healing is Advanced** and needs some
   concentration. In 3307 only a few (Lucas) recognize the term *base magic*.
 - **Magic is described by feel, not mechanics.**
+- **Everyday magic in every chapter, both timelines.** A spell here and there
+  (a levitated chair, a hand-flame, a warmed cup), given the same care as the
+  Director's everyday utilities. Don't give magic to a named character whose
+  magic is undecided without asking. On the Barren side keep it inside
+  Scarlett's hinge rule and the fabrication reserve.
 - **Reserved leaf functions** (Teaches, Echoes, Chooses, Transmits, Refuses,
   Anchors) must not appear in prose until a brainstorming pass deploys them.
 - **Reveal discipline:** the reader learns Silas is Elected only at the
@@ -289,7 +300,9 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 
 - **Always hand the author a merge link.** Every time you create, change or
   delete anything in the repo, commit it, push it, and open a pull request into
-  the repo's default branch, `main`, or update the open one for your branch. End
+  the repo's default branch, `main`, or update the open one for your branch.
+  Before pushing, check whether the branch's last pull request was already
+  merged; if it was, restart the branch from `main` and open a new one. End
   your reply with a direct
   link to that pull request so the author can review and merge in one click.
   Never finish a repo task without that link.
