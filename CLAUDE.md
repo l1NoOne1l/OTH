@@ -17,7 +17,8 @@ full canon: chapter map, timelines, characters, worldbuilding, open threads and
 motifs. This file summarizes the *rules*. Where this file and the Bible disagree
 on canon, the Bible wins. At the start of every session read the Bible's
 **Quick Start** section (where the story stands, what comes next, standing
-author requests) and then its chapter map (Section 0).
+author requests) and then its chapter map (Section 0). Before brainstorming a
+chapter, follow the steps in `Bible/Thinking_Phase.md`.
 
 ## Repository layout
 
@@ -25,7 +26,8 @@ author requests) and then its chapter map (Section 0).
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   └── OTH_Story_Bible.md # Full canon reference (currently v24)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v25)
+│   └── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -35,7 +37,7 @@ OTH/
 
 - One Markdown file per chapter inside `Chapters/`.
 - Name files `Chapter ##.md` with a zero-padded number so they sort in reading
-  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 24.md`. The front matter
+  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 29.md`. The front matter
   (`00a-view-into-the-future.md`, `00b-prologue.md`) keeps its original names.
 - Heading 1 is the chapter title, written out:
   `# Chapter Twenty-One — Beneath the Tree`
@@ -122,6 +124,10 @@ the copy-paste copy replaces it.
 
 ## Prose density
 
+- **The benchmark is Chapter Twenty-Nine** (`Chapters/Chapter 29.md`, *What Went
+  Past*). Read it before drafting a new chapter and match its density, its
+  dialogue under pressure, and its handling of everyday magic and recurring
+  objects.
 - Long sensory paragraphs; full dialogue exchanges with characterization in the
   action tags.
 - **8,000–10,000 words** for ordinary chapters; **12,000+** for major plot or
