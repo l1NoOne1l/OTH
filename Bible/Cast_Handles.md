@@ -31,13 +31,13 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 |---|---|---|---|
 | **Naomi Tessen** | Director of the Office; Hana's boss | Her ears held level; one moves when something lands. The lobby coffee she never finishes. | Main cast. |
 | **Ost** | Senior records man, the one who explains findings | Two or three pairs of reading glasses at once; tells everyone to sit down. A badger of about sixty-five. | |
-| **Marguerite** | The estates researcher, about seventy; lost a nephew in 2798 | Magnifier on a jointed arm; steel ruler she holds her place with; her desk under the paper map. | **Collision:** Chapter Thirty gives her a gray cardigan, which is Hedley's. Give her something else at the next revision. |
+| **Marguerite** | The estates researcher, about seventy; lost a nephew in 2798 | Magnifier on a jointed arm; steel ruler she holds her place with; her desk under the paper map; a **moss-green** cardigan with the card in its pocket. | Gray cardigan is Hedley's; hers is moss-green (fixed in the Chapter Thirty draft). |
 | **Hedley** | The desk man in the lobby | Marmot of about sixty, crosswords, *"there's nobody by that name in this building."* | Owns the gray cardigan. |
-| **Helvin** | A clerk who checks Ost's work | **No physical handle yet.** | Needs a species and one detail the next time he is on the page, or should be referred to by role. Name sound clashes with Hedley. |
+| **Helvin** | A clerk who checks Ost's work | **No physical handle yet.** | Named only in Chapter Twenty-Four. Chapter Thirty now calls him *the clerk who keeps the street indexes*. Give him a species and one detail before naming him again, or keep the role. Name sound clashes with Hedley. |
 | *The lynx with ink on her fingers* | A researcher who brings Hana tea | Ink on three fingers. | **Good model:** unnamed and memorable. Keep her unnamed. |
 | **Trin** | Bartender at the Cormorant | Behind the bar while the trio plays. | One-scene name. |
 | **Adelia Frost** | Fictitious lease-holder Naomi uses as a shell | The lettings notice. | Not a person. |
-| Corwen, Bask, Perrin | The Office's site team and the man who built its instrument | — | **Chapter Thirty draft only.** Recommended: role names (*the site team*, *a watchmaker who built it*). |
+| *The site team* | Two people who carry and run the site instrument; one lost his mother, the other put his back out | *The site man*; the kit marked SITE 2. | Unnamed by design (Chapter Thirty). The instrument was built by *a watchmaker* in 2794 who died in 2801. |
 
 ## Eldergrove (Home)
 
@@ -61,7 +61,8 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 | **Odette** | Runs the Marigold | Four soups on the board. |
 | **Dellow** | Bakes the Sunday loaf at the Marigold | The loaf. |
 | **Delia** | Owns the Fell Street laundry | Irons as if angry at the cloth; brick-red forearms; glasses on a cord; tells people their coat is too thin. |
-| Tamsin, Jory, Mrs. Anstey | Delia's two staff and the previous owner | **Chapter Thirty draft only.** Recommended: *the girl on the wringing*, *the boy on the press*, *the woman I bought from*. |
+| *The girl at the drain*, *the boy at the table* | Delia's two staff | The girl draws water out of sheets as a blue mass; the boy presses with heat between his hands. |
+| *The woman before me* | The laundry's previous owner, thirty-one years | *You'll only have to move them, dear.* |
 
 ## Barren City
 
