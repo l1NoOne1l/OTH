@@ -26,8 +26,9 @@ chapter, follow the steps in `Bible/Thinking_Phase.md`.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v25)
-│   └── Thinking_Phase.md  # How a chapter is brainstormed, step by step
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v26)
+│   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
+│   └── Cast_Handles.md    # How the reader recognizes each minor character
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
@@ -200,6 +201,28 @@ rules decide what fills it. Read the Bible sections for the full text.
   carries real weight.
 - Dialogue does not re-explain things the reader already knows.
 
+## Natural speech, no recaps, anchored names
+
+Full text in Bible **Section VII-e**. A voice is shown in what a person says,
+never in a person describing how they are about to say it.
+
+- **Nobody announces their own speech** (*"in order, because the order
+  matters," "I'm going to give you all of it," "in one sentence"*). Start with
+  the first real sentence; show order in action.
+- **Nobody predicts the listener's reaction** (*"you'll hate it," "you're going
+  to agree and hate that you agree"*). Say it; let them react.
+- **No bare "Yes." / "Okay." after a long speech** unless it is a decision with
+  weight. Answer the part they care about, ask back, deflect, or act.
+- **No recaps.** If the reader saw it in the last two chapters, a one-clause
+  allusion at most. If the POV character was not there, one line of narration
+  and stay on the reaction. Chapters open on new action.
+- **Anchored names.** Re-anchor every minor character at their first appearance
+  in each chapter with one handle in action. At most two new named people per
+  chapter; everyone else is a role. Introduce by role, then name. Check and
+  update `Bible/Cast_Handles.md`.
+- **Read-aloud test:** read each exchange as two real people in a kitchen and cut
+  any line that sounds like a stage direction spoken aloud.
+
 ## Emotional calibration
 
 - Deliver emotion through implication and silence, not declaration.
@@ -294,10 +317,16 @@ grep -niE 'sat with (all of it|the|it)|did not turn on the light|drawer of small
 grep -niE 'phone|tablet|handheld|scroll' "$F"                    # sole-device
 grep -niE 'palms? (open|up) on (his|her|my) knees' "$F"          # reserved gesture
 grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against voice caps
+grep -niE "in (the )?order|the order matters|in one sentence|I('m| am) going to (tell|give|say)|I will (tell|give) you" "$F"   # announced speech
+grep -niE "you('ll| will|'re going to| are going to|'d) (\w+ )?(hate|like|agree|want|thank)" "$F"   # predicted reactions
+grep -nE '^"(Yes|No|Yeah|Okay|Right)\."$' "$F"                      # bare replies: check what precedes each
 ```
 
 3. Check date and day-number continuity against the Bible's chapter map.
 4. Check attribution stacks (more than two unattributed exchanges in a row).
+   Then check Section VII-e: list every named minor character in the draft,
+   confirm each is re-anchored at first appearance, count new names (two at
+   most), and scan the first quarter of the chapter for recap.
 5. Confirm the copy-paste file has no blank lines, both in Beta and after
    promotion: `grep -cE '^[[:space:]]*$' "Beta Chapters/Chapter NN (Copy-Paste).md"`
    (and the same for `Chapters/Chapter NN.md`) should print `0`.

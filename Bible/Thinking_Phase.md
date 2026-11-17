@@ -39,6 +39,8 @@ Read in this order, and stop when the picture is complete:
 - The exact last image of the previous same-side chapter (the new one must not open or close in the same shape).
 - Every promise a character made that has a deadline (*"Ask me tomorrow"*).
 - Every number that only moves one way (the fabrication reserve, the larder, the day counts).
+- **What the reader already knows.** List every event and finding shown on the page in the last two chapters, on both sides. Nothing on that list gets re-told; it gets alluded to in a clause or shown as a consequence.
+- **Who is on the page, and their handles.** For every minor character likely to appear, look up the handle in `Bible/Cast_Handles.md`. For anyone new, decide whether they need a name at all (two new names per chapter at most).
 - Every rule a character has set that the chapter must obey or visibly break (Scarlett's hinge rule, *no west this month*).
 
 ## Step 2. Search for what already exists
@@ -117,15 +119,19 @@ With the picks settled, lay the chapter out as a sequence and test it:
 1. **Does each beat change the state of something?** A beat that proves the same feeling again is cut or merged.
 2. **Do the beats escalate**, or do two of them say the same thing in parallel?
 3. **Does a recurring object mean something new this time?** (The axle passed in Chapter Twenty-Five; it stopped in Twenty-Nine; then it came back running.)
-4. **Is there a consequence of the previous chapter in the POV character's behavior?** (After *The First One Burns*, Silas shuts his mouth when Theo is spoken about, and knocks even in an emergency.)
-5. **Where does the POV character get it wrong?** A chapter needs him to have a turn, not only to watch.
-6. **Does the timeline arithmetic close?** Work out every day count before drafting and again after.
+4. **Does the chapter open on new action?** If the first scene exists to remind the reader of something, cut it or turn the reminder into an object.
+5. **Is there a consequence of the previous chapter in the POV character's behavior?** (After *The First One Burns*, Silas shuts his mouth when Theo is spoken about, and knocks even in an emergency.)
+6. **Where does the POV character get it wrong?** A chapter needs him to have a turn, not only to watch.
+7. **Does the timeline arithmetic close?** Work out every day count before drafting and again after.
 
 ## Step 8. Draft in sections
 
 - Draft in four or five sections of two to four thousand words, each ending at a natural change of place or hour, then join them. No scene-break headers and no `***` unless a time skip was approved.
 - **Write the voice from the rules, not from memory.** Before each section, recall the POV's owned habits and banned ones (Section VII-d).
 - **Keep each named character's speech habits**: Luna without contractions, Scarlett allocating, Lucas's rush, Theo's short answers.
+- **Show voice in what people say, not in what they say about how they will say it** (Section VII-e). When a character has a finding to deliver, put it in their hands: a ledger turned round, a programme opened at a page. Never let them announce the order or forecast the listener's mood.
+- **Every reply earns its line.** After a long speech the listener answers the part they care about, pushes back, or acts. A bare *"Yes."* only for a decision.
+- **Anchor every minor character** the first time they appear in the chapter, with their handle in motion.
 - **Describe magic by feel.** White unless it is an element.
 - **Stay in the moment.** No narrator-to-reader framing and no hindsight.
 
@@ -133,11 +139,12 @@ With the picks settled, lay the chapter out as a sequence and test it:
 
 1. Run the grep sweep in `CLAUDE.md` and fix every hit.
 2. Check for more than two unattributed dialogue lines in a row.
-3. Count the shared tics (*the way*, *something*, em-dashes) and thin them if they are high.
-4. Recheck every day count against the Bible.
-5. Build the copy-paste copy from the reading copy, and confirm it has no blank lines and the same word count.
-6. Commit, push and open the pull request.
-7. **Tell the author what was invented.** List every addition that was not in their picks, so each can be approved or struck. List anything left undecided.
+3. Run the Section VII-e greps (announced speech, predicted reactions, bare replies) and read every exchange aloud. Re-check the opening quarter for recap and every minor name for a handle.
+4. Count the shared tics (*the way*, *something*, em-dashes) and thin them if they are high.
+5. Recheck every day count against the Bible.
+6. Build the copy-paste copy from the reading copy, and confirm it has no blank lines and the same word count.
+7. Commit, push and open the pull request.
+8. **Tell the author what was invented.** List every addition that was not in their picks, so each can be approved or struck. List anything left undecided.
 
 ---
 
@@ -165,3 +172,4 @@ With the picks settled, lay the chapter out as a sequence and test it:
 - **Disagree out loud when an easy option is the wrong one.**
 - **One chapter per step.**
 - **Report inventions as inventions.**
+- **Never re-tell what the reader saw. Anchor every minor name. Let people talk like people.**

@@ -6,7 +6,7 @@ I ran from the shuttle stop on Aldermarch to the bank, which is a hundred and fo
 
 I do not know why I do it. I have never once been late. I stood on the pavement with my hand pressed flat against my side and my breath going up white, and put the buttons right, and counted until the stitch let go. Forty-one. The cold had got into my fingers on the fifty-one minutes of the low route and had not come out again. I put my hands under my arms and went in.
 
-The lobby smelled of floor polish and burnt coffee. The fig had been watered again. Hedley looked at my collar and back at his grid and said, "Morning. Third on the right," and I held the tag against the steel plate for a count of four and rose for nine seconds with my back to the wall.
+The lobby smelled of floor polish and burnt coffee. The fig had been watered again. At the desk Hedley looked up from his crossword at my collar, and back down at his grid, and said, "Morning. Third on the right," and I held the tag against the steel plate for a count of four and rose for nine seconds with my back to the wall.
 
 There was a sound in the room when I came through the propped doors, and it took me three steps to work out that the sound was an absence. Nobody was winding a shelving unit. Nobody was writing. There were perhaps thirty people at the near desks at that hour, and most of them had their heads up, turned the same way, toward the north end, like people on a platform who have heard a train.
 
@@ -26,9 +26,9 @@ He looked round for one, and there was not, and he gave it up. "Then stand somew
 
 "I am not going to fall on anyone." I took my hands out from under my arms. "You have measured her."
 
-"We have measured her." He put the clean glasses up into the fur of his forehead. "I will tell you how, shortly, in the order it happened. Marguerite goes first. It is her card."
+"We have measured her." He put the clean glasses up into the fur of his forehead. "Marguerite goes first. It is her card."
 
-Marguerite had not looked up at me. She was sitting very straight, in the gray cardigan she has worn every day I have known her, with her right hand in its pocket. It had been in that pocket on Monday when she came down the room with the folder, and on Tuesday when I passed her desk, and I had understood on both days that she was not keeping her hand warm.
+Marguerite had not looked up at me. She was sitting very straight, in the moss-green cardigan she has worn every day I have known her, with her right hand in its pocket. It had been in that pocket on Monday when she came down the room with the folder, and on Tuesday when I passed her desk, and I had understood on both days that she was not keeping her hand warm.
 
 She took it out. The card was an ordinary index card, soft at the corners from three days against wool, and it had been folded once and unfolded. She laid it on the desk beside the blue book, face down, and kept two fingers on it.
 
@@ -52,11 +52,9 @@ It was strange in my mouth. I had been calling her *the harp* in my own head for
 
 Ost cleared his throat. He does not like a silence that has a person in it.
 
-"You will want to know what *measured* means," he said to me. "It means I would not let that card be turned over on two lists. Two lists is a disagreement. A disagreement can be a clerk." He picked the blue book up off the desk, carefully, by its edges. "You remember what we had on Monday. The makers kept a list of every one of those instruments they ever sold, and hers is on it. A man went into her flat three months after her rent stopped and wrote down everything in it, and it is not on his. One says there was a harp. One says there never was."
+"Measured how?" I said. "You had two lists on Monday."
 
-"And a third."
-
-"And a third, which is the one I wanted." He opened the book. The binding was stiff, and it cracked a little. "The concert hall on the third tier printed its programmes for the year and bound them and sent a copy to the public library, because somebody in 2750 decided that was a thing a concert hall should do. Nobody has ever asked to see one. Marguerite went and asked yesterday, in person, and stood at the desk until they found it."
+"Two lists is a disagreement. A disagreement can be a tired clerk." He picked the blue book up off the desk, carefully, by its edges. "I would not let that card be turned over on two. I wanted a third." He opened the book. The binding was stiff, and it cracked a little. "The concert hall on the third tier printed its programmes for the year and bound them and sent a copy to the public library, because somebody in 2750 decided that was a thing a concert hall should do. Nobody has ever asked to see one. Marguerite went and asked yesterday, in person, and stood at the desk until they found it."
 
 He turned it round for me and put it into my hands.
 
@@ -90,7 +88,7 @@ Marguerite's head came up.
 
 "How long?"
 
-"When Helvin has been through the old street index and the new one and tells me they agree. Tomorrow. Perhaps Friday."
+"When the clerk who keeps the street indexes has been through the old one and the new one and tells me they agree. Tomorrow. Perhaps Friday."
 
 I looked up at the map. The twenty-three white pins. The nine red ones pushed in beside nine of them. Low on the left, three tiers above the seaward edge, the two that sat so close together they looked like one mark with a shadow.
 
@@ -146,21 +144,21 @@ I had known it was this week. I had not known it was today. The cold in my hands
 
 "You said April. On Friday you said, *so that it is not a surprise in April.*"
 
-"I said a lot of things on Friday. On Friday I didn't have a printed programme and a director's review eight weeks off." She pulled out a chair with her foot, and did not sit in it. "The site team's two people. Corwen's mother died on Sunday, and Bask has been on his own with the kit since then and has put his back out lifting it, which I'm told he did on purpose. There's nobody else cleared to stand in that room who knows what they're looking at. There's me, and I can't read a dial to save my life. And there's you."
+"I said a lot of things on Friday. On Friday I didn't have a printed programme and a director's review eight weeks off." She pulled out a chair with her foot, and did not sit in it. "The site team's two people. One of them buried his mother on Sunday, and the other's been on his own with the kit since and has put his back out lifting it, which I'm told he did on purpose. There's nobody else cleared to stand in that room who knows what they're looking at. There's me, and I can't read a dial to save my life. And there's you."
 
 "I have not got the second half. I have got three words on the back of Ost's sheet."
 
 "I'm not asking for the second half. I'm asking you to go and stand in the place you're building it for, before you build it. You've designed a hand for a room you've never been in." She let that stay where it was for a moment. "Would you do that with a door hinge?"
 
-"No."
+"I would measure the frame first," I said.
 
-"No."
+"Then go and measure the frame."
 
 Two rows down somebody dropped a ledger flat on a desk, and neither of us looked.
 
 "Delia," I said. "You told me to come to you first, and that we would work out what she is told."
 
-"We're working it out now. It'll take about a minute, and you'll hate it." She took her bag off her shoulder and put it on the chair she had not sat in. "She gets told we're a municipal office that measures things, which is true. She gets told there are places in this city where our instruments read oddly and that her back room's one of them, which is true. She gets told we want it for one night after she's shut, and that we'll pay her for the night at twice what the room earns, and that she's welcome to stay and watch. All true."
+"We're working it out now. It'll take about a minute." She took her bag off her shoulder and put it on the chair she had not sat in. "She gets told we're a municipal office that measures things, which is true. She gets told there are places in this city where our instruments read oddly and that her back room's one of them, which is true. She gets told we want it for one night after she's shut, and that we'll pay her for the night at twice what the room earns, and that she's welcome to stay and watch. All true."
 
 "And the four people."
 
@@ -180,11 +178,11 @@ I did not say any of the three. The third was not about Delia.
 
 "More than nothing," I said. "Not everything."
 
-"I told you you'd hate the shape."
+"That's the shape."
 
-"I do hate it."
+"It is a bad shape."
 
-"Good. Keep hating it. The day you don't, I've made you into me, and one's enough." She picked the bag up again. "Rules for tonight, and then I'll stop. You don't take those eyes past halfway. I need you on your feet tomorrow and I'm not carrying you down Delia's stairs. And you don't try the hand unless I say. If I say, you try it once."
+"Good. Keep thinking so. The day you don't, I've made you into me, and one's enough." She picked the bag up again. "Tonight you don't take those eyes past halfway. I need you on your feet tomorrow and I'm not carrying you down Delia's stairs. And you don't try the hand unless I say. If I say, you try it once."
 
 "Once."
 
@@ -192,7 +190,7 @@ I did not say any of the three. The third was not about Delia.
 
 It took me a moment to recognize that as a joke, and by then she had turned to go.
 
-"Half past two, in the garage," she said, over her shoulder. "Eat something first. A real thing, at a table. Bask's left the kit by the lift, and you can help me get it into the car, since I'm told it weighs the same as he does."
+"Half past two, in the garage," she said, over her shoulder. "Eat something first. A real thing, at a table. The kit's by the lift, and you can help me get it into the car, since I'm told it weighs the same as the man who put his back out."
 
 She went out behind the registry units. I heard the door I still have not found.
 
@@ -218,11 +216,11 @@ One: a canvas sleeve as long as I am tall, with a drawstring at the top and the 
 
 Naomi took the table. I took the sleeve over my shoulder and the case in my other hand, and it pulled my arm straight.
 
-"Perrin built the head in ninety-four," she said, in the lift. It was a different lift, a wide one with a scuffed floor, going down. "He was a watchmaker before he came to us. He died in the spring of oh-one and nobody since has had the nerve to open it up and clean it. That's most of what I spent the money on, by the way. When they read it out in February. It's that case and five others like it and two people to carry them."
+"A watchmaker built the head in ninety-four," she said, in the lift. It was a different lift, a wide one with a scuffed floor, going down. "He came to us from a shop on the second tier. He died in the spring of oh-one and nobody since has had the nerve to open it up and clean it. That's most of what I spent the money on, by the way. When they read it out in February. It's that case and five others like it and two people to carry them."
 
 "What does it measure?"
 
-"How thin. Don't ask me how. It's got a needle and a paper strip, and when the needle goes one way Bask looks pleased, and when it goes the other he looks at me." The doors opened on a concrete garage with six cars in it. "Thirty years of that. Standing in rooms with a needle, afterwards, writing down how thin it had been."
+"How thin. Don't ask me how. It's got a needle and a paper strip, and when the needle goes one way the site man looks pleased, and when it goes the other he looks at me." The doors opened on a concrete garage with six cars in it. "Thirty years of that. Standing in rooms with a needle, afterwards, writing down how thin it had been."
 
 The cars were mid-range and dull and each a slightly different dull color. She touched her tag to the pillar of the nearest and the back opened. We put the kit in flat. When she got in on the left side the car said, in a pleasant voice, that there were two on the lease and that it had registered them, and she said, "Thank you, Adelia," to nobody, and dragged a line across the pane that had come up over the dash.
 
@@ -230,9 +228,11 @@ We went up a ramp into the afternoon.
 
 It was a clear day, cold and bright, with a low sun. The car found the Aldermarch stream and went into it without any change in its hum. I sat with my hands under my thighs and watched the route on the pane, a bright line running west and then down. There were three tiers of down in it. At the first interchange four streams of traffic went through each other like laced fingers, and I felt the small lean as the car took its gap. I had counted eleven of those on the way to the Cormorant six days ago. I did not count them now. I looked at the line.
 
-"You'll want to know what she's like," Naomi said.
+"What is she like?" I said.
 
-"You told me. About fifty. Nine years. She said your coat was too thin."
+"You know what she's like. I told you," Naomi said. "About fifty. Nine years. Said my coat was too thin."
+
+"That is three facts."
 
 "That's what I know about her. I've been in four times in nine years with a bag of shirts, and stood at the counter, and looked past her at a door." She had her head back against the rest and her eyes on the road, which did not need them. "She irons like she's angry at the cloth. She's got a girl on the wringing and a lad on the press and she pays them properly; I've looked. She's a widow, or says so. She told me my coat was too thin, and the next time I came in she looked at my coat before she looked at me." A pause. "I like her. That's not useful. I'm telling you so you know I'm not coming at this cold."
 
@@ -310,7 +310,7 @@ I watched Delia take that. She took it standing up, with one hand on her glasses
 
 I had the sentence ready. *Four people have gone out of that room in ninety years.* It was eleven words. It was accurate. I could feel exactly where in my mouth it began. Naomi was not looking at me. She did not need to. I kept my teeth together, and it was as unpleasant as she had said it would be, and it stayed unpleasant.
 
-"Tamsin," Delia said, without turning round. "Jory. You can go at five tonight. I'll finish the Harbor Office shirts myself."
+"You two," Delia said, without turning round. "You can go at five tonight. I'll finish the Harbor Office shirts myself."
 
 "It's only twenty to four," the girl said.
 
@@ -330,7 +330,7 @@ I put the case down. I walked to the edge of the bare flags and held my hand out
 
 It was cold. The room was at a temperature I would have put at thirty degrees, with a boiler three paces away, and the air over those flagstones was the air of a cellar. It did not move. It was not a draft. I turned my hand over. My fingers, which had been aching with the heat of the building for ten minutes, stopped aching.
 
-"Sheets won't dry in it," Delia said behind me. "You can hang one there wet in the morning with the boiler going flat out and take it down wet at night. The woman I bought from, Mrs. Anstey, she walked me round on the day and she said, don't put the racks past the second beam, dear, you'll only have to move them. She didn't say why. I didn't ask why. The place was cheap." She sniffed. "The cat won't go in it. I've had three cats. None of them would."
+"Sheets won't dry in it," Delia said behind me. "You can hang one there wet in the morning with the boiler going flat out and take it down wet at night. The woman I bought from, she walked me round on the day and she said, don't put the racks past the second beam, dear, you'll only have to move them. She didn't say why. I didn't ask why. The place was cheap." She sniffed. "The cat won't go in it. I've had three cats. None of them would."
 
 "Nine years," Naomi said quietly.
 
@@ -350,7 +350,7 @@ I took my hand back. It was colder than when I had come in from the street.
 
 "Five o'clock," she said. "I'll shut at five. There's tea."
 
-There was tea. I sat on the second stone step with a thick white cup of it between my hands and my coat finally off, folded on my knees, and watched the last hour of a laundry's day go past the arch. Tamsin drew the water out of eleven more sheets and two blankets, and after each one she flexed her fingers as if they had gone to sleep. Jory pressed nineteen shirts. Delia did the Harbor Office collars herself with the black iron, fast, leaning on it, and I saw what Naomi had meant about the cloth. Customers came to the counter with tickets and went away with paper parcels. The bell on the door rang fourteen times. At two minutes to five the girl and the boy took their coats off a nail and went out, and at five Delia turned a card round in the window and shot the bolt, and the building went quiet round the thud of the one drum she had left turning.
+There was tea. I sat on the second stone step with a thick white cup of it between my hands and my coat finally off, folded on my knees, and watched the last hour of a laundry's day go past the arch. The girl at the drain drew the water out of eleven more sheets and two blankets, and after each one she flexed her fingers as if they had gone to sleep. The boy at the table pressed nineteen shirts. Delia did the Harbor Office collars herself with the black iron, fast, leaning on it, and I saw what Naomi had meant about the cloth. Customers came to the counter with tickets and went away with paper parcels. The bell on the door rang fourteen times. At two minutes to five the girl and the boy took their coats off a nail and went out, and at five Delia turned a card round in the window and shot the bolt, and the building went quiet round the thud of the one drum she had left turning.
 
 Then we set up.
 
@@ -360,7 +360,7 @@ Naomi knew how. She did it without hurry, like a thing she had watched other peo
 
 "What is it for?"
 
-"It's so that at one in the morning, when somebody's tired and carrying a cup, there's a thing at shin height to remind them." She was shaking pegs out into her palm. "Corwen walked backward into one of these in ninety-eight. It was a Tuesday. Nothing happened. He didn't sleep for a week."
+"It's so that at one in the morning, when somebody's tired and carrying a cup, there's a thing at shin height to remind them." She was shaking pegs out into her palm. "One of ours walked backward into one of these in ninety-eight. It was a Tuesday. Nothing happened. He didn't sleep for a week."
 
 I ran the cord. It was a square two meters and twenty on a side when I had finished, white, taut, a hand's width above the floor, round a patch of clean stone with nothing on it. Delia had brought the chair from under the cat and set it by the folding table and sat down in it with her arms folded and her ankles crossed. She watched me push the last peg home.
 
@@ -390,7 +390,7 @@ Nobody spoke. Delia had uncrossed her ankles.
 
 I stood at the cord with my toes a hand's width from it and brought the implants up.
 
-A quarter is the level I walk about at, on a working day. It costs nothing. It lays a faint grain over the world, like the weave in paper held to a window, and where magic has been used the grain is brushed one way or another, as nap is on cloth. Behind me, through the arch, the laundry was a bright untidy smear: a day of Tamsin's water and Jory's heat, hours old, cooling. The boiler was only a boiler. The cat was only a cat.
+A quarter is the level I walk about at, on a working day. It costs nothing. It lays a faint grain over the world, like the weave in paper held to a window, and where magic has been used the grain is brushed one way or another, as nap is on cloth. Behind me, through the arch, the laundry was a bright untidy smear: a day of the girl's water and the boy's heat, hours old, cooling. The boiler was only a boiler. The cat was only a cat.
 
 The corner had no grain.
 
@@ -452,13 +452,13 @@ Delia waited. Then she looked at Naomi, and Naomi looked back at her, and neithe
 
 Nobody spoke.
 
-"Where I come from that's a yes," she said. She sat back. The chair creaked. She took the glasses out of her hair and folded them and held them in her lap in both hands, and for a moment she looked at them. Her face had lost some of its color under the red. "I thought sheets. I'll be honest with you. When she said *four*, I thought, four sheets, four shirts, four of something a person hangs up. I thought it took the washing." She breathed in through her nose. "Mrs. Anstey had this place thirty-one years. *You'll only have to move them, dear.*"
+"Where I come from that's a yes," she said. She sat back. The chair creaked. She took the glasses out of her hair and folded them and held them in her lap in both hands, and for a moment she looked at them. Her face had lost some of its color under the red. "I thought sheets. I'll be honest with you. When she said *four*, I thought, four sheets, four shirts, four of something a person hangs up. I thought it took the washing." She breathed in through her nose. "The woman before me had this place thirty-one years. *You'll only have to move them, dear.*"
 
 "I'll tell you all of it," Naomi said. It was the first thing she had said, and it was low. "Who, and when, and what we know, which isn't much. I'll tell you on the day I can also tell you what I'm doing about it. I'm not there. I'm closer than I was a week ago, and that's her." She tipped her head at me. "I've made that promise to one other person in this city, and he's still waiting on me, and I think about him most nights. I'm not going to make you a different one."
 
 "That's not much of a promise."
 
-"No."
+"It's the one I can keep," Naomi said.
 
 "It's more than the council gave me about the damp." Delia unfolded the glasses and put them on, and looked at the cord round her clean flagstones, at the needle lying over behind its glass. "When was the last?"
 
@@ -568,7 +568,7 @@ At a quarter to twelve I put the ticket down.
 
 Naomi opened her eyes.
 
-"I have three hundred and ten looks. I know the five as well as I know the greenhouse's. I have not been past a quarter since six o'clock, and I can stand." I had my reasons in order, and I gave them in order, slowly. "One. You brought me here to stand in the room before I build for it. I have stood in it. The fastest way to learn what the second half needs is to try the first half here and see how it fails. Two. It will fail in under half a second, and I will know more than I do now. Three. I will not cross the cord. I will not put a hand over the cord."
+"I have three hundred and ten looks. I know the five as well as I know the greenhouse's. I have not been past a quarter since six o'clock, and I can stand." I gave them to her slowly. "One. You brought me here to stand in the room before I build for it. I have stood in it. The fastest way to learn what the second half needs is to try the first half here and see how it fails. Two. It will fail in under half a second, and I will know more than I do now. Three. I will not cross the cord. I will not put a hand over the cord."
 
 "And four?"
 
@@ -582,7 +582,7 @@ I did not answer at once. My hands had gone cold again. It had happened in the t
 
 Naomi looked at me for some time.
 
-"I've stood in rooms like this for thirty years," she said. "Afterwards. Always afterwards. With Perrin's clock, and a pencil, writing down how thin it was now that it didn't matter to anybody." She got up off the step. She is small, and she did it stiffly, with a hand on the wall. "In eight weeks a man from the Ministry's going to ask me what I did with the money. I'd like to have seen somebody *do* something in one of them. Once. Before he asks." She turned to the chair. "Delia. It's your floor."
+"I've stood in rooms like this for thirty years," she said. "Afterwards. Always afterwards. With that clock, and a pencil, writing down how thin it was now that it didn't matter to anybody." She got up off the step. She is small, and she did it stiffly, with a hand on the wall. "In eight weeks a man from the Ministry's going to ask me what I did with the money. I'd like to have seen somebody *do* something in one of them. Once. Before he asks." She turned to the chair. "Delia. It's your floor."
 
 Delia had put the tablecloth down in her lap.
 

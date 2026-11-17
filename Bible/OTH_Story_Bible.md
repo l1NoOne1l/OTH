@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v25
+# ON THE HORIZON — Story Bible v26
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v25:** Rules only; no new canon. At the author's request, a new **Section VII-e (Natural Speech, No Recaps, Anchored Names)** bans dialogue that announces its own structure or predicts the listener's reaction, bare replies to long speeches, recaps of events the reader has already seen, and unanchored minor characters. New files: **`Bible/Cast_Handles.md`** (a reader-facing handle for every minor character) and **`Patches/v9_natural_speech_bank_v1.md`** (existing instances in Chapters 15 to 30, banked for the V9 pass). Chapter Thirty (*What She Sweeps*, Hana, December 20th–21st) is drafted in `Beta Chapters/` and **not yet accepted or recorded**.
 
 **What changed from v24:** **Ch29 *What Went Past* (Barren, Days Twenty-One–Twenty-Two) is written and ACCEPTED** (~15.3k), now in `Chapters/Chapter 29.md`. **It is the author's benchmark chapter**: new chapters should match its density and handling (see Prose Density). New canon: **Merrin stops at the hotel** and speaks on the page for the first time; **the Eclipse Order has known the hotel's address since the morning after the market questions** (an unnamed informant at Greave) and has neither asked nor come; they are **buying rope, tent stakes and lamp oil and paying carters to stand ready**; **Merrin sees Silas and Theo** (*"I'm Theo"*); Silas **mends her lantern hinge** for a measure of beans; **Luna trades the unworn boots Lucas gave her for a third of a sack of flour and salt**; **Theo keeps his father's collar overnight** to show Luna the name *on purpose* (the name is **etched**, readable dead), and returns it at breakfast in front of everyone; **a site flares at the Almsgate gardens** at night (a square-cornered line of white, no sound, nobody known to be in it), which Silas feels as the cold under his sternum turning over; **forty minutes later ten of the Order walk past the hotel with lamps lit**, carrying a long case on poles, stakes and rope, one of them counting paces, and **the last one looks up at the roof and keeps walking**; next morning Rook, held at the south limit of its reach, shows **a roped square in the gardens, an instrument on three legs, a figure pacing with a rod and two people writing at a table**, none of them facing the west district; **Theo makes Samuel's rounds with flour** and eats the burnt first one at the courtyard door; **Luna calls them *Samuel's***; **Silas proposes walking up to the rope and is argued down** (Lucas: his Void makes tears worse; Scarlett: *go and be needed*; Luna: *I know what they are like when they are measuring*; Theo: the storage opens only if Silas **dies**, not if he is kept), and Scarlett has the chalk raised but has not written when **Merrin's axle comes back from the west at a run**. Author rulings recorded: **Theo has no magic**; **collar names are etched**. Process: `Bible/Thinking_Phase.md` records the brainstorming method.
 
@@ -40,7 +42,8 @@
   1. **Everyday magic in every chapter**, both timelines: a spell here and there, given the same care as the Director (see Magic System).
   2. **POV narration happens in the moment.** No narrator-to-reader framing (*"I'm writing it down now," "that's the honest version," "I'm not going to say more about that"*). Kevin especially must not sound like a journal.
   3. **Findings explained in plain words.** When a researcher explains a finding, the reader must understand it on first read; keep ledger jargon out of dialogue.
-  4. **Every repo change ends in a pull request link into `main`.** Check whether the branch's last pull request has already been merged before pushing; if it has, restart the branch from `main` and open a new one.
+  4. **Natural speech, no recaps, anchored names (v26).** See Section VII-e and `Bible/Cast_Handles.md`. Nobody announces how they are about to speak or predicts how the listener will feel; no bare *"Yes."* after a long speech unless it is a decision; never re-tell what the reader saw; re-anchor every minor character at their first appearance in each chapter.
+  5. **Every repo change ends in a pull request link into `main`.** Check whether the branch's last pull request has already been merged before pushing; if it has, restart the branch from `main` and open a new one.
 
 ---
 
@@ -753,6 +756,40 @@ Each POV owns certain sentence habits. Outside its owner's chapters, a habit sho
 
 ---
 
+## VII-e. NATURAL SPEECH, NO RECAPS, ANCHORED NAMES (v26, author request)
+
+*Added after Chapter Thirty. The author found dialogue that no real person would say, plot re-told at the top of chapters, and minor characters the reader could not place. The voice rules were partly to blame: they told a character how to sound, and the drafts obeyed by having characters describe their own speech. These rules sit above the voice rules: **a voice is shown in what a person says, never in a person describing how they are about to say it.***
+
+### 1. Natural speech
+
+- **Nobody announces the structure of their own speech.** Banned in dialogue: *"in order, because the order matters," "I'm going to give you all of it," "I'll say it once," "in one sentence," "I will tell you how,"* and every variant. Start with the first real sentence. If the order matters, show it in action: ledgers laid in a row, fingers counted, a map pinned in sequence.
+- **Nobody predicts the listener's reaction.** Banned: *"you'll hate it," "you're going to agree and hate that you agree," "you'll want to sit down," "you won't like this."* Say the thing; let the listener react on the page.
+- **No bare reply to a long speech.** A long speech answered by *"Yes."* or *"Okay."* alone is filler. The listener answers the part they care about, asks back, deflects, misunderstands, or does something with their hands. **A bare *"Yes."* is kept only when it is a decision with weight**, the same standard as the *"Okay" / "Okay"* rule.
+- **Voice rules apply to rhythm and vocabulary, not to self-description.** Hana's numbering lives mostly in her narration. When she numbers out loud it is because she is under pressure and losing an argument, and someone reacts to it. Naomi's silences are silences, not lines about silence. Ost explains by handing people things.
+- **The read-aloud test.** Before delivery, read each exchange as if two real people said it in a kitchen. Cut any line that sounds like a stage direction spoken aloud.
+
+### 2. No recaps
+
+- **If the reader saw it, do not re-tell it.** Events shown on the page in the last two chapters (either timeline) get, at most, a one-clause allusion.
+- **If the POV character was not there, compress it to one line of narration** (*"Hana told him about the harp"*) and stay on the reaction, not the content.
+- **Chapters open on new action.** Carried-over information arrives as an object or a consequence (a cold mug, a struck-through word), not an explanation.
+- **Findings are said once.** A finding explained in one chapter is never explained again in dialogue; later scenes build on it.
+
+### 3. Anchored names
+
+- **Re-anchor every minor character at their first appearance in each chapter,** with one handle worked into the action (*"Hedley looked up from his crossword"*). Assume the reader has forgotten everyone below the main cast.
+- **Each person owns one prop or habit** that nobody else uses.
+- **At most two new named people per chapter.** Everyone else is a role (*the girl on the wringing*). A role can be promoted to a name if the person returns.
+- **Introduce by role, then by name.** The role comes first so the reader knows where to file the person.
+- **No look-alike names in the same circle.**
+- **`Bible/Cast_Handles.md`** holds the handle for every minor character. Add a row before naming anyone new.
+
+### Existing chapters
+
+Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank_v1.md` for the V9 pass. Dialogue in approved chapters remains the author's to edit by hand.
+
+---
+
 ## VIII. RECURRING MOTIFS
 
 - **"You take up so much space."** Kevin's line in the courtyard, two months pre-tear. **Paid off in Ch18:** Kevin apologizes to an empty room and reframes it — what Silas took up was *the space where somebody looks after you.*
@@ -864,4 +901,4 @@ Each POV owns certain sentence habits. Outside its owner's chapters, a habit sho
 
 ---
 
-*End of Story Bible v25.*
+*End of Story Bible v26.*
