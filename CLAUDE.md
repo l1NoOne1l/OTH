@@ -17,8 +17,11 @@ full canon: chapter map, timelines, characters, worldbuilding, open threads and
 motifs. This file summarizes the *rules*. Where this file and the Bible disagree
 on canon, the Bible wins. At the start of every session read the Bible's
 **Quick Start** section (where the story stands, what comes next, standing
-author requests) and then its chapter map (Section 0). Before brainstorming a
-chapter, follow the steps in `Bible/Thinking_Phase.md`.
+author requests), its chapter map (Section 0) and **the runway to *The Center
+Holds* (Section 0-b)**, the author's plan for the coming chapters. Before
+brainstorming a chapter, follow the steps in `Bible/Thinking_Phase.md`, and open
+every brainstorm with: *"Based on the runway table in the Bible (Section 0-b),
+Chapter NN is up next, which tackles [its job]."*
 
 ## Repository layout
 
@@ -26,7 +29,7 @@ chapter, follow the steps in `Bible/Thinking_Phase.md`.
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v26)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v27)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   └── Cast_Handles.md    # How the reader recognizes each minor character
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
@@ -38,7 +41,7 @@ OTH/
 
 - One Markdown file per chapter inside `Chapters/`.
 - Name files `Chapter ##.md` with a zero-padded number so they sort in reading
-  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 29.md`. The front matter
+  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 30.md`. The front matter
   (`00a-view-into-the-future.md`, `00b-prologue.md`) keeps its original names.
 - Heading 1 is the chapter title, written out:
   `# Chapter Twenty-One — Beneath the Tree`

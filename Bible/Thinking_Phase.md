@@ -27,7 +27,7 @@ Nothing is drafted until step 7 is settled. Steps 1 to 6 produce **no prose**.
 Read in this order, and stop when the picture is complete:
 
 1. **The Bible's Quick Start.** It says where both timelines stand, which chapter is next, whose POV it is, and which standing requests are easy to miss.
-2. **The chapter map (Section 0).** Confirms the number, the day or date, and the alternation.
+2. **The chapter map (Section 0) and the runway (Section 0-b).** The map confirms the number, the day or date, and the alternation. The runway says what job the chapter has in the author's plan and which decisions are already locked; **do not re-offer a locked decision as an option.**
 3. **The timeline entry for the last chapter on the same side.** For a Barren chapter, the Barren City list in Section II; for a Home chapter, the Eldergrove list.
 4. **The character entries for everyone likely to be on the page**, including the *NEW* lines at the bottom of each, because that is where the latest state lives.
 5. **Section VI (active threads).** Every numbered thread is a hook that could be collected.
@@ -64,6 +64,8 @@ Before any options, write a short numbered list of what could go wrong with the 
 The risks decide which options are worth offering. An option that walks straight into a named risk is either dropped or offered with the risk attached.
 
 ## Step 4. Offer options as lettered decision points
+
+**Open with the runway.** The first line of every brainstorm is: *"Based on the runway table in the Bible (Section 0-b), Chapter NN is up next, which tackles [its job]."* Then list what is already locked for it, so the options only cover what is still open.
 
 **Brainstorming produces no prose.** The output is a set of lettered groups, each holding numbered options the author can mix and match. The groups used for Chapter Twenty-Nine:
 
@@ -144,7 +146,8 @@ With the picks settled, lay the chapter out as a sequence and test it:
 5. Recheck every day count against the Bible.
 6. Build the copy-paste copy from the reading copy, and confirm it has no blank lines and the same word count.
 7. Commit, push and open the pull request.
-8. **Tell the author what was invented.** List every addition that was not in their picks, so each can be approved or struck. List anything left undecided.
+8. **When the author accepts the chapter, update Section 0-b**: mark it done, and carry any decision it settled into the next chapter's locked list.
+9. **Tell the author what was invented.** List every addition that was not in their picks, so each can be approved or struck. List anything left undecided.
 
 ---
 
