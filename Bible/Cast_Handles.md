@@ -72,6 +72,7 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 | **Lady Voidheart** | The antagonist | Not yet on the page. |
 | **Merrin** | Market trader at Greave | The axle that screams on every turn; big cupped hands. |
 | **Pell** | Merrin's nephew | The stained rag on his forearm that reads as a red armband. |
+| *The old man in the cap* | Rides the shaft of Merrin's cart; trots beside the tailboard | A gray ferret with a cap pulled down over his ears; never speaks; sleeps on any floor with the cap over his face. |
 
 ---
 
