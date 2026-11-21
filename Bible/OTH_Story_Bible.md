@@ -71,8 +71,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 28 | Kevin — Home | Dec 18–19 | *Open Tuesday* | **written, ACCEPTED** (~12.2k; in `Chapters/Chapter 28.md`) |
 | 29 | Silas — Barren | Days Twenty-One–Twenty-Two | *What Went Past* | **written, ACCEPTED** (~15.3k; in `Chapters/Chapter 29.md`; **the benchmark chapter**) |
 | 30 | Hana — Home | Dec 20–21 | *What She Sweeps* | **written, ACCEPTED** (~11.3k; in `Chapters/Chapter 30.md`) |
-| 31 | Silas — Barren | Days Twenty-Two–Twenty-Three | — | **next; decisions locked in Section 0-b** |
-| 32 | Home | — | — | planned (Section 0-b) |
+| 31 | Silas — Barren | Days Twenty-Two–Twenty-Three | *Not For One* | **written, ACCEPTED** (~8.0k; in `Chapters/Chapter 31.md`) |
+| 32 | Home | — | — | **next** (Section 0-b) |
 | 33 | Silas — Barren | — | — | planned (Section 0-b) |
 | 34 | Home | — | — | planned (Section 0-b) |
 | ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
@@ -87,8 +87,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 
 | # | Side | Job | Status |
 |---|---|---|---|
-| **31** | Barren (Silas) | **Pell's fever.** A local crisis that is not the Order; Scarlett defers the approach to Voidheart with a condition. | **Next.** Decisions locked below. |
-| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | Planned. Major chapter. |
+| **31** | Barren (Silas) | **Pell's fever.** A local crisis that is not the Order; Scarlett defers the approach to Voidheart with a condition. | **Written, ACCEPTED** (*Not For One*, ~8.0k; `Chapters/Chapter 31.md`). |
+| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | **Next.** Major chapter. |
 | **33** | Barren (Silas) | **The household deepens, and that is what produces the decision to approach Voidheart.** The leaf gets its first valuable use, as the Barren half of the locating tool. | Planned. |
 | **34** | Home | **Hana and Aiden execute the locating tool on the page; Naomi secures the caster in the background.** One climax: the tool working. | Planned. |
 | 35 *(provisional)* | Barren (Silas) | *The Center Holds*, Part One | Drafted, reference-only, will be altered. |
