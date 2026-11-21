@@ -36,6 +36,9 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 | **Helvin** | A clerk who checks Ost's work | **No physical handle yet.** | Named only in Chapter Twenty-Four. Chapter Thirty now calls him *the clerk who keeps the street indexes*. Give him a species and one detail before naming him again, or keep the role. Name sound clashes with Hedley. |
 | *The lynx with ink on her fingers* | A researcher who brings Hana tea | Ink on three fingers. | **Good model:** unnamed and memorable. Keep her unnamed. |
 | **Trin** | Bartender at the Cormorant | Behind the bar while the trio plays. | One-scene name. |
+| **Ione Carrick** | **The caster candidate** (Chapter 32). Empowered, 63; holds the sea wall at the end of the Long Mole in winter storms; one of the six untold families (her son went in 2803, aged 22, the collar case) | *The woman who holds the sea wall*: the oilskin, the sea standing up white and folding back. Introduce her by the wall before the name. | Not yet on the page in person. Naomi tells her on Tuesday the 26th and then asks. |
+| *The heron at the east gate* | Gatehouse keeper | Kettle on the sill, a flame cupped under it; asks no questions. | Role. |
+| *The pot boy at the Marigold* | Keeps Odette's soup at a simmer | Two flat hands on the cauldron, red-gold between palms and iron. | Role. |
 | **Adelia Frost** | Fictitious lease-holder Naomi uses as a shell | The lettings notice. | Not a person. |
 | *The site team* | Two people who carry and run the site instrument; one lost his mother, the other put his back out | *The site man*; the kit marked SITE 2. | Unnamed by design (Chapter Thirty). The instrument was built by *a watchmaker* in 2794 who died in 2801. |
 
