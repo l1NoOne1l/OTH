@@ -72,8 +72,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 29 | Silas — Barren | Days Twenty-One–Twenty-Two | *What Went Past* | **written, ACCEPTED** (~15.3k; in `Chapters/Chapter 29.md`; **the benchmark chapter**) |
 | 30 | Hana — Home | Dec 20–21 | *What She Sweeps* | **written, ACCEPTED** (~11.3k; in `Chapters/Chapter 30.md`) |
 | 31 | Silas — Barren | Days Twenty-Two–Twenty-Three | *Not For One* | **written, ACCEPTED** (~8.0k; in `Chapters/Chapter 31.md`) |
-| 32 | Home | — | — | **next** (Section 0-b) |
-| 33 | Silas — Barren | — | — | planned (Section 0-b) |
+| 32 | Aiden — Home | Dec 23–24 | *The Point Is He Gets Home* | **written, ACCEPTED** (~11.5k; in `Chapters/Chapter 32.md`) |
+| 33 | Silas — Barren | — | — | **next** (Section 0-b) |
 | 34 | Home | — | — | planned (Section 0-b) |
 | ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
 | ?? | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
@@ -88,8 +88,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | # | Side | Job | Status |
 |---|---|---|---|
 | **31** | Barren (Silas) | **Pell's fever.** A local crisis that is not the Order; Scarlett defers the approach to Voidheart with a condition. | **Written, ACCEPTED** (*Not For One*, ~8.0k; `Chapters/Chapter 31.md`). |
-| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | **Next.** Major chapter. |
-| **33** | Barren (Silas) | **The household deepens, and that is what produces the decision to approach Voidheart.** The leaf gets its first valuable use, as the Barren half of the locating tool. | Planned. |
+| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | **Written, ACCEPTED** (*The Point Is He Gets Home*, ~11.5k; `Chapters/Chapter 32.md`). Caster candidate: **Ione Carrick**, who holds the sea wall; Naomi tells her on Tuesday the 26th, then asks. |
+| **33** | Barren (Silas) | **The household deepens, and that is what produces the decision to approach Voidheart.** The leaf gets its first valuable use, as the Barren half of the locating tool. | **Next.** |
 | **34** | Home | **Hana and Aiden execute the locating tool on the page; Naomi secures the caster in the background.** One climax: the tool working. | Planned. |
 | 35 *(provisional)* | Barren (Silas) | *The Center Holds*, Part One | Drafted, reference-only, will be altered. |
 | 36 *(provisional)* | Home | **The group opens the tear.** | To brainstorm. |
