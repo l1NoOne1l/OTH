@@ -72,8 +72,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 29 | Silas — Barren | Days Twenty-One–Twenty-Two | *What Went Past* | **written, ACCEPTED** (~15.3k; in `Chapters/Chapter 29.md`; **the benchmark chapter**) |
 | 30 | Hana — Home | Dec 20–21 | *What She Sweeps* | **written, ACCEPTED** (~11.3k; in `Chapters/Chapter 30.md`) |
 | 31 | Silas — Barren | Days Twenty-Two–Twenty-Three | *Not For One* | **written, ACCEPTED** (~8.0k; in `Chapters/Chapter 31.md`) |
-| 32 | Home | — | — | **next** (Section 0-b) |
-| 33 | Silas — Barren | — | — | planned (Section 0-b) |
+| 32 | Aiden — Home | Dec 23–24 | *The Point Is He Gets Home* | **written, ACCEPTED** (~11.5k; in `Chapters/Chapter 32.md`) |
+| 33 | Silas — Barren | — | — | **next** (Section 0-b) |
 | 34 | Home | — | — | planned (Section 0-b) |
 | ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
 | ?? | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
@@ -88,8 +88,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | # | Side | Job | Status |
 |---|---|---|---|
 | **31** | Barren (Silas) | **Pell's fever.** A local crisis that is not the Order; Scarlett defers the approach to Voidheart with a condition. | **Written, ACCEPTED** (*Not For One*, ~8.0k; `Chapters/Chapter 31.md`). |
-| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | **Next.** Major chapter. |
-| **33** | Barren (Silas) | **The household deepens, and that is what produces the decision to approach Voidheart.** The leaf gets its first valuable use, as the Barren half of the locating tool. | Planned. |
+| **32** | Home | **Naomi tells the Vulpes family the address is a door**, and the **caster candidate is named** (the power question gets its answer in principle). | **Written, ACCEPTED** (*The Point Is He Gets Home*, ~11.5k; `Chapters/Chapter 32.md`). Caster candidate: **Ione Carrick**, who holds the sea wall; Naomi tells her on Tuesday the 26th, then asks. |
+| **33** | Barren (Silas) | **The household deepens, and that is what produces the decision to approach Voidheart.** The leaf gets its first valuable use, as the Barren half of the locating tool. | **Drafted** (*You're Facing It*, ~11.9k, `Beta Chapters/`), awaiting the author's read. |
 | **34** | Home | **Hana and Aiden execute the locating tool on the page; Naomi secures the caster in the background.** One climax: the tool working. | Planned. |
 | 35 *(provisional)* | Barren (Silas) | *The Center Holds*, Part One | Drafted, reference-only, will be altered. |
 | 36 *(provisional)* | Home | **The group opens the tear.** | To brainstorm. |
@@ -116,6 +116,14 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 - **Silas says in the hotel that he would go home** (thread 16). That honesty answers Luna's *"ask yourself who it is for"* and tests **NOT FOR ONE**.
 - The decision to approach Voidheart is the household's, character-driven, growing out of the deepening, not stapled beside it. End at the decision or at the door; **the walk itself belongs to *The Center Holds***.
 - **The leaf's first valuable use** (author ruling, v27): the leaf has pulled at Silas since the day he arrived and has never yet paid off. It must close that hole as the **Barren half of the locating tool**. This deploys a **reserved function** (Teaches, Echoes, Chooses, Transmits, Refuses or Anchors), so the function and its placement need a brainstorming pass before drafting. **Default placement is Chapter 33**, the Barren chapter beside the Home chapter where the tool is run.
+
+**Chapter 33 decisions (author, v27):**
+- **Length:** Chapters 33 to 37 are all **major** (12,000+).
+- **The leaf** wakes during Silas's confession, **from his homesickness** (not the song). It is offering help, which **only the author knows**; on the page Silas feels the pull return **and pin him** (Echoes braided with Anchors), pointing east to the leaf in the civic square. **He tells nobody**; Theo's *"You're facing it"* is how the household learns.
+- **Aiden's grandmother's song stays unplayed** (thread 22), held for the tear-opening chapter or *The Center Holds*.
+- **The household's reasons** are Theo (he would go home, and hate it: *"Both"*) and Lucas (he knows what *no where, no how* costs; his mother is **not** linked to the doors). **D1, stopping the doors taking people, is Voidheart's argument** and stays with her.
+- **Decision:** Silas walks to Voidheart, **not alone** (Scarlett names who in the morning), in daylight, to ask. **Theo stays, for now.** Silas told him straight (*"Not this time"*), and Theo will be asked about the collar **the morning Silas goes**.
+- **Banked for V9:** Lucas's base-magic primer moment, for Day One or Two (`Patches/v9_banked_moments_v1.md`).
 
 **Chapter 34 (Home).**
 - **Hana and Aiden build and run the locating tool in the Sheds**, which log Aiden in. The most dangerous work of his life is the most boring line in his file, and **his January threshold stays intact**.
