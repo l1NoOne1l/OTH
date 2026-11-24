@@ -31,7 +31,8 @@ OTH/
 ├── Bible/
 │   ├── OTH_Story_Bible.md # Full canon reference (currently v28)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
-│   └── Cast_Handles.md    # How the reader recognizes each minor character
+│   ├── Cast_Handles.md    # How the reader recognizes each minor character
+│   └── V9_Plan.md         # Everything the V9 full-manuscript pass will include
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters
