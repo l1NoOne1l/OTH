@@ -29,7 +29,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v27)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v28)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   └── Cast_Handles.md    # How the reader recognizes each minor character
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
@@ -41,7 +41,7 @@ OTH/
 
 - One Markdown file per chapter inside `Chapters/`.
 - Name files `Chapter ##.md` with a zero-padded number so they sort in reading
-  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 30.md`. The front matter
+  order: `Chapter 01.md`, `Chapter 02.md`, ... `Chapter 33.md`. The front matter
   (`00a-view-into-the-future.md`, `00b-prologue.md`) keeps its original names.
 - Heading 1 is the chapter title, written out:
   `# Chapter Twenty-One — Beneath the Tree`
@@ -274,8 +274,10 @@ never in a person describing how they are about to say it.
   Director's everyday utilities. Don't give magic to a named character whose
   magic is undecided without asking. On the Barren side keep it inside
   Scarlett's hinge rule and the fabrication reserve.
-- **Reserved leaf functions** (Teaches, Echoes, Chooses, Transmits, Refuses,
-  Anchors) must not appear in prose until a brainstorming pass deploys them.
+- **Reserved leaf functions** (Teaches, Chooses, Transmits, Refuses) must not
+  appear in prose until a brainstorming pass deploys them. **Echoes and Anchors
+  were deployed in Chapter 33** (see the Bible's Leaf section); the leaf is
+  awake, and that it is *offering to help* is author-only knowledge.
 - **Reveal discipline:** the reader learns Silas is Elected only at the
   gold-collar moment in Chapter One.
 
