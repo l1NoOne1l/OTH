@@ -13,7 +13,7 @@
 Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
 **Author rulings (November 2026):**
-- **Silas's death is the final plan.** The climax follows `Bible/Dev Notes/Reunion_and_Climax_Notes.md`.
+- **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he survives**: he later wakes in hospital (Section 9-b).
 - **Rook is a construct**, made and sustained through Silas's collar. When Silas dies, Rook **shimmers and disappears**. **V9 must say this on the page** before the climax (see 2d).
 
 ---
@@ -229,7 +229,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 2. **Rook "shimmers into nothing." RULED: Rook is a construct** and shimmers away when Silas dies. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius), and the chapters may describe rotors and a hard body. **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine.
 3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
 4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
-5. **Silas's death. RULED: final**, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`. It is not yet in the Bible, and several endgame threads will have to answer to it (*what home means for Theo*, thread 31; *thirty-seven years*, thread 5). **Record it in the Bible only when the author asks.**
+5. **Silas's death at the climax. RULED: the plan is final** (the collar goes dark), and **Silas survives to wake in hospital** (9-b). Following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`. It is not yet in the Bible, and several endgame threads will have to answer to it (*what home means for Theo*, thread 31; *thirty-seven years*, thread 5). **Record it in the Bible only when the author asks.**
 6. **Cooking.** Silas cannot cook (Ch27; he had a breakfast drone). Any Silas-cooks routine conflicts; Aiden or Kevin cooking for him fits.
 7. **The romance rule.** Section 4's post-tear bed beats are **consequence**, which is allowed. No new pre-tear tells beyond what the author has chosen (the rain scene, the bed motif, the routines).
 
