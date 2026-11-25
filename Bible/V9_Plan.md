@@ -7,9 +7,13 @@
 **Sources folded in (v2, November 2026).** Three sets of the author's development notes, worked out with another assistant and supplied in this session:
 1. *Building Reader Attachment to Silas* (Sections 3, 4 and 5 below).
 2. *Additional V8 Development Notes* (Section 6 below).
-3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early.
+3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
 
 Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
+
+**Author rulings (November 2026):**
+- **Silas's death is the final plan.** The climax follows `Bible/Dev Notes/Reunion_and_Climax_Notes.md`.
+- **Rook is a construct**, made and sustained through Silas's collar. When Silas dies, Rook **shimmers and disappears**. **V9 must say this on the page** before the climax (see 2d).
 
 ---
 
@@ -67,6 +71,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **A collar goes dark when its holder dies.** Planted once, casually, never explained at the death. | **Partly planted:** the Bible says a Director stays live until the holder dies; Theo's father's collar is readable dead because the name is etched; spent collars go dead gray. **Needs one casual on-page moment** (Hana's research, a historical image, a Network procedure). |
 | **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
 | **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
+| **Rook is a construct**, sustained by Silas's collar, not a separate machine | **Not on the page.** Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Keep it casual, so the reader has met the rule before the climax and nobody explains it at the death. Ties to the dark-collar plant above. |
 | **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
 
 ---
@@ -201,10 +206,10 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 ## 10. Collisions between the notes and the Bible (author to rule)
 
 1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number.
-2. **Rook "shimmers into nothing."** In the Bible Rook is a **physical drone** (plate-sized, four rotors, half-mile radius) that reports to Silas's collar. A physical drone would drop, not vanish. Either Rook is a collar-made construct that unravels when the binding ends (**new lore, needs a ruling**), or Rook **falls out of the air and lies still**, which keeps the beat and the canon.
+2. **Rook "shimmers into nothing." RULED: Rook is a construct** and shimmers away when Silas dies. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius), and the chapters may describe rotors and a hard body. **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine.
 3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
 4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
-5. **Silas's death is the reunion notes' climax.** It is not in the Bible, and the Bible's endgame threads (*what home means for Theo*, *thirty-seven years*, *the far side*) do not yet account for it. **Record it in the Bible only when the author asks**, and decide whether the death is final.
+5. **Silas's death. RULED: final**, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`. It is not yet in the Bible, and several endgame threads will have to answer to it (*what home means for Theo*, thread 31; *thirty-seven years*, thread 5; Theo's collar and Samuel's, both in Silas's storage, which **opens to the group if Silas dies**, thread 40). **Record it in the Bible only when the author asks.**
 6. **Cooking.** Silas cannot cook (Ch27; he had a breakfast drone). Any Silas-cooks routine conflicts; Aiden or Kevin cooking for him fits.
 7. **The romance rule.** Section 4's post-tear bed beats are **consequence**, which is allowed. No new pre-tear tells beyond what the author has chosen (the rain scene, the bed motif, the routines).
 
