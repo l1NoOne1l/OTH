@@ -4,13 +4,22 @@
 
 **How to use this file.** Add to it whenever the author banks a moment, rules on a patch, or names something for V9. Mark items **DONE** when they are in the manuscript, and leave them in place so the record stays complete.
 
+**Sources folded in (v2, November 2026).** Three sets of the author's development notes, worked out with another assistant and supplied in this session:
+1. *Building Reader Attachment to Silas* (Sections 3, 4 and 5 below).
+2. *Additional V8 Development Notes* (Section 6 below).
+3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early.
+
+Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
+
 ---
 
 ## 1. What V9 is
 
 - **The hybrid plan (Bible v19).** Chapter One was rewritten first as the cinematic test case. Sections VII-c (Cinematic Rules) and VII-d (Voice Privileges) apply to every new chapter from then on. **The full V9 cinematic pass across the manuscript is deferred until the draft is complete.**
-- **Chapter One V9 — DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. Its heading reads `# **CHAPTER ONE**` rather than the house form; left as the author wrote it. Decide during V9 whether to bring it into line.
+- **Chapter One V9: DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. Its heading reads `# **CHAPTER ONE**` rather than the house form; decide during V9 whether to bring it into line. **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
 - **Standing protocol for the pass** (Bible, *Novel Revision Protocol*): every scene gets the expansion treatment, growth benchmark **+50–90%**, dialogue preserved verbatim unless the author rewrites it by hand, one chapter per step, Beta first, author approval before promotion.
+- **The goal in one line** (from the V8 notes): *trust the reader sooner; dramatize the important moments; compress what merely connects them; let characters carry emotion physically; let subtext survive without explanation; be willing to cut good writing when it delays something better.*
+- **The emotional goal for the pre-tear chapters** (from the attachment notes): *make Silas ordinary enough to be taken for granted, so that everyone, the reader included, finds out how much space he was occupying only when he is gone.* Spend less time convincing the reader Silas deserves to be saved and more making them wish he were still in the room.
 
 ---
 
@@ -18,26 +27,27 @@
 
 *Moments the author has chosen for the rewrite. None of them are in the manuscript yet.*
 
-### 2a. The rain scene: Silas and Aiden in the bedroom (author-supplied, November 2026)
+### 2a. The rain scene: Silas and Aiden in the suite (author-supplied; sequence reconstructed in the attachment notes)
 
-**What the author has given:**
-- It has rained on the two of them, and they come in soaked.
-- They are in a bedroom.
-- Silas says something while taking off his wet shirt.
-- Aiden looks up and asks *"What?"*
-- Silas says it again.
+**The sequence:**
+1. Silas and Aiden are caught in the rain without warning.
+2. **Silas has no hoodie and gets soaked. Aiden has a hoodie and stays dry.**
+3. They go back to **Silas's suite** so Silas can change.
+4. While taking off his wet shirt, Silas says something; the conversation is still going.
+5. Aiden looks up: ***"What?"***
+6. Silas finishes getting the shirt off, then repeats or explains what he said.
 
-**Where it sits:** pre-tear (before December 3rd), so it falls under the **original seeding rules**: subtle, intermittent, deniable, with Silas observing and misattributing. The ban on new tells applies to chapters written after the tear, not to the V9 rewrite of pre-tear material. Keep it inside the reveal discipline (nothing that tells the reader Silas is Elected before the gold-collar moment in Chapter One).
+**How to play it:** unceremonious. They come in, Silas changes, the talk carries on. Nothing says Aiden is comfortable being there or that Silas is comfortable changing in front of him; the blocking lets the reader notice. It belongs to the **bed motif** (Section 4): Aiden is almost certainly on the bed while Silas changes.
 
-**A thread it can pay forward:** in Chapter Thirty-Three, Silas lists **the rain** first among the things he misses about home. This scene can be the rain he means.
+**Where it sits:** pre-tear, so it falls under the **original seeding rules** (subtle, deniable, Silas observing and misattributing). The ban on new tells applies to chapters written after the tear, not to the V9 rewrite of pre-tear material. Keep it inside the reveal discipline.
 
-**Open questions for the author (answer before drafting):**
-1. **What does Silas say?** The line itself, and whether the repeat is word for word or changed the second time.
-2. **Whose bedroom?** Silas's (the suite, top floor, a hallway of four doors) or Aiden's (the dorm with the water-stained ceiling, the radiator, the grandmother's photograph on the shelf)?
-3. **Which chapter, and when?** Somewhere in Chapters One to Seven, or a new scene slotted between them. The date, and what they had been doing out in the rain.
-4. **Whose POV?** Aiden's (his body, the weight of the wet coat, the room's temperature) or Silas's (who would misattribute what Aiden's *"What?"* means).
-5. **Where does it stop?** It stays deniable; the author decides how far it goes and how it ends.
-6. **Does the Director's drying unit come into it?** Chapter One has Silas stepping into a drying alcove after a shower; a soaked shirt in the suite could use it, or the scene could deliberately be somewhere without one.
+**Pays forward to:** Chapter Thirty-Three, where Silas lists **the rain** first among the things he misses about home.
+
+**Still open (answer before drafting):**
+1. **The line Silas says**, and whether the repeat is word for word or changed.
+2. **Which chapter, and when**, and what they were doing out in the rain.
+3. **Whose POV.** Aiden's (the dry hoodie, the wet floor, where he is sitting) or Silas's (who would misattribute what the *"What?"* means).
+4. **Whether the drying unit comes into it.** Chapter One has Silas stepping into a drying alcove after a shower.
 
 ### 2b. Lucas names base magic (Day One or Day Two)
 
@@ -45,11 +55,87 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 ### 2c. The Prologue, compressed
 
-**Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document.
+**Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document. The V8 notes add the reason: **the book currently opens three times** (*View Into the Future*, the Prologue, Chapter One), and each one resets momentum. Decide which is the unquestioned opening; the notes lean toward Silas and the collar, with the lore learned through the world around him. See also Section 9 for the *View Into the Future* rewrite.
+
+### 2d. The plants for the climax (see Section 9)
+
+These must be in the early or middle chapters before the climax can work. Some are already on the page.
+
+| Plant | Status |
+|---|---|
+| **Aiden can heal** | **On the page** (Ch26 Wren; Ch32 it does not rise for Samuel). Classified Advanced. |
+| **A collar goes dark when its holder dies.** Planted once, casually, never explained at the death. | **Partly planted:** the Bible says a Director stays live until the holder dies; Theo's father's collar is readable dead because the name is etched; spent collars go dead gray. **Needs one casual on-page moment** (Hana's research, a historical image, a Network procedure). |
+| **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
+| **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
+| **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
 
 ---
 
-## 3. Continuity patches awaiting the author's decision
+## 3. Making the reader attached to Silas (pre-tear chapters)
+
+*From the attachment notes. These guide what the pre-tear chapters (Prologue to Chapter Seven) spend their words on.*
+
+1. **Let him be enjoyable to be around**, not only burdened. Moments where nothing is wrong: teasing Aiden, annoying Hana on purpose, a ridiculous opinion, getting competitive over something trivial, a useless skill he is proud of, a food preference everyone mocks, a habit Kevin discovers after moving in, laughing too hard at something stupid. **The goal is presence, not comic relief.**
+2. **Give him one ordinary future the reader can picture**: a place, a restaurant he and Aiden keep meaning to try, a plant he is failing to keep alive, a dish Kevin is teaching him. After the tear the question becomes *he was supposed to do that.* **Author to choose which.**
+3. **Every major character knows a different Silas.** Hana: the one who can share silence without performing. Kevin: the one who is weirdly competitive over a household task. Aiden: the one who stops performing competence in private. Marcus: a kindness Silas never registered. Dex: an annoying habit nobody else noticed. *The reader finds out Silas was larger than his own POV.*
+4. **Let him be wrong.** He withdraws, assumes what someone needs, avoids apologizing, takes Kevin's patience for granted, hurts Aiden without noticing, gets defensive. That is **unfinished business**: Aiden can love him and be angry; Kevin can think he is owed an apology; Hana can know which argument she will resume.
+5. **Acts of care he does not announce.** He remembers how someone takes a drink, notices Hana has not eaten, quietly stops raising a subject Marcus dislikes, leaves something mended without comment. **Already on the page:** Silas paid for Kevin's storage upgrade anonymously (Ch2); he built Kevin's chair a hand's width taller and never said so (found in Ch28); he left Hana an almond pastry the week before the third (Chapter Thirty-Four draft). V9 should make sure the reader **sees** some of these before the tear, so the absence after is physical.
+6. **His absence causes mundane problems.** Nobody knows where he kept a thing; the coffee tastes wrong; a routine breaks because nobody knew he was keeping it up; someone says *"Ask Silas."* **Already on the page:** Marcus's second mug; the lavender diffuser run dry and refilled badly. Keep these changing state (Section 6, item 8).
+7. **Give the reader something Silas never tells anyone**: a thing he means to tell Aiden, to thank Kevin for, that he admires in Hana, an apology he keeps postponing. Then the tear. *We know something they do not.* **Author to choose what.**
+8. **Give him joy before the greenhouse.** Resist making Chapters Five to Seven darker and darker. The suite starts to feel like home; things with Aiden get easier; he has a plan. The tear then removes a future that had only just become visible.
+9. **Relationships over biography.** Two pages of Silas with someone who knows how to annoy him do more than five pages on why he is lonely.
+
+### Flashbacks after the tear
+
+- **Use a flashback only when the present changes what the old moment means.** Test: remove it; is the present character harder to understand? If not, cut it.
+- **Most should be fragments**, triggered by a smell, a cup, a chair, a song, someone saying his name wrong: a few seconds, one stupid sentence, back to the present.
+- **Not all sad.** Funny, embarrassing, irritating, competitive. The laugh followed by remembering he is missing is the snapback.
+- **They develop over time:** early, *presence* (he used to be here); middle, *reinterpretation* (we missed the signs); later, *influence* (a memory changes a decision, or someone finishes what he started).
+
+---
+
+## 4. Silas and Aiden: routine instead of explanation
+
+*From the attachment notes. Plant intimacy as routine; pay it off as absence.*
+
+**Routines to give them** (pick a few; do not use all): a particular greeting; one stealing food off the other's plate; Aiden coming in without knocking; Silas reading Aiden's mood from how he comes through a door; arguments that never resolve because both assume tomorrow; conversations that pick up again hours later; one making room for the other without thinking; Aiden sitting on the counter while Silas cooks (Silas cannot cook; Ch27 makes it a running joke, so this would be Aiden cooking or the breakfast drone); Aiden throwing his jacket over the same chair. **No narration explaining what the routine means.** Also from the V8 notes: some early Silas/Aiden subtext **is over-explained** (the look, then what the look means, then why the POV noticed, then a reflection). Give the look and stop.
+
+### The bed motif
+
+1. **First time, meaningless.** Aiden sits on the edge of Silas's bed because it is the nearest place to sit. Nothing is made of it.
+2. **Escalate quietly.** Later he drops backward onto it without asking, shoes hanging off the end. Later still he is lying there while Silas changes, packs, works, complains, fixes something (the rain scene is one of these).
+3. **Nobody else uses the bed.** Kevin takes the chair; Hana stands; Marcus stays in the doorway; Dex leans on the wall; Aiden is on the bed. *Chair = visitor, doorway = business, bed = Aiden.* Nobody comments.
+4. **After the tear, the grammar is broken** (these land in post-tear chapters, as consequence, which the no-new-tells rule allows):
+   - **Someone else sits there.** Kevin sits on the bed to explain something. Aiden stops hearing him, eyes on the mattress, starts straightening the desk. Kevin notices: *"Do you want me to move?"*, and moves to the chair without offense. (The quieter version is preferred; the sharper version is *"Can you not sit there?"*)
+   - **Aiden uses the chair**, not the bed, the first time he is in the room alone.
+   - **Much later, at a low point, Aiden lies down on the bed.** Not quickly.
+
+**Collision to check:** Silas's door stayed **closed from the third until Kevin opened it at the end of Chapter Twenty-Four** (bed made, a book face-down, the reconfiguration holding). Any post-tear bed beat in V9 has to fit after that moment, and the order *chair first, bed much later* has to survive the chapters already written.
+
+---
+
+## 5. The Silas/Aiden climax: what V9 must not undercut
+
+The climax notes (Section 9) depend on the reader having watched **Aiden look at Silas** and **hold him** in ordinary ways before the tear, so that *still there* and *please still be there* both land. Plant ordinary physical familiarity early, never explained.
+
+---
+
+## 6. Structure and line work (from the V8 notes)
+
+1. **Three openings compete** (*View Into the Future*, the Prologue, Chapter One). See 2c and Section 9.
+2. **Chapters that change their dramatic question without a cut.** Length is not the flaw; ask whether the chapter's question has changed (*objective, complication, turn, new objective*). Where it has, consider a break. Flagged as large: Chapter One (~10k before V9), **Chapter Three (~10k), Chapter Eight (11k+), Chapter Thirteen (~13k).** Any new break inside a chapter needs the author's approval (time-skip rule).
+3. **Chapter Seven** reaches a strong event (the greenhouse) through a long montage (restraining the Void, household routines, Kevin, Marcus and Dex settling in, Network follow-ups, withdrawal, weeks passing). **Choose one or two scenes that carry the changes, compress the rest, reach the greenhouse sooner.** This is also where Section 3, item 8 (joy before the greenhouse) and the rain scene could live.
+4. **POV fingerprints.** Same rhetorical machinery in every POV. Covered by Voice Privileges (Bible VII-d).
+5. **Too many lyrical endings** (an object, a symbolic setting, the collar, the city lights, the leaf, the guitar, the key, the untouched room). Rotate in argument, question, interruption, joke, hard cut, mundane action, one blunt sentence. Covered by Cinematic Rule 8; apply it backward across the early chapters.
+6. **One simple emotional question under every lore-heavy scene.** Later chapters have it (*where is Silas, can they get him back?*). Early chapters need their own.
+7. **Embody the Focus Network in people.** **Elara Voss** (the Outreach recruiter, not seen since before the tear) is the start of it. Give institutional power faces, manners, partial knowledge, people who believe the system is necessary. **Major lore: brainstorm with the author before adding anyone.**
+8. **Recurring grief beats must change state.** Nobody touches his things; then someone moves one; someone is angry about it; someone washes the cup (**done**: Kevin, Ch28); someone sleeps in the room; someone refuses to enter; two people disagree about keeping it as it is.
+9. **Species physicality as an acting tool**, sparingly (Cinematic Rule 10).
+10. **Good sentences that still have to go.** Ask *does the scene get weaker without it?*, not *is it well written?* (Cinematic Rule 4.)
+
+---
+
+## 7. Continuity patches awaiting the author's decision
 
 *Each has its own file in `Patches/` with the options. Nothing in these has been applied.*
 
@@ -57,7 +143,7 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 |---|---|---|
 | `patch_base_magic_color_v1.md` | Kael's blue thread (Ch1) and Hana's deep blue containment magic (Ch6) should be **white** under the base-magic rule. The hearth-lattice's gold (Ch10, Ch11) reads as firelight and is probably fine. | Make the two non-elemental casts white. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. |
+| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. **Matters for the bed motif:** the room layout has to be settled before the bed scenes are blocked. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
 
 **One line still outstanding from an applied patch:** in Chapter Twenty, Naomi's *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"* (calendar patch). Dialogue, so the author edits it by hand.
@@ -66,21 +152,67 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 ---
 
-## 4. Natural speech, recaps and names
+## 8. Natural speech, recaps and names
 
 From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialogue is the author's to edit by hand; the bank lists where to look.
 
-- **Talk that announces itself or predicts the listener** (*"in order, because the order matters," "you're going to hate this"*). Clusters where findings are delivered: Ost, Naomi, Hana, and Kevin through Hana.
-- **Bare replies** (*"Yes." / "Okay."* after a long speech) that are filler rather than decisions.
+- **Talk that announces itself or predicts the listener.** Clusters where findings are delivered: Ost, Naomi, Hana, and Kevin through Hana.
+- **Bare replies** that are filler rather than decisions.
 - **Recaps** at the tops of chapters.
 - **Names that need anchoring** at first appearance in each chapter (see `Bible/Cast_Handles.md`).
 - **Flagged chapters:** 15, 16, 17, 18, 19, 20, 21, 22, 24, 25 and 28.
 
 ---
 
-## 5. The line pass: rules to apply to every chapter
+## 9. The reunion and the climax, and the rewrite of *View Into the Future*
 
-- **Cinematic Rules (Bible VII-c):** the actor test; cut the second explanation; one sharp image over three; *does the scene get weaker without it?*; name emotions less; long speeches need a reason nobody interrupts; let characters misunderstand and push back; vary chapter endings; recurring beats change state; species physicality used once or twice per chapter per cue; one simple emotional question under every lore-heavy scene.
+*From the reunion notes. These chapters are not written yet; Section 0-b of the Bible governs the order. Recorded here because V9 has to plant for them (2d) and because **View Into the Future is itself a V9 item**.*
+
+**The shape:** *I found you. I'm taking you home. I'm losing you again.* The middle stage must have room, so the injury is a **second loss**, not the continuation of the first.
+
+1. **Why Silas runs.** At Voidheart's tower the offer turns into captivity: he is the only one who can move the tears as she needs, and she will not let him go back to the hotel. His escape is a jailbreak. **Voidheart needs him alive**, so her people try to capture and suppress, never to kill.
+2. **Convergence by cause, not luck.** Silas escapes; Rook shows Scarlett (through the anchored feed pane) that he is moving and in danger; Scarlett, Luna, Lucas and Theo move. On the other side Hana's tool behaves as it never has; she checks before she speaks; then *"That's him."* Aiden is afraid to believe it, because hope has become dangerous. A second confirmation, then both groups move toward each other on purpose.
+3. **The reunion.** Silas is upright, himself, able to talk and run. **Aiden freezes for a second or two; Silas moves first.** Aiden's arms come up late and then lock too hard, a hand behind Silas's head; Silas keeps hold of Aiden's clothes after they part. **Dialogue tiny** (*"Silas." / "Aiden."*, perhaps *"You're here." / "Yeah."*). No speech. **No kiss needed**; the relationship is not resolved here. Aiden is shaken but functional.
+4. **Hana's own beat.** She says his name and goes straight to scanning, checking, questioning; one thing betrays her (a hand left on his arm, a reading run twice, a sentence restarted).
+5. **Theo.** Silas looks back: *"Theo?"* Theo answers. Theo may recognize Aiden from what Silas has told him, and watches Silas go straight to him; nothing is said about what he understands.
+6. **No stopping.** Recognition, contact, interruption, movement. Scarlett or Hana forces it.
+7. **Still there.** Running, Aiden keeps a hand on him and keeps looking; Silas: ***"You need to watch where you're going."*** Silas gives pieces of Voidheart's plan on the move.
+8. **False victory.** The way home is close; Hana's tool says the route holds; pursuit seems behind. Aiden lets himself picture *after*.
+9. **The injury.** A **capture or suppression weapon** (meant to stop the Void, pin, immobilize, cut his magic or interfere with the collar) goes catastrophically wrong against Silas's Void or body. If Theo is near, Silas **pulls him to cover by instinct**; the weapon was aimed at Silas anyway; no sacrificial leap.
+10. **The healing fails for several reasons together**: Aiden exhausted from the crossing, magic already spent, terror, shaking hands, field healing beyond his training, catastrophic trauma, and the suppression magic fighting him. *Even the calmest Aiden could not have fixed this.* Aiden will think he failed; Hana and the reader will know he did not.
+11. **Roles:** Aiden heals; Hana directs; **Theo is the lookout** (*"They're coming."* or *"They're here."*, simple and frightened); Lucas carries; Scarlett and Luna hold the route.
+12. **"Aiden. Let Lucas take him."** Hana says it when Aiden will not let go. He gives Silas up so the healing can continue while they move, and runs beside them with a hand on him.
+13. **The death signal, in order, not stacked:** Silas stops answering; Aiden says his name; the spell falters and he forces it back; ***"No. No, come on. I just got you back."*** (said **before** the collar dims: bargaining, not grief); the gold border weakens; **SILAS** fades; the collar goes dark; Aiden understands and **keeps healing**; then Rook flickers and is gone. Never write *"I was offline."*
+14. **Each person's signal:** Aiden, the name; Scarlett, Rook; Hana, the tool stops answering (quietly); Theo, Rook was there and now it is not.
+15. **The collar's meaning reverses.** Silas spent years wishing people would stop looking at the gold; at the end everyone needs it to keep announcing him.
+16. **Two lives in one place.** Aiden and Hana from the life he lost, Scarlett, Luna, Lucas, Theo and Rook from the life he built, around him at once.
+
+**Motifs that change meaning three times:** Aiden looking at him (*still there*, then *please still be there*); the collar (lit at the start of the book, dark at the end); physical contact (holding him because he is back, holding him to keep him alive, having to let Lucas take him).
+
+### The *View Into the Future* rewrite (V9)
+
+- It becomes the **fragmented, Silas-POV version** of the climax: pain, voices, shaking hands, healing that stutters, being lifted, pursuit, fading.
+- The **chronological scene later is Aiden's POV**, showing the other side of every sensation. **The two must not repeat each other's paragraphs.**
+- **Change the title** so it does not announce a glimpse of the future.
+- **Rewrite its dialogue after the chronological scene exists:** Hana precise while her delivery fails (the frantic female voice is Hana); Aiden sounding like Aiden, not a generic healer; **the younger male voice becomes Theo**, simple and frightened.
+
+---
+
+## 10. Collisions between the notes and the Bible (author to rule)
+
+1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number.
+2. **Rook "shimmers into nothing."** In the Bible Rook is a **physical drone** (plate-sized, four rotors, half-mile radius) that reports to Silas's collar. A physical drone would drop, not vanish. Either Rook is a collar-made construct that unravels when the binding ends (**new lore, needs a ruling**), or Rook **falls out of the air and lies still**, which keeps the beat and the canon.
+3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
+4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
+5. **Silas's death is the reunion notes' climax.** It is not in the Bible, and the Bible's endgame threads (*what home means for Theo*, *thirty-seven years*, *the far side*) do not yet account for it. **Record it in the Bible only when the author asks**, and decide whether the death is final.
+6. **Cooking.** Silas cannot cook (Ch27; he had a breakfast drone). Any Silas-cooks routine conflicts; Aiden or Kevin cooking for him fits.
+7. **The romance rule.** Section 4's post-tear bed beats are **consequence**, which is allowed. No new pre-tear tells beyond what the author has chosen (the rain scene, the bed motif, the routines).
+
+---
+
+## 11. The line pass: rules to apply to every chapter
+
+- **Cinematic Rules (Bible VII-c):** the actor test; cut the second explanation; one sharp image over three; *does the scene get weaker without it?*; name emotions less; long speeches need a reason nobody interrupts; let characters misunderstand and push back; vary chapter endings; recurring beats change state; species physicality sparingly; one simple emotional question under every lore-heavy scene.
 - **Voice Privileges (Bible VII-d):** each POV keeps its own habits; under pressure voices diverge further.
 - **Shared tics to thin:** *"the way X does Y,"* corrective *"not X, but Y,"* placeholder *"something,"* stacked em-dash refinements. Chapter One's benchmarks: *the way* 23 → 12; *something* 35 → 18.
 - **Narration in the moment:** no narrator-to-reader framing or hindsight.
@@ -90,15 +222,18 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ---
 
-## 6. Motifs to track through the pass
+## 12. Motifs to track through the pass
 
-- **"You take up so much space."** Recurrence log in the Bible (Section VIII). Each return must change what the line means: an accusation in Chapter One, an apology to an empty room in Chapter Eighteen. Log any V9 change.
+- **"You take up so much space."** Recurrence log in the Bible (Section VIII). An accusation in Chapter One, an apology to an empty room in Chapter Eighteen. Log any V9 change.
+- **The bed** (Section 4): Aiden's place; broken after the tear; reclaimed much later.
+- **The collar's light** (Section 9): lit and resented at the start, needed and lost at the end. Chapter One already ends its collar sequence on *"I was online."*
+- **Aiden looking at Silas**: ordinary before the tear; *still there* at the reunion; *please still be there* at the end.
 - **The palms-open-on-the-knees gesture** stays in exactly one place: Silas on the bookstore bench, Chapter Eight.
 - **Romance seeding** in pre-tear chapters stays subtle and deniable; after the tear it is consequence only.
 
 ---
 
-## 7. Formatting at the end of the pass
+## 13. Formatting at the end of the pass
 
 - Every chapter in `Chapters/` stays paste-ready: one paragraph per line, no blank lines, two trailing spaces on paragraph lines.
 - Each V9 chapter is delivered as a reading copy and a copy-paste copy in `Beta Chapters/`, and promoted only on the author's word.
