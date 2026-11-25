@@ -210,6 +210,9 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
 4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
 5. **Silas's death. RULED: final**, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`. It is not yet in the Bible, and several endgame threads will have to answer to it (*what home means for Theo*, thread 31; *thirty-seven years*, thread 5). **Record it in the Bible only when the author asks.**
+6. **Cooking.** Silas cannot cook (Ch27; he had a breakfast drone). Any Silas-cooks routine conflicts; Aiden or Kevin cooking for him fits.
+7. **The romance rule.** Section 4's post-tear bed beats are **consequence**, which is allowed. No new pre-tear tells beyond what the author has chosen (the rain scene, the bed motif, the routines).
+
 8. **The storage does not open. RULED (November 2026), replacing the Bible's rule.** When Silas dies, his Director storage **stays locked**. Later, **while Silas is recovering in the hospital**, a **specialist has to force the storage open** to get Samuel's collar out. This was decided after the reunion notes were written; the notes themselves say nothing about the storage.
    - **On the page already:** in Chapter Seventeen Silas promises Theo, *"If something happens to me, the storage opens to the group. Scarlett knows how."* Chapter Twenty-Nine and Chapter Thirty-Three build on that promise (Theo: *"You said if you* died*. You never said what happens if you don't."*).
    - **Recommended: leave those chapters as they are.** Silas *believed* it would open, and he was wrong. The promise failing at his death becomes part of the payoff, and nobody has to rewrite dialogue. (The alternative is a V9 change to Chapter Seventeen's promise, which is dialogue and would be the author's to edit by hand.)
@@ -219,8 +222,6 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
      2. **Does his collar come back on** when he recovers, or stay dark, and why does the storage still need forcing if it does?
      3. **Who is the specialist**, and on which side (the Network, the Office, a collar technician)? One named person or a role?
      4. **Who receives Samuel's collar,** and is Theo there? (Theo wants it *given*, not inherited, thread 49.)
-6. **Cooking.** Silas cannot cook (Ch27; he had a breakfast drone). Any Silas-cooks routine conflicts; Aiden or Kevin cooking for him fits.
-7. **The romance rule.** Section 4's post-tear bed beats are **consequence**, which is allowed. No new pre-tear tells beyond what the author has chosen (the rain scene, the bed motif, the routines).
 
 ---
 
