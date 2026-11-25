@@ -8,6 +8,7 @@
 1. *Building Reader Attachment to Silas* (Sections 3, 4 and 5 below).
 2. *Additional V8 Development Notes* (Section 6 below).
 3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
+4. *Hospital Visit and Awakening, recollected summary* (Section 9-b). Saved in `Bible/Dev Notes/Hospital_Awakening_Recollected.md`. Rebuilt from memory, not a transcript.
 
 Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
@@ -72,6 +73,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
 | **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
 | **Rook is a construct**, sustained by Silas's collar, not a separate machine | **Not on the page.** Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Keep it casual, so the reader has met the rule before the climax and nobody explains it at the death. Ties to the dark-collar plant above. |
+| **A collar dims when its holder is unconscious** (as distinct from dark at death) | **Not planted.** Needed for the hospital scene (9-b). One casual moment earlier: someone asleep or ill with their name faint. |
 | **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
 
 ---
@@ -201,6 +203,24 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Change the title** so it does not announce a glimpse of the future.
 - **Rewrite its dialogue after the chronological scene exists:** Hana precise while her delivery fails (the frantic female voice is Hana); Aiden sounding like Aiden, not a generic healer; **the younger male voice becomes Theo**, simple and frightened.
 
+
+### 9-b. The hospital and the awakening (recollected, not a transcript)
+
+*From `Bible/Dev Notes/Hospital_Awakening_Recollected.md`. The author has said this is a summary rebuilt from memory; its own "not recovered" list stands, and no dialogue in it is final.*
+
+1. Silas is in hospital because of the **suppression technology**. He survived the crisis and is **still unconscious**.
+2. **Aiden** is technically a visitor but **stays at the bedside** so Silas will not wake alone.
+3. **Theo** comes **briefly**: he checks on Silas, **retrieves his father's Director**, and leaves. Short by design, with no long emotional conversation.
+4. About **an hour later** (approximate), with Aiden still there, **Silas begins to wake**.
+5. **The central image:** while he is unconscious, **SILAS** on his collar is **very dim but visible**. As he wakes, the letters **brighten one or two at a time** until the whole name is at full brightness and he is awake. **The name comes back to light as he comes back.** It pays off the climax (the name fading) and Chapter One (*"I was online."*), without the line being said.
+6. **Not recovered, do not assume:** dialogue; whether Theo speaks to Silas; timings; the order of the letters; the mechanism linking consciousness to brightness (do not invent a medical-monitor rule unless the story defines one); when his eyes open relative to the last letter; what Aiden does next; any doctor's explanation.
+
+**Canon checks for drafting:**
+- **Deluxe gold is static, flat and uniform** (no texture, no movement). Letters brightening in sequence is a change of **brightness**, which fits; keep the gold itself flat and plain.
+- **Collar names are etched and filled** (author ruling), so SILAS can be read dim, as the recollection needs.
+- **Which side the hospital is on**, and therefore whether Theo has crossed to the Home timeline, is not stated. This touches thread 31 (*what home means for Theo*). Author to place it.
+- **Plant to add to 2d:** the reader should see a collar **dim** (asleep, ill, or unconscious) somewhere earlier, so the hospital image reads at once without explanation.
+
 ---
 
 ## 10. Collisions between the notes and the Bible (author to rule)
@@ -217,11 +237,12 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
    - **On the page already:** in Chapter Seventeen Silas promises Theo, *"If something happens to me, the storage opens to the group. Scarlett knows how."* Chapter Twenty-Nine and Chapter Thirty-Three build on that promise (Theo: *"You said if you* died*. You never said what happens if you don't."*).
    - **Recommended: leave those chapters as they are.** Silas *believed* it would open, and he was wrong. The promise failing at his death becomes part of the payoff, and nobody has to rewrite dialogue. (The alternative is a V9 change to Chapter Seventeen's promise, which is dialogue and would be the author's to edit by hand.)
    - **Bible to correct on the next update:** Section V (*Samuel's collar*: "If Silas dies the storage opens to the group") and thread 40 (*"The storage opens to the group only if he dies"*), which currently state the old rule as fact.
-   - **Open questions for the author:**
-     1. **"Recovering in the hospital."** The climax ends with the collar going dark, Aiden understanding, and Rook vanishing. Is Silas brought back after that, and if so where and how? Is the death a real death that is reversed, or does it only look final in the moment? (Section 9 and the reunion notes treat the dark collar as death.)
-     2. **Does his collar come back on** when he recovers, or stay dark, and why does the storage still need forcing if it does?
-     3. **Who is the specialist**, and on which side (the Network, the Office, a collar technician)? One named person or a role?
-     4. **Who receives Samuel's collar,** and is Theo there? (Theo wants it *given*, not inherited, thread 49.)
+   - **Partly answered by the hospital recollection** (`Bible/Dev Notes/Hospital_Awakening_Recollected.md`, see Section 9-b): Silas survives, unconscious, from the suppression technology; his collar is **dim, not dark**, and relights letter by letter as he wakes; **Theo** comes briefly and **retrieves his father's Director**.
+   - **Still open:**
+     1. **Dark at the climax, dim in the hospital.** The reunion notes have **SILAS** fade and the collar go dark, read by Aiden as death, with Rook vanishing. The hospital has the name dim but visible. What happens between: is he revived (and the collar relights to dim), or did it only look dark in the moment? Does Rook come back with him or stay gone?
+     2. **Why the storage still needs forcing** if the collar is dim and live: perhaps because he cannot unlock it while unconscious. Author to confirm.
+     3. **Who the specialist is** (Network, the Office, a collar technician; named or a role), and whether the forcing happens before Theo's visit so the collar is ready for him.
+     4. **How Theo receives it.** He wants it *given*, not inherited (thread 49), and Silas is unconscious when he collects it. Whether that is the point (Silas cannot give it) or Silas gives it again once awake is the author's call.
 
 ---
 
