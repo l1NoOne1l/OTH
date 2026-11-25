@@ -14,7 +14,8 @@ Those notes are **not canon until the author asks for a Bible update.** Where th
 
 **Author rulings (November 2026):**
 - **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he is resuscitated**: Aiden's healing after the collar went dark is enough for the hospital's healing team to restart his heart, and he later wakes there (Sections 9-b and 9-c).
-- **Rook is a construct**, made and sustained through Silas's collar. When Silas dies, Rook **shimmers and disappears**. **V9 must say this on the page** before the climax (see 2d).
+- **Rook is a construct**, made and held in Silas's collar. When Silas dies, Rook **shimmers and disappears** in front of everyone. When he is resuscitated, Rook **does not physically reappear**: it is simply **back in his Director's storage, as if it never left**, ready to be called out again. **V9 must say on the page that Rook is a construct the collar holds** (see 2d).
+- **The hospital waiver uses option A** (9-c): the hospital is a **city** institution, so Elected and Empowered each count through their own system and never cross.
 
 ---
 
@@ -72,7 +73,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **A collar goes dark when its holder dies.** Planted once, casually, never explained at the death. | **Partly planted:** the Bible says a Director stays live until the holder dies; Theo's father's collar is readable dead because the name is etched; spent collars go dead gray. **Needs one casual on-page moment** (Hana's research, a historical image, a Network procedure). |
 | **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
 | **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
-| **Rook is a construct**, sustained by Silas's collar, not a separate machine | **Not on the page.** Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Keep it casual, so the reader has met the rule before the climax and nobody explains it at the death. Ties to the dark-collar plant above. |
+| **Rook is a construct**, held in Silas's collar and called out from it, not a separate machine | **Not on the page.** Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Show Rook **coming out of the collar** and **going back into it** at least once, so the reader knows it lives there. That makes both later beats read without explanation: Rook shimmering away when the collar goes dark, and Rook simply being back in the collar when Silas wakes. Ties to the dark-collar plant above. |
 | **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **Not planted.** One casual mention before the climax. |
 | **A collar dims when its holder is unconscious** (as distinct from dark at death) | **Not planted.** Needed for the hospital scene (9-b). One casual moment earlier: someone asleep or ill with their name faint. |
 | **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
@@ -227,13 +228,13 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 1. **Silas dies at the climax** (the collar goes dark, Rook vanishes), as in Section 9.
 2. **Aiden does not stop healing** after the collar goes dark, and **that is what makes revival possible.** It turns Section 9, beat 13 (*"he keeps healing anyway"*) from grief into the act that saves him, though nobody can know that at the time. It also fits Aiden's healing rising **only for someone else's hurt** (thread 26).
-3. In the city, **one of its best hospitals**: its **healing team**, stronger and more reliable than any field healer, **restart his heart**. He stays unconscious; his collar is **dim**. (The awakening then follows 9-b.)
+3. In the city, **one of its best hospitals**: its **healing team**, stronger and more reliable than any field healer, **restart his heart**. He stays unconscious; his collar is **dim**, and **Rook is back in its storage** as if it had never left. (The awakening then follows 9-b.)
 4. **Price.** The procedure carries a **very heavy price**, which is why ordinary people **cannot afford it**, and why the city is not full of people being brought back. **Silas's bill is waived because he is both Elected and Empowered.**
 
 **Canon checks (author to rule):**
 - **Tree-choosing and Network Election never cross** (hard rule). Blessed or Empowered status never appears on a collar or affects Network standing. If a **Network-run** hospital waives the bill *because he is Empowered*, the two cross. Two ways to keep the rule:
-  - **A (recommended).** The hospital is a **city** institution, not the Network's. The city honors its **Empowered** (they are in the city's directory, as Ione Carrick is), and the **Elected** status is covered through the Network's side (his Deluxe package). Each reason comes from its own system, and they never meet.
-  - **B.** The hospital waives it for one reason only: **Elected** (a Network perk) or **Empowered** (a city honor).
+  - **A. RULED (author, November 2026).** The hospital is a **city** institution, not the Network's. The city honors its **Empowered** (they are in the city's directory, as Ione Carrick is), and the **Elected** status is covered through the Network's side (his Deluxe package). Each reason comes from its own system, and they never meet.
+  - *B (not chosen): the waiver for one reason only.*
 - **Resuscitation is new lore.** It is **healing** (an Advanced spell) done by a trained team at scale, with a body that was still being healed when it arrived, not a separate spell. **Do not name a mechanism or a school of it** without a brainstorming pass (the Bible's healing rule). It has to stay **rare and expensive** so that it does not undo every other death in the book (Voidheart's partner, the Scorch, Lucas's mother).
 - **The binding.** The Bible says a Director stays live until its holder dies. Silas's collar going dark and coming back **dim** means **the binding survives a death that is reversed**. Record that wording on the next Bible update.
 - **Plant for 2d:** before the climax the reader should hear, once and casually, that **resuscitation exists and costs more than most people will ever have** (a news item, a Network procedure, Hollis's woman *off the medical boats*, a line from the hospital where Silas once waited three weeks), so the revival is not a rescue from nowhere.
@@ -243,7 +244,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 ## 10. Collisions between the notes and the Bible (author to rule)
 
 1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number.
-2. **Rook "shimmers into nothing." RULED: Rook is a construct** and shimmers away when Silas dies. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius), and the chapters may describe rotors and a hard body. **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine.
+2. **Rook "shimmers into nothing." RULED: Rook is a construct** held in Silas's collar. It shimmers away when Silas dies and is **back in his Director's storage, as if it never left,** when he is resuscitated; it never reappears in the air on its own. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius). **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine (being carried, set down on a table, put in a bag).
 3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
 4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
 5. **Silas's death at the climax. RULED: the plan is final** (the collar goes dark), and **Silas survives to wake in hospital** (9-b). Following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`. It is not yet in the Bible, and several endgame threads will have to answer to it (*what home means for Theo*, thread 31; *thirty-seven years*, thread 5). **Record it in the Bible only when the author asks.**
@@ -261,7 +262,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
      3. **The specialist works for a company that is a branch of the Network**, not the Network itself. They have special tools for getting things out of a hospitalized person's storage, **at the request of family or close friends**.
      4. **Theo gets the collar while Silas is unconscious. That is the point:** the collar was meant to be *given*, and in the end it is not.
      5. **The hospital is on the Home timeline.** The group makes it through. Theo has crossed.
-   - **Still open:** **Rook.** It vanished when the collar went dark. Does it come back when Silas wakes, or is it gone for good?
+   - **Rook (answered).** It shimmers away in front of everyone when the collar goes dark and **does not physically come back**. When Silas is resuscitated it is **back in his Director's storage, as if it never left**. Nobody has to call it back; it is simply there. **Nothing about the hospital scene is still open** beyond the details the recollection lists as not recovered (9-b, item 6).
 
 ---
 
@@ -282,6 +283,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **"You take up so much space."** Recurrence log in the Bible (Section VIII). An accusation in Chapter One, an apology to an empty room in Chapter Eighteen. Log any V9 change.
 - **The bed** (Section 4): Aiden's place; broken after the tear; reclaimed much later.
 - **The collar's light** (Section 9): lit and resented at the start, needed and lost at the end. Chapter One already ends its collar sequence on *"I was online."*
+- **Rook**: the household's eyes on the Barren side; vanishes in front of everyone when Silas dies; back in the collar, unremarked, when he lives.
 - **Aiden looking at Silas**: ordinary before the tear; *still there* at the reunion; *please still be there* at the end.
 - **The palms-open-on-the-knees gesture** stays in exactly one place: Silas on the bookstore bench, Chapter Eight.
 - **Romance seeding** in pre-tear chapters stays subtle and deniable; after the tear it is consequence only.
