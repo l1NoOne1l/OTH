@@ -29,10 +29,11 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v28)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v29)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
-│   └── V9_Plan.md         # Everything the V9 full-manuscript pass will include
+│   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
+│   └── Dev Notes/         # Author's development notes (reunion, climax, hospital)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
 └── Patches/               # Continuity patches, kept separate from chapters

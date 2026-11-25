@@ -10,7 +10,7 @@
 3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
 4. *Hospital Visit and Awakening, recollected summary* (Section 9-b). Saved in `Bible/Dev Notes/Hospital_Awakening_Recollected.md`. Rebuilt from memory, not a transcript.
 
-Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
+Those notes are **not canon until the author asks for a Bible update.** **The endgame rulings below were recorded in Bible v29, Section VI-b.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
 **Author rulings (November 2026):**
 - **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he is resuscitated**: Aiden's healing after the collar went dark is enough for the hospital's healing team to restart his heart, and he later wakes there (Sections 9-b and 9-c).
