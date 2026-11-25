@@ -13,7 +13,7 @@
 Those notes are **not canon until the author asks for a Bible update.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
 **Author rulings (November 2026):**
-- **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he survives**: he later wakes in hospital (Section 9-b).
+- **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he is resuscitated**: Aiden's healing after the collar went dark is enough for the hospital's healing team to restart his heart, and he later wakes there (Sections 9-b and 9-c).
 - **Rook is a construct**, made and sustained through Silas's collar. When Silas dies, Rook **shimmers and disappears**. **V9 must say this on the page** before the climax (see 2d).
 
 ---
@@ -73,6 +73,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
 | **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
 | **Rook is a construct**, sustained by Silas's collar, not a separate machine | **Not on the page.** Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Keep it casual, so the reader has met the rule before the climax and nobody explains it at the death. Ties to the dark-collar plant above. |
+| **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **Not planted.** One casual mention before the climax. |
 | **A collar dims when its holder is unconscious** (as distinct from dark at death) | **Not planted.** Needed for the hospital scene (9-b). One casual moment earlier: someone asleep or ill with their name faint. |
 | **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
 
@@ -218,8 +219,24 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 **Canon checks for drafting:**
 - **Deluxe gold is static, flat and uniform** (no texture, no movement). Letters brightening in sequence is a change of **brightness**, which fits; keep the gold itself flat and plain.
 - **Collar names are etched and filled** (author ruling), so SILAS can be read dim, as the recollection needs.
-- **Which side the hospital is on**, and therefore whether Theo has crossed to the Home timeline, is not stated. This touches thread 31 (*what home means for Theo*). Author to place it.
+- **The hospital is on the Home timeline** (author ruling): the group makes it through, so **Theo has crossed**. This answers part of thread 31 (*what home means for Theo*) and should be recorded on the next Bible update.
 - **Plant to add to 2d:** the reader should see a collar **dim** (asleep, ill, or unconscious) somewhere earlier, so the hospital image reads at once without explanation.
+
+
+### 9-c. The resuscitation (author, November 2026)
+
+1. **Silas dies at the climax** (the collar goes dark, Rook vanishes), as in Section 9.
+2. **Aiden does not stop healing** after the collar goes dark, and **that is what makes revival possible.** It turns Section 9, beat 13 (*"he keeps healing anyway"*) from grief into the act that saves him, though nobody can know that at the time. It also fits Aiden's healing rising **only for someone else's hurt** (thread 26).
+3. In the city, **one of its best hospitals**: its **healing team**, stronger and more reliable than any field healer, **restart his heart**. He stays unconscious; his collar is **dim**. (The awakening then follows 9-b.)
+4. **Price.** The procedure carries a **very heavy price**, which is why ordinary people **cannot afford it**, and why the city is not full of people being brought back. **Silas's bill is waived because he is both Elected and Empowered.**
+
+**Canon checks (author to rule):**
+- **Tree-choosing and Network Election never cross** (hard rule). Blessed or Empowered status never appears on a collar or affects Network standing. If a **Network-run** hospital waives the bill *because he is Empowered*, the two cross. Two ways to keep the rule:
+  - **A (recommended).** The hospital is a **city** institution, not the Network's. The city honors its **Empowered** (they are in the city's directory, as Ione Carrick is), and the **Elected** status is covered through the Network's side (his Deluxe package). Each reason comes from its own system, and they never meet.
+  - **B.** The hospital waives it for one reason only: **Elected** (a Network perk) or **Empowered** (a city honor).
+- **Resuscitation is new lore.** It is **healing** (an Advanced spell) done by a trained team at scale, with a body that was still being healed when it arrived, not a separate spell. **Do not name a mechanism or a school of it** without a brainstorming pass (the Bible's healing rule). It has to stay **rare and expensive** so that it does not undo every other death in the book (Voidheart's partner, the Scorch, Lucas's mother).
+- **The binding.** The Bible says a Director stays live until its holder dies. Silas's collar going dark and coming back **dim** means **the binding survives a death that is reversed**. Record that wording on the next Bible update.
+- **Plant for 2d:** before the climax the reader should hear, once and casually, that **resuscitation exists and costs more than most people will ever have** (a news item, a Network procedure, Hollis's woman *off the medical boats*, a line from the hospital where Silas once waited three weeks), so the revival is not a rescue from nowhere.
 
 ---
 
@@ -238,11 +255,13 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
    - **Recommended: leave those chapters as they are.** Silas *believed* it would open, and he was wrong. The promise failing at his death becomes part of the payoff, and nobody has to rewrite dialogue. (The alternative is a V9 change to Chapter Seventeen's promise, which is dialogue and would be the author's to edit by hand.)
    - **Bible to correct on the next update:** Section V (*Samuel's collar*: "If Silas dies the storage opens to the group") and thread 40 (*"The storage opens to the group only if he dies"*), which currently state the old rule as fact.
    - **Partly answered by the hospital recollection** (`Bible/Dev Notes/Hospital_Awakening_Recollected.md`, see Section 9-b): Silas survives, unconscious, from the suppression technology; his collar is **dim, not dark**, and relights letter by letter as he wakes; **Theo** comes briefly and **retrieves his father's Director**.
-   - **Still open:**
-     1. **Dark at the climax, dim in the hospital.** The reunion notes have **SILAS** fade and the collar go dark, read by Aiden as death, with Rook vanishing. The hospital has the name dim but visible. What happens between: is he revived (and the collar relights to dim), or did it only look dark in the moment? Does Rook come back with him or stay gone?
-     2. **Why the storage still needs forcing** if the collar is dim and live: perhaps because he cannot unlock it while unconscious. Author to confirm.
-     3. **Who the specialist is** (Network, the Office, a collar technician; named or a role), and whether the forcing happens before Theo's visit so the collar is ready for him.
-     4. **How Theo receives it.** He wants it *given*, not inherited (thread 49), and Silas is unconscious when he collects it. Whether that is the point (Silas cannot give it) or Silas gives it again once awake is the author's call.
+   - **Answered (author, November 2026):**
+     1. **Dark, then dim.** Silas does die at the climax. Because **Aiden kept healing after the collar went dark**, it was enough for the hospital's **healing team** to **resuscitate him**: they get his heart going, but he stays unconscious, and his collar comes back **dim**. (See 9-c.)
+     2. **The storage has to be forced because an unconscious holder cannot unlock it.**
+     3. **The specialist works for a company that is a branch of the Network**, not the Network itself. They have special tools for getting things out of a hospitalized person's storage, **at the request of family or close friends**.
+     4. **Theo gets the collar while Silas is unconscious. That is the point:** the collar was meant to be *given*, and in the end it is not.
+     5. **The hospital is on the Home timeline.** The group makes it through. Theo has crossed.
+   - **Still open:** **Rook.** It vanished when the collar went dark. Does it come back when Silas wakes, or is it gone for good?
 
 ---
 
