@@ -504,17 +504,17 @@ I looked at her collar.
 
 "It's broken," I said.
 
-It landed. I saw it land. Something moved behind her eyes; not anger. Interest.
+She did not flinch. Her ears came forward a little, as a person leans toward a sound in the next room.
 
 "Go on," she said.
 
-"A collar is one thing or the other." I nodded at the spiral. "The Network makes blue and it makes gold and it never makes both in the same ring, because the gold isn't a color; it's a grant. That's not even the strange part." I let my eyes rest on the place at the side of her throat where the two went through each other. "The strange part is that your gold isn't theirs. It's the wrong gold. It's the one that isn't supposed to exist outside a leaf. Whatever you did to get it in there, the collar is still trying to be two things at once and failing at it. You can see it failing. It doesn't sit still." I made myself hold her eyes. "That's not power. That's a wound that hasn't closed. You wear it like a trophy. It reads like a scar."
+"The Network makes blue and it makes gold, and it has never once made both in the same ring." I nodded at the spiral. "And your gold didn't come from them. I've seen that gold one time in my life, on a leaf coming down." I let my eyes rest on the place at the side of her throat where the two went through each other, and watched it turn. "I mend things. Hinges. Stove coils. A guitar, once. You don't make a thing new when you mend it; you let it remember what it was, and it goes back. Anything that's been forced wants to go back. Yours does. Look at it. Every time it comes round, the blue comes up through the gold again, trying." I made myself hold her eyes. "If somebody brought that to me, I'd have to tell them I couldn't fix it."
 
-For a long moment she said nothing at all, and the room went still around her. Not quiet; still. The panes all down its length stopped where they were. The section of floor to my right that had been drawing down and coming back stopped halfway. Even the glass of water on the table stopped trembling. Everything in the room that had been moving round her attention held, because her attention had stopped, and I understood that I was watching the most powerful person in this city think.
+For a long moment she said nothing at all, and the room went still around her. The panes all down its length stopped where they were. The section of floor to my right that had been drawing down and coming back stopped halfway. Even the glass of water on the table stopped trembling. Everything in the room that had been moving round her attention held, because her attention had stopped, and I understood that I was watching the most powerful person in this city think.
 
-Then the corner of her mouth moved. It was not a smile. It was close to respect.
+Then the corner of her mouth moved, very slightly, and stayed moved.
 
-"Both," she said. "It reads like both. And you are the first person in four years to look at it and say the second part out loud." She lifted one hand, a small movement, and the whole room came back to life at once, the panes moving, the floor settling, the wall of screens behind her brightening in answer as if she had turned it to face her, like a field of wheat turning all at once toward the sun. "We have a great deal to get through, you and I. I would rather you spent none of it pretending you don't have questions."
+"No," she said. "You couldn't." She put two fingers to the side of her throat, where the blue was coming up, and held them there a moment, as you would hold a hand to a sore tooth without thinking about it, and took them away. "Four years. Everybody who comes up in that lift looks at it and tells me what it is. You are the first one who has told me what it does." She lifted one hand, a small movement, and the whole room came back to life at once, the panes moving, the floor settling, the wall of screens behind her brightening in answer as if she had turned it to face her, like a field of wheat turning all at once toward the sun. "We have a great deal to get through, you and I. I would rather you spent none of it pretending you don't have questions."
 
 "I have one," I said. "What did you do to that collar to make it look like that."
 
