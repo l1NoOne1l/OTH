@@ -29,7 +29,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v29)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v30)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
@@ -297,6 +297,11 @@ never in a person describing how they are about to say it.
 - **Retired phrase:** *"the drawer of small unnamed things."*
 - **Retired word:** *load-bearing*. No substitutes (*load-tested*, *the load I
   hang it on*). Rewrite the image.
+- **Retired template: the contrast-correction** (*"It's not X. It's Y."*, *"That's
+  not power. That's a wound."*, *"It was not a smile. It was close to respect."*,
+  *"not anger; interest"*). Banned in dialogue and narration for everyone. Say the
+  true thing directly or show it. A plain negative followed by a different fact is
+  fine; the ban is on setting up a wrong word to knock it down. See Bible VII-b.
 
 ## No fourth-wall references
 
@@ -327,6 +332,7 @@ grep -nE 'I want to be (specific|clear|careful|precise)' "$F"    # count against
 grep -niE "in (the )?order|the order matters|in one sentence|I('m| am) going to (tell|give|say)|I will (tell|give) you" "$F"   # announced speech
 grep -niE "you('ll| will|'re going to| are going to|'d) (\w+ )?(hate|like|agree|want|thank)" "$F"   # predicted reactions
 grep -nE '^"(Yes|No|Yeah|Okay|Right)\."$' "$F"                      # bare replies: check what precedes each
+grep -nE "(n't|not) [^.;:]{1,50}[.;] (It|That|This|He|She|They)('s| is| was| were) " "$F"   # contrast-correction template (check hits by hand)
 ```
 
 3. Check date and day-number continuity against the Bible's chapter map.
