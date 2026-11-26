@@ -18,7 +18,7 @@ I did not say anything. I came and stood at the end of the cooking surface, wher
 
 "Smaller, and wait," I said.
 
-"I said don't." But his ears had come up a little. "And it's *smaller and wait*. You say it like it's a recipe. It's not a recipe. It's what you say when somebody's about to make them too big."
+"I said don't." But his ears had come up a little. "And it's *smaller and wait*. You say it like it's a recipe. It's what you say when somebody's about to make them too big."
 
 "I was about to make them too big."
 
@@ -30,13 +30,13 @@ It had not. Not yet. The board still said what it had said last night: the six o
 
 Scarlett was already at the window. I do not know when she had come down. She stood with her back to us, looking out through the gap in the blackout panels at the street in the first light, with a cup in her hands that she was not drinking from, and she did not turn round when Lucas came down, or when the first round came out of the pan, or when Luna came down after it barefoot and silent, as she always comes, and went straight to the cooking surface and looked into the pan over Theo's shoulder and said, "That one is burnt."
 
-"I know it's burnt." Theo lifted it out onto the side of the surface with the edge of the spatula. It was dark on one face, nearly black at the rim, and it smelled of it. "The first one always burns. That's the first one. It's not a mistake. It's what the first one's for."
+"I know it's burnt." Theo lifted it out onto the side of the surface with the edge of the spatula. It was dark on one face, nearly black at the rim, and it smelled of it. "The first one always burns. That's what the first one's for."
 
 "I know what it is for," Luna said. "I was only saying."
 
 He laid the next one in. He did not eat the burnt one. Every morning he has made these he has eaten the first one himself, standing up, in the courtyard door, before anybody else could get to it, and this morning he lifted it out and set it to one side on the surface, on a clean bit of the metal, and left it there, and went on, and I saw Luna see that, and look at it for a moment, and then at me, and then go to the cupboard for the plates without saying anything at all.
 
-There were eleven rounds from two eggs and the last of the potato. Theo counted them onto the plate under his breath as they came out of the pan, and the counting was a thing I had heard before, on another morning, the morning with the flour, and I understood that he was not counting so as to know how many there were. He was counting as his father counts, as he had once watched his father count at half past three in the morning in a shop on Thornfield, with the blind down and the ovens ticking. He was keeping his father company.
+There were eleven rounds from two eggs and the last of the potato. Theo counted them onto the plate under his breath as they came out of the pan, and the counting was a thing I had heard before, on another morning, the morning with the flour, and I understood that he already knew how many there were. He was counting as his father counts, as he had once watched his father count at half past three in the morning in a shop on Thornfield, with the blind down and the ovens ticking. He was keeping his father company.
 
 We sat down to them at the big table, all five of us, in the five chairs, and I put my hands round the teapot before Luna could pour.
 
@@ -72,7 +72,7 @@ That last landed on the table and lay there. Nobody looked at Luna. Everybody di
 
 "Lucas has the radio. Quarter-hour, like last time. If a quarter-hour goes by and Lucas doesn't call, I'll assume he can't, and that is the only thing I'll assume." She looked at me, and her face changed, by very little. "And you'll be back by dark."
 
-It was not a question, the way she said it. It was the way she says *eat that* and *you're on the roof*. It was an allocation. She had put it at the end of the list with the radio and the pane, in the same voice, as if it were the same kind of thing, and I understood that she had been standing at the window since before it was light deciding how to say it so that I could not hear it as anything else.
+She said it the way she says *eat that* and *you're on the roof*: an allocation. She had put it at the end of the list with the radio and the pane, in the same voice, as if it were the same kind of thing, and I understood that she had been standing at the window since before it was light deciding how to say it so that I could not hear it as anything else.
 
 I could not say it.
 
@@ -346,7 +346,7 @@ Then four more on a raised plaza on the north side, in a loose square, drilled s
 
 I counted without meaning to. I lost the count somewhere after twenty. I had seen ten of them on the night they walked past the hotel with their lamps lit and their long case on poles and their rope, and I had lain on the roof and thought, that is a great many. I understood now that the ten had not been many. The patrols that swept the outer sectors, the two red armbands in the Greave market asking stall to stall about a white fox, the ten with the rope; none of that had been her strength. It had been a fingertip, laid lightly on the edge of the city to see what was there. This was the hand.
 
-Lucas had stopped dropping back to my shoulder. He walked beside me now, close, with his elbow nearly touching mine, and he was not looking at the soldiers. He was looking at the street a little ahead of his own feet, the way you look at the ground when you are crossing something narrow and high.
+Lucas had stopped dropping back to my shoulder. He walked beside me now, close, with his elbow nearly touching mine, and he kept his eyes on the street a little ahead of his own feet, the way you look at the ground when you are crossing something narrow and high.
 
 The radio clicked.
 
@@ -462,7 +462,7 @@ It would not hold still. That was the first thing, before anything about it, bef
 
 I did not know where the water had come from. I stood and looked at it and could not stop looking at it. The glass I could follow; the glass had been stone a moment ago, or had been somewhere in the stone. The water I could not.
 
-The room was not a room. It was something she was doing. It moved round her attention the way my own fingers move when I think about moving them, without a word, without a seam between the wanting and the done, and it did not stop. Even standing still, with her back to me, she was doing it. Somewhere to my right a section of the floor drew down an inch and came back. A pane dimmed and brightened. The air itself seemed to lean very slightly toward the window where she stood.
+The whole room was something she was doing. It moved round her attention the way my own fingers move when I think about moving them, without a word, without a seam between the wanting and the done, and it did not stop. Even standing still, with her back to me, she was doing it. Somewhere to my right a section of the floor drew down an inch and came back. A pane dimmed and brightened. The air itself seemed to lean very slightly toward the window where she stood.
 
 She had been doing this for a long time. And she wanted me to see that it never stopped.
 

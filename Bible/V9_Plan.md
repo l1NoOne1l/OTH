@@ -270,6 +270,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 - **Cinematic Rules (Bible VII-c):** the actor test; cut the second explanation; one sharp image over three; *does the scene get weaker without it?*; name emotions less; long speeches need a reason nobody interrupts; let characters misunderstand and push back; vary chapter endings; recurring beats change state; species physicality sparingly; one simple emotional question under every lore-heavy scene.
 - **Voice Privileges (Bible VII-d):** each POV keeps its own habits; under pressure voices diverge further.
+- **Contrast-correction template, now banned (Bible v30, VII-b):** *"It's not X. It's Y."* and its variants. Sweep every earlier chapter with the pattern in `CLAUDE.md` and rewrite each hit; dialogue hits are the author's to edit by hand.
 - **Shared tics to thin:** *"the way X does Y,"* corrective *"not X, but Y,"* placeholder *"something,"* stacked em-dash refinements. Chapter One's benchmarks: *the way* 23 → 12; *something* 35 → 18.
 - **Narration in the moment:** no narrator-to-reader framing or hindsight.
 - **Plain-word findings:** the reader follows every finding on first read.
