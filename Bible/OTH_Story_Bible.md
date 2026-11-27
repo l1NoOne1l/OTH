@@ -140,6 +140,20 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 - **Hana and Aiden build and run the locating tool in the Sheds**, which log Aiden in. The most dangerous work of his life is the most boring line in his file, and **his January threshold stays intact**.
 - **Naomi secures the caster in the background** (a message, an outcome, a name confirmed). The caster's on-page arrival belongs to Chapter 36.
 
+**Chapter 36 (Home): picks locked (author, November 2026).** *Not yet drafted; three questions still open, see the bottom of this list.*
+- **POV: Aiden.** (A1)
+- **Naomi learns the instrument's result in Ost's room at the Office**: Hana lays the strip on Ost's desk; Ost tells everyone to sit; Naomi's ear moves; she decides. (B1)
+- **Ione Carrick's first on-page scene is on the Long Mole**, in her oilskin after a storm night, before her name is said; she is seen doing what she does before she agrees in person. (C1)
+- **Time shape:** the 27th (Naomi, Ione), **one approved `***` time skip**, then Saturday the 30th through the night at Fell Street. (D1)
+- **Marisa's morning happens at the east gate on the morning of the crossing**; she gives Aiden a morning of her own without knowing why today; he cannot tell her. (E1)
+- **Hana and Aiden go through; Ione opens the door from the Home side; Naomi stays with her; Kevin is there and stays.** (F1)
+- **Aiden's grandmother's song is sung at last**: Aiden hums its first lines at the cold corner while Hana holds. (G1; thread 22)
+- **Everyday magic:** Delia's two staff in the background (the girl at the drain, the boy at the table); **Ione's work shown small first** (a wave turned back, a puddle stilled) before the large cast. (H1, H3)
+- **Ending: a hard cut**: the floor goes, and the last line is one breath into the far side (cold air, an ordinary sky, Silas not there). Nothing of the tower or of Silas is shown. (I1)
+- **Author answers:** Ione opens the tear **only for the crossing; it closes behind them.** Hana takes **a field version of the instrument** through. They cross into **the third state**, the one she held and the one Silas's trace rode on. **Naomi trades Aiden's January threshold away on purpose** (*"Let them write it down"* or similar). **Delia watches**, from as far back as the room allows.
+- **The way back (author, November 2026): a fixed reopening, with Silas's Void mixed in.** Ione reopens the Fell Street corner at an agreed time, so the far-side point they came in by is the return point; Hana's field instrument can tell when the door on her side is waking. Later the story is free to let Silas's Void matter to the return (Voidheart: *"you are the knock"*). **Open:** how often the door is reopened.
+- **Still open before drafting:** (1) how often the reopening happens; (2) whether anyone other than the group can see the door and go through it, on either side; (3) whether Voidheart detects the opening, and how she is told.
+
 **Standing constraints across the runway.**
 - No Vance, no invitation from Voidheart and no Order staking Ferrow Halt before *The Center Holds*; those open Part One.
 - **Ebon is never brought in to help.**
