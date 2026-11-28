@@ -297,6 +297,11 @@ never in a person describing how they are about to say it.
 - **Retired phrase:** *"the drawer of small unnamed things."*
 - **Retired word:** *load-bearing*. No substitutes (*load-tested*, *the load I
   hang it on*). Rewrite the image.
+- **No pets or ordinary animals.** Everybody in this world is an animal, so cats,
+  dogs and other pets or household animals do not exist, and nobody is compared to
+  one (*"like a dog that runs ahead,"* *"stepping over a sleeping dog"*). **Birds
+  (crows and the like) are fine.** A character's species is not a pet. Existing
+  instances are banked for the V9 clear (`Bible/V9_Plan.md`).
 - **Retired template: the contrast-correction** (*"It's not X. It's Y."*, *"That's
   not power. That's a wound."*, *"It was not a smile. It was close to respect."*,
   *"not anger; interest"*). Banned in dialogue and narration for everyone. Say the
@@ -333,6 +338,7 @@ grep -niE "in (the )?order|the order matters|in one sentence|I('m| am) going to 
 grep -niE "you('ll| will|'re going to| are going to|'d) (\w+ )?(hate|like|agree|want|thank)" "$F"   # predicted reactions
 grep -nE '^"(Yes|No|Yeah|Okay|Right)\."$' "$F"                      # bare replies: check what precedes each
 grep -nE "(n't|not) [^.;:]{1,50}[.;] (It|That|This|He|She|They)('s| is| was| were) " "$F"   # contrast-correction template (check hits by hand)
+grep -niwE 'cats?|dogs?|kittens?|pupp(y|ies)|pets?' "$F"        # no pets or ordinary animals (birds are fine)
 ```
 
 3. Check date and day-number continuity against the Bible's chapter map.
