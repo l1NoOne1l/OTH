@@ -522,12 +522,42 @@ Naomi was at the cord with her watch in her hand and her ears level. Ione was be
 
 "Now," Hana said. "I cannot hold it longer. *Now.*"
 
-We stepped into the corner.
+We ran.
 
-The floor was there, and then it was not there, and the cold closed over us like water, and a pull took hold of the whole of me at once, front and back and inside, and pulled, not hard, patiently, the way the sea leans, the way Ione said it leans, and I held on to Hana's hand with everything I had and felt her holding mine, and there was a long moment with no up in it.
+It was four steps. I had measured the bare flags with my eyes all evening and they were two meters on a side, and it was four steps from the cord to the place where the corner stopped being a corner, and we ran them. Hana's hand was locked in mine and her other arm was still half up toward the door as if she could keep holding it while she went through it, and her feet slipped on the scrubbed stone on the first step and I pulled her up with my arm and we did not slow down. The cold came up at us like the open door of a cellar. The white lines went past on either side, very close, so close I felt them on my face as you feel the heat of a stove you are walking past too fast, and I heard Ione behind us make a sound, low, out of the whole of her body, the sound a person makes lifting a thing that is too heavy and not putting it down, and I heard Kevin say my name, and I did not look back again.
 
-Then there was ground under my boots.
+The floor was there, and then it was not there, and the cold closed over us like water, and a pull took hold of the whole of me at once, front and back and inside, not hard, patiently, as the sea leans, as Ione said it leans, and I held on to Hana's hand with everything I had and felt her holding mine, and there was a long moment with no up in it, and then there was nothing at all.
 
-I breathed in. The air was cold and smelled of old ash and wet stone and, very faintly, the sea. Above me there was no ceiling. There was a sky, plain and blue and full of daylight, with a few white clouds in it going east, and around me four broken walls of a room with no roof on it, and Hana beside me on her knees, still holding my hand, with blood on her lip and her eyes going down from full with that small high whir, and nobody else. Nobody else at all.
+***
+
+I was lying on my back.
+
+I did not know that at first. I knew there was a hardness under my shoulders and the back of my head, and that the hardness was moving, slowly, round and round, the way the room moves when you have stood up too fast with a fever, and that I was going to be sick, and then that I was not, quite. I knew my mouth tasted of ash. I could not find my hands. I lay there and looked for them, the way you feel for a step in the dark, and found the left one first, flat on something gritty and cold, and then the right one, which was holding on to something hard enough to hurt, and the something was a hand, and the hand was holding mine back.
+
+I turned my head. That was a mistake. The whole world tipped and slid sideways and came back, and I shut my eyes, and opened them.
+
+Hana was beside me, on her side, curled a little, with her knees drawn up. She was coughing. Her face was turned toward me and there was blood dried on her lip and her eyes were open and going down from full, I could hear them, that small high whir, slowing, the way a top slows before it falls over. She was looking at me without seeing me. Then she was seeing me.
+
+"Aiden," she said. It came out of her in a croak.
+
+"I'm here."
+
+"I cannot," she said, and stopped, and coughed, and tried again. "I cannot tell which way is down."
+
+"Me neither."
+
+"Good." She shut her eyes. "That is consistent."
+
+I lay there and breathed. I made myself do it slowly, in and out, the way my grandmother made me breathe once when I was small and had fallen off the wall at the end of the yard and knocked the wind out of myself, her hand flat on my chest, *in, Aiden, and out, and in*. The ground stopped going round. It slowed and stopped, the way a wheel stops, and stayed still, and I was lying on my back on a floor of broken tiles and grit with my coat rucked up under me, and the air coming into me was cold and smelled of old ash and wet stone and, very faintly, far off, the sea.
+
+Above me there was no ceiling.
+
+There was a sky. Plain and blue and full of daylight, with a few white clouds in it going east, high up, as if nothing had happened anywhere. Around the edges of it, at the edges of my eyes, there were walls: four of them, broken off ragged at about twice my height, the plaster gone from them in great maps, with the shapes of shelves still standing out pale where shelves had been, and an empty doorway in one of them with no door in it, looking out on more broken walls and more sky.
+
+I got up onto one elbow. The room tipped and held.
+
+It was a back room. I knew that the way you know a room in a dream: by its shape, the way it ran narrow from front to back, the doorway at the far end, the corner by my feet where two walls met and the tiles had been worn paler than the rest, in a square about two meters on a side, as if somebody had swept it every morning for years. There was nothing in it. There was nothing in any of it. No boiler, no racks, no sheets, no mangle, no cord at shin height on brass pegs, no woman on a step with her hand over her mouth. No Kevin. Only the broken walls and the grit and the sky, and Hana beside me on the floor, holding my hand, still, as if she had forgotten she was doing it, and the two of us.
+
+And nobody else. Nobody else at all.
 
 He was not there.
