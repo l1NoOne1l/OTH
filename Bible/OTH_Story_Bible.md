@@ -42,7 +42,7 @@
 
 - **Where the story stands.** Home timeline: through **the night of Sunday December 24th, 2809** (Ch32). Barren City: through **the night of Day Twenty-Four** (Ch33, 3307). The chapters alternate Barren / Home.
 - **The plan ahead is Section 0-b, the runway to *The Center Holds*.** Read it before brainstorming. **Open every brainstorm with:** *"Based on the runway table in the Bible (Section 0-b), Chapter NN is up next, which tackles [its job]."*
-- **Next chapter: Chapter Thirty-Seven, *The Center Holds* Part Two (Barren, Silas).** Reference draft: the second half of "The Center Holds part 1-2" (Doc ID in the revision protocol). Same day as Chapter Thirty-Five; it must leave room for the endgame (Section VI-b): Silas's escape, and the arrival of Hana and Aiden pulsing Voidheart's collar. **Chapter Thirty-Six (*On the Hour*) is ACCEPTED**; its canon is in the runway table but **not yet recorded** in Sections II to VI (to do on request).
+- **Next chapter: Chapter Thirty-Eight (Aiden, Barren side).** See the runway rows 38 to 41 and the Chapter 38 decisions below. **Chapter Thirty-Seven is ACCEPTED**; its canon is in the runway table but not yet recorded in Sections II to VI.
 - **Chapter Thirty-Five canon in brief:** Theo made his father's rounds with the last two eggs and gave Silas the burnt first one on the courtyard step; Scarlett chalked *SILAS / LUCAS — CENTER*, *Radio. Quarter-hour.* and *Walk.*; Luna's goodbye (closing to nothing, then exactly four feet, until he turned); the pin held all the way, strongest at the square, and Vance refused him a minute at the Tree; the Order's soldiers stand in the open with **blue** collars and small everyday magic; the towers are kept perfect; **impossible spatial reconfiguration** (open air, people present, two seconds, untouched; a glass rising out of a table already full of water) which Voidheart refuses to explain (*"That is none of your business"*); Silas did not say Theo's name inside.
 - **The benchmark chapter is Chapter Twenty-Nine** (`Chapters/Chapter 29.md`). Read it before drafting any new chapter, for density, dialogue under pressure, and how the everyday magic and the recurring objects are handled.
 - **Read before drafting:** Section 0 (chapter map), the relevant side of Section II, the Section III entries for everyone likely to be on the page, Section VI (threads), and Sections VII through VII-d (rules). Then read the last chapter on the same side in full (`Chapters/Chapter 32.md` for Home, `Chapters/Chapter 33.md` for Barren). **Follow `Bible/Thinking_Phase.md`** for the brainstorming steps.
@@ -86,7 +86,8 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 34 | Hana — Home | Dec 25–27 | *Bench Four* | **written, ACCEPTED** (~12.2k; in `Chapters/Chapter 34.md`) |
 | 35 | Silas — Barren | Day Twenty-Five | *The Center Holds* (Part One) | **written, ACCEPTED** (~13.2k; in `Chapters/Chapter 35.md`) |
 | 36 | Aiden — Home | Dec 27–30 | *On the Hour* | **written, ACCEPTED** (~12.8k; in `Chapters/Chapter 36.md`) |
-| 37 | Silas — Barren | Day Twenty-Five | *The Center Holds — Part Two* | **next** (Section 0-b) |
+| 37 | Silas — Barren | Day Twenty-Five | *The Center Holds, Part Two* | **written, ACCEPTED** (~12.1k; in `Chapters/Chapter 37.md`) |
+| 38 | Aiden — Barren | Day Twenty-Five | — | **next** (Section 0-b) |
 | ?? | Silas — Barren | Day Fourteen+ | *The Center Holds — Part One* | drafted, **reference-only, will be altered** |
 | ?? | Home | TBD | — | **to brainstorm** (sits between the two halves of *The Center Holds*) |
 | ?? | Silas — Barren | — | *The Center Holds — Part Two* | drafted, **reference-only, will be altered** |
@@ -105,7 +106,11 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | **34** | Home | **Hana and Aiden execute the locating tool on the page; Naomi secures the caster in the background.** One climax: the tool working. | **Written, ACCEPTED** (*Bench Four*, ~12.2k; `Chapters/Chapter 34.md`). The brass instrument with a cam cut to Silas's resting trace (from the diagnostic monitor he asked Hana to keep) lifts on the Fell Street recording; an unreadable second line runs under it. Ione said yes (A. Frost). Naomi is not yet told. |
 | **35** | Barren (Silas) | *The Center Holds*, Part One | **Written, ACCEPTED** (*The Center Holds*, ~13.2k; `Chapters/Chapter 35.md`). Built on the reference draft's skeleton, corrected against the Bible (Day Twenty-Five, six years since the Scorch, Lucas as companion turned back at the door, blue collars only). |
 | **36** | Home | **The group opens the tear.** | **Written, ACCEPTED** (*On the Hour*, ~12.8k; `Chapters/Chapter 36.md`). Naomi hears the result in Ost's room and trades Aiden's threshold (*"Let them write it down"*); Ione on the Long Mole; Marisa's morning (Theo's burnt first tray and the stool); Marcus hands Aiden the gray mug; Fell Street on Saturday the 30th; Aiden hums his grandmother's song; Hana and Aiden **run** in; a hard cut; they wake dizzy in **the roofless back room on Coldwater Row**, in daylight; *He was not there.* Two approved time skips. |
-| 37 *(provisional)* | Barren (Silas) | *The Center Holds*, Part Two | Drafted, reference-only, will be altered. |
+| **37** | Barren (Silas) | *The Center Holds*, Part Two | **Written, ACCEPTED** (*The Center Holds, Part Two*, ~12.1k; `Chapters/Chapter 37.md`). Ascension and the killing; the tear map (*"You are the knock"*); Theo kept unnamed; the arrival pulse splits her attention; Void blade through the window, levitation, the glass cage; **the long case opened, not fired** (a dark tube, six scored slugs; Silas's Void pulls away from it); force-Void sphere, water ropes, Void rope, mid-air explosion, sleeping gas, the skyway repaired span by span; at the Tree **the leaf answered and dimmed almost to nothing, and held**; Voidheart says his name. |
+| **38** | Barren (**Aiden**) | Arrival on Coldwater Row; the lights; the leaf's flare spikes Hana's instrument (*"That's him"*); the household finds Hana and Aiden first; the reunion (Aiden freezes, Silas moves first, *"Theo?"*); the run and the **false victory**. Ends before the shot. | **Next.** |
+| **39** | Home (**Kevin**) | The hours at Fell Street: Ione weakening each hour, Naomi deciding when to stop, Delia on her step; ends with the last opening and people coming through **carrying Silas, collar dark**. | To brainstorm. |
+| **40** | Barren (**Aiden**) | The shot; the field healing; *"Let Lucas take him"*; *"I just got you back"*; the collar dark; Rook gone; the run to the door; Silas's Void widening Ione's last opening. | To brainstorm. |
+| **41** | Home | The hospital and the awakening (Section VI-b, `Bible/Dev Notes/`). | To brainstorm. |
 
 ### Locked decisions by chapter
 
@@ -158,6 +163,14 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 - **Same-day extraction (author, November 2026):** the group goes in, reunites with Silas and comes out **the same day** (Part Two's escape, the flashing lights of the fight seen by Hana and Aiden, the reunion, the shot and the extraction all happen in one day). A multi-night schedule is retired.
 - **The reopening (author, locked): every hour, on the hour, from the crossing, for as long as Ione can stand it** (Naomi: *"On the hour. Every hour. Till they're back or she can't."*). Hana's field instrument tells her when the door on her side is waking. Each opening pulses Voidheart's collar and draws the Order toward the return point; each costs Ione more. Direction for later, not locked: at the last, weak opening, Silas's Void answers the door and widens it.
 - **Where they come out (author, locked): the back room on Coldwater Row**, one of the four Barren sites (six events; three filings for one address). A back room to a back room.
+
+**Chapters 38 to 41 (author, November 2026).**
+- **Split:** 38 Aiden (Barren) to the false victory; 39 Kevin (Home) the hours at Fell Street; 40 Aiden (Barren) the shot to the door; 41 Home, the hospital.
+- **Who crosses back to 2809: Hana, Aiden, Silas and Theo.** Scarlett, Luna and Lucas stay (more crossings would make the tears worse).
+- **Voidheart follows the group all the way to the shot.**
+- **The household reaches Hana and Aiden before anyone reaches Silas.**
+- **Coldwater Row is near enough** to see and hear the fight and to reach on foot; reaching Silas takes **twenty to thirty minutes**.
+- **Chapter 38 ends on the false victory**, the return point in sight, before the shot.
 
 **Standing constraints across the runway.**
 - No Vance, no invitation from Voidheart and no Order staking Ferrow Halt before *The Center Holds*; those open Part One.
