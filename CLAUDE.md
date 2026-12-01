@@ -139,6 +139,9 @@ the copy-paste copy replaces it.
 - **8,000–10,000 words** for ordinary chapters; **12,000+** for major plot or
   expedition chapters. The author's standing preference is bulk. Interludes are
   exempt (the Kevin interlude ran ~5.4k by design).
+- **The length target is a guide, not a quota (author, November 2026).** A chapter
+  ends when its job is done. Never pad to reach a number; padding made Chapter 37
+  confusing. Bulk comes from fuller scenes, never from extra ones.
 - Revision passes typically grow a chapter by **+50–90%**.
 
 ## Voice differentiation (hard rule)
