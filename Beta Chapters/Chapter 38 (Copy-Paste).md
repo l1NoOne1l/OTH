@@ -66,8 +66,31 @@ I knew he was there. I had known it since the thread of violet between the roofs
 "I know."  
 "He is *there*."  
 "I know. I know he is. Give me a second." I put my hand flat on the doorframe. "Give me one second, Hana, I'm sorry, I can't, I need—"  
-Somebody was coming down the lane.  
-I heard them before I saw them: feet on the broken steps, quick, more than one person, and a voice, low and fast and hoarse, saying, "*There*, there, the doorway, the back room, she said the back room," and something metal knocking against stone with each step, and then they came round the bend of the lane above us, three of them, and stopped.  
+Hana did not give me a second. She gave me something better: she put the brass in her pocket, and buttoned her jacket over it, and took my hand, the cold one in the warm one, and started walking.  
+"We go toward it," she said. "You can not-believe it while we walk. It does not need you to believe it. It needs us to be nearer."  
+So we walked. Up the lane, away from the doorway, past the dead car with the tree in it, to where the broken steps began; and up the steps, slowly, because my legs were still somewhere back in the room with no roof, and because Hana's were too, although she would not say so. The steps went up between the backs of buildings, narrow, with the ivy coming down over the walls on either side like curtains, and every few steps there was a landing with a doorway off it, black, and the smell of old smoke coming out.  
+"What if he does not know us," I said.  
+I had not known I was going to say it. It came out of me on the fourth landing, to the back of Hana's head.  
+She stopped and turned round.  
+"Twenty-seven days for us," I said. "I don't know how long for him. Hana, I don't know how long for him. You said the door doesn't keep our hours. The boy, the watch, the five hundred years. What if it's been five years for him. What if he's been here so long that we're the people he used to know."  
+"It has not been five years."  
+"You don't know that."  
+"I know his heart." She took the brass out again and held it up between us and did not look at it; she looked at me. "This is the shape of him in our second year with a hundredth of a millimeter of room in it. If he had been here five years the cam would not find him. It found him on Tuesday and it found him just now. He is three weeks older than the lock, Aiden. Perhaps four. He is not five years older." She put it away. "I measured that."  
+"And if he's different."  
+"He will be different." She said it plainly, the way she says the weather. "He has been in a place where somebody is killing people for their collars, with no Network, for weeks. He has a coat that is not his. I can see the Void on him from here, at a quarter, all over the city like weather; he has used more of it in a day than I have seen him use in two years. He will be different. So are you. You have been eating in the middle of rooms for a fortnight and you warmed my mug in half a minute with your jaw set like a door. So am I." She looked at me a moment longer. "Different is not gone."  
+I did not answer. I stood on the landing with my hand on the wall and the ivy cold against my fingers.  
+"There is something else," Hana said, after a moment. "Say it. You are holding your face the way you hold it when there is something else."  
+"What if I can't do it." It came out of me fast, before I could stop it. "Get him back. What if we find him and there's a wall between us and the door, or she's there, the one making the lights, or the hour comes and goes and Ione can't, or we get to the corner and it doesn't open, and I've found him, Hana, I've *found* him, and I have to watch it not work. I don't think I can do that. I think I can do anything else but that."  
+Hana looked at me for a long time.  
+"I cannot promise you it will work," she said.  
+"I know."  
+"I promised Kevin, in the hall, that I would tell him out loud if it was ever finished. I will promise you the same thing in the other direction. If it is not going to work, I will tell you, out loud, the moment I know, and I will not let you find it out by watching." She took a breath. "That is the only promise I can make that I am sure I can keep. I would rather make you one I can keep."  
+"That's a terrible promise," I said.  
+"It is the best one I have." Her mouth moved. "You can have the hand-warmer as well, if you like. It is still going. Day eight."  
+I laughed. I did not mean to. It came out of me half a sob, on the landing, in the ivy, in a dead city, and Hana did not do anything about it; she stood there and let me, the way she stood in the Sheds and let Hollis not look at her, and when I had finished she turned round and went on up the steps, and I went after her, because I have always gone after her.  
+On the sixth landing she stopped again, so suddenly I nearly walked into her.  
+Somebody was coming down the steps above us.  
+I heard them before I saw them: feet on the broken steps, quick, more than one person, and a voice, low and fast and hoarse, saying, "*There*, there, the doorway, the back room, she said the back room," and something metal knocking against stone with each step, and then they came round the turn of the steps above us, three of them, and stopped.  
 A wolf, first. Young, rangy, in a coat too thin for the wind, with a length of iron bar strapped across his back so that the end of it stood up over his shoulder, and a radio in his hand, an old square thing with a cracked case, held up near his mouth. A hyena behind him, smaller, compact, quick, who had stopped on the step above him and stood absolutely still with her weight on the balls of her feet. And behind her, half a head shorter than either of them, holding on to the rail of the steps with one hand, a fox.  
 A young fox. Orange. Thin. Thirteen, or near it. In a coat that was not his, with the sleeves turned back, and an apron string, frayed, hanging out from under the hem of it on one side.  
 I knew him.  
@@ -100,6 +123,14 @@ The hyena had not moved. She was on the step above the wolf with her weight on t
 We ran.  
 It went past in pieces, as a fever goes past: the steps going up and up out of the lane, broken, grass in every joint; Luna's back ahead of me, small and quick, never once looking round; Theo's breathing beside me, hard and even, a boy who had done this before; the wolf behind us, Lucas, saying street names into the radio in a hoarse fast voice as we crossed them, *Tanner's Row, the old print works, the top of Greystone*, like a man reading a list of the dead; and Hana beside me with the brass in her fist, not looking at it, and then looking at it, and then not.  
 And the noise from the center, coming and going. Another bloom of light, smaller, off to the north. A long grinding, like stone on stone, a millstone, that went on and on and stopped. A crack like ice on a pond. And under all of it the needle in Hana's fist, which I could not see but knew was still pinned at the top of the paper, because every few streets she said, without breaking stride, to nobody, "*Still there*," and I said, "Still there," back, and Theo looked at the two of us sideways and said nothing.  
+Halfway up the tiers, on a long straight street where we could run side by side, I said, "Hana."  
+"Yes."  
+"If he's hurt." I could barely get it out; I had no breath. "If we get there and he's hurt. There's a thing I haven't told you."  
+She did not look at me. She ran. "Is it about your hands?"  
+I nearly fell over. "How—"  
+"Since the sixteenth your hands have done a thing when you think nobody is looking. Shaking, after the Sheds. You would not let me look at them, and you have not let me look at them since." She ran three more steps. "I did not ask. I decided that if you wanted me to measure it you would tell me, and if you did not, I would rather not know something about you that you had not given me." Her breath was going hard. "Tell me after. Not now. If you tell me now I will measure it while I am running and I will fall down a flight of steps."  
+"After," I said.  
+"After. And if he is hurt, do it anyway, whatever it is. You do not need my numbers for it." She glanced at me once, sideways, very fast. "I have seen your face when you are about to do something you are not allowed to. You have had that face since the gate."  
 Twenty minutes. Maybe more. The tiers going up under us. My lungs going. The city I knew going past on either side, dead: a bakery I had bought bread in, with its oven door hanging open on the street; a fountain I had sat on the edge of in first year, dry, full of leaves; a bench. Every one of them was a place I had been, and every one of them had six years of ivy on it, and I could not look at any of them for longer than the time it took to run past.  
 And then Luna put her hand up, flat, and stopped, and we all stopped behind her, at the top of a flight of steps, behind the corner of a building with its whole front gone, and she went down on one knee and looked round the corner of the wall.  
 "There," she said.  
@@ -121,14 +152,23 @@ Luna moved out of his way without being told. Theo moved. Lucas, behind me, stop
 His face was thinner. There was blood dried on his lip, like Hana's. There was frost in the fur on the backs of his fingers, white, in the sun, melting. His collar was lit gold at his throat. His eyes were his.  
 "Aiden," he said.  
 I could not answer. I could not do anything.  
-So he did it. He went down on his knees on the broken step in front of me and put his arms round me, all at once, hard, as you catch somebody who has missed a step, and pulled me in against him.  
+He stood there for one breath, looking down at me, and I saw him see all of it: the coat with the sandwich on it, the dried blood under Hana's nose behind me, my hand on the stone, my face. I saw him take it in, the way he takes in a room, all of it at once and then the one thing in it he was looking for. His ears went down. His mouth opened and nothing came out of it. He looked, for that one breath, as frightened as I was.  
+Then he did it. He went down on his knees on the broken step in front of me and put his arms round me, all at once, hard, as you catch somebody who has missed a step, and pulled me in against him.  
 My arms did not come up. Not at first. They hung at my sides, stupid, while he held on to me, and I felt him breathing against my neck, fast and hot, and the cold of his fingers through the back of my coat, and the weight of him, the real weight, more than I remembered and less, and I could smell him, ash and cold and sweat and under all of it, faint, him, and my arms came up.  
 They came up late and then they locked. I held on to him so hard I felt him make a sound. I got one hand up behind his head, into the fur at the back of his neck, and held it there, and pressed, because I needed to feel the shape of his skull under my palm, I needed it to be there and solid and warm and not a thing I had made up out of a needle on a strip of paper in a workshop at midnight. It was there. It was warm. I could feel his pulse going in his neck against my wrist, fast, a stitch and a stitch and a stitch, the shape I had watched Hana draw a hundred times on a pane in the air.  
+He was shaking. I felt it start under my hands, in his back and his shoulders, a fine hard shiver like a struck wire, the shiver of somebody who has been holding a great weight up for a long time and has just been allowed to put it down, and he did not stop it and I did not ask him to. He pressed his face into my shoulder. I felt his breath go in, long, against my coat, as if he were breathing in the smell of it, the dining hall and the Sheds and the cold of the east gate at twenty to seven, and hold it, and let it go.  
+I put my face against the side of his head. His fur was rough and cold and smelled of ash and smoke and a place I had never been, and under that, so faint I nearly missed it, the soap from the suite, the plain one, the one Kevin buys because it is cheapest, still there after twenty-seven days, in the fur behind his ear. I breathed it in. I could not stop breathing it in.  
 I was laughing. I did not know I was laughing until I heard it. It came out of me in a long broken breath, my body not knowing what to do with what was happening to it and doing everything at once.  
 "You're here," Silas said, into my shoulder.  
 "Yeah," I said.  
 That was all. That was everything.  
 He let go first. He did not let go far. He sat back on his heels on the step and kept hold of the front of my coat in one fist, as if he did not trust me to stay where I was, and looked at my face, and I looked at his, and neither of us said anything at all.  
+His hand came up. It came up slowly, as if he were not sure he was allowed, and he put it flat against the side of my face, his palm along my jaw, his thumb under my eye, the frost on his fingers melting cold against my fur, and he held it there, and looked at me, the whole of my face, as if he were reading it and had forgotten how and was learning again. His thumb moved once, under my eye, and came away wet.  
+"You're thin," he said. His voice cracked on it.  
+"You're thinner."  
+"I've been eating."  
+"You've been eating Luna's cooking," said Theo, from the corner of the wall, without any expression at all, and Silas's mouth went, and so did mine, and for a second both of us were nearly laughing and nearly something else and could not tell which.  
+Silas put his forehead against mine. Just for a moment. Just the length of one breath in and one breath out, his forehead resting on mine on a broken step in the sun, his eyes shut, and mine open, because I could not shut them; I could not stop looking at him from that close, at the white fur over his eyes and the scar I knew on the bridge of his nose from the time he walked into the greenhouse door in first year, still there, and the lashes, and the blood on his lip. Then he took his forehead away, and opened his eyes, and they were his.  
 Then he looked past me, at Hana.  
 She was standing a step below us with the brass in one hand and the other hand at her side, very straight. Her eyes were at a quarter; I could hear them. She looked at him the way she looks at a reading she does not trust: hard, and all over, his face and his hands and his collar and the frost and the blood on his lip.  
 "Silas," she said.  
@@ -162,6 +202,13 @@ He looked at me then. Properly. Running.
 "That was me," he said.  
 "I know it was you. I knew it was you before Hana's needle did. I watched you build it." I could not get my breath. "Nobody else in the world would have mended a skyway to run away from somebody."  
 Something went across his face that I had not seen in twenty-seven days and had thought, some nights, lying under the coastline on my ceiling, that I would never see again. He did not say anything. He ran beside me, and he put out his hand and took hold of my sleeve, and held it, running, as you hold on to somebody's sleeve in a crowd so as not to lose them.  
+Hana had come up on his other side. She ran there for a while without saying anything, with the brass in her fist, and then she said, not looking at him, "Your monitor is still on."  
+Silas turned his head.  
+"On my collar," Hana said. "The passive one. The quick diagnostic. You asked me in our second year so you would not have to sit in the woman's chair on the core tier. You never asked me to turn it off." Her breath caught and she let it. "It went flat on the third at six forty-seven. I kept it. I built a needle out of it. That is how we found you. A thing you asked me for so you would not have to wait three weeks for an appointment."  
+Silas did not say anything for a long moment. He ran. His hand was still on my sleeve.  
+"Did I ever bring you the almond one," he said at last. "I kept saying I would."  
+"Once." Hana's voice did something. "The week before. There was no stamp on the bag. I ate it in the middle of something."  
+"Good," said Silas, and his voice did something too, and none of the three of us said anything else for two streets.  
 The sounds behind us got further away.  
 That was the thing I noticed first. The grinding of stone came, and came again, but each time further off, to the east, behind us, as if whatever was folding the streets shut was folding them in the wrong places, or had lost us, or had stopped. There were no more blooms of light. Once, a long way back, something blue glittered between two roofs and went out. Then nothing. The sky over the center was blue and empty, with dust drifting slowly across it from the building that had come down.  
 "She has stopped," Lucas said, behind us, into the radio. "Scarlett. Has she stopped?"  
