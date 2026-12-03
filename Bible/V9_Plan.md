@@ -80,6 +80,22 @@ These must be in the early or middle chapters before the climax can work. Some a
 
 ---
 
+### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
+
+**The ruling:** Silas's rescue, his hospital stay and his recovery all happen **before Christmas**. The way to get there is to **move the whole calendar back by one month**: the story starts in **September instead of October**, the tear falls in **early November instead of December 3rd**, and everything after it slides back a month with it. The environment barely changes: it still turns cold, the leaves still turn orange and fall, and it still snows a good deal, all before the rescue.
+
+**Then a Christmas scene, on the page:** Aiden, Hana and Silas together, or Aiden and Silas alone. **By this point Aiden or Silas has already said how he feels, and that confession happens on the page, not in the background.** Which of them says it, and where, is the author's to decide when the scene is brainstormed. (This is consequence, not new seeding, so it sits within the romance rule.)
+
+**What the shift touches (check every one in V9):**
+- **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays will change with the month**; redo the calendar patch (`patch_calendar_weekdays_v1.md`) for the new month.
+- **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it would move to late November and lose Christmas, unless the author prefers another fix. **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
+- **The term and the break:** term ending on Friday the 22nd, the empty campus, the Sheds open over the break. In November term is still running, so the campus will not be empty; several Home scenes lean on that emptiness.
+- **Aiden's January threshold** (the second week of January) becomes the second week of December, or is re-dated.
+- **The Barren day count** (Day One about December 3rd/4th) moves with it; nothing on the Barren side names a month, so only the Bible's mapping changes.
+- **Ione's sea wall** is a winter-storm job ("two or three nights a winter"); late November still works.
+- **Naomi's February review** stays where it is, or moves to January.
+- **The Bible's timeline (Section II) and chapter map** are re-dated in the same pass.
+
 ## 3. Making the reader attached to Silas (pre-tear chapters)
 
 *From the attachment notes. These guide what the pre-tear chapters (Prologue to Chapter Seven) spend their words on.*
