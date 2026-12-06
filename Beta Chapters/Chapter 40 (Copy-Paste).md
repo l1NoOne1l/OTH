@@ -123,6 +123,14 @@ When I looked back she had sat back on her heels, and was still in front of him,
 Theo's eyes were wet.  
 "It was," he said.  
 "It was terrible," said Luna. "Tell them it was terrible. They will believe you more."  
+Then she reached out to the hem of his coat.  
+The apron string was hanging out from under it on one side, frayed, gray at the end where it had trailed in the flour and the ash for nineteen days. She took hold of it. She opened his coat at the front, without asking, the way you would open a younger brother's coat to see whether he had put a jumper on underneath, and there it was: an apron cut down from something bigger, the hem crooked, the stitches along one side in a thread that did not match, tied round his middle in a knot that had been pulled tight and come loose and been pulled tight again so many times it had gone hard.  
+Luna picked at the knot until it came undone. She drew the strings out, both of them, long, and put them round him again. Twice round, the way it had been tied the first time, I understood, in a kitchen in a hotel I had never seen. She tied them at the front in a proper bow, careful, pulling each loop even with the other, and smoothed the cloth down flat over his stomach with her palm, once.  
+"It is yours," she said. "Take it with you."  
+Theo looked down at it.  
+"I was going to give it back," he said. "When we. I thought you'd want it. For the next one."  
+"There is not going to be a next one." Luna did the top button of his coat up again, over it. "It is yours. I only made it. Making it does not make it mine." She sat back on her heels. "Wear it in the kitchen. With the ovens going. Get flour on it."  
+Theo put his hand flat over the front of his coat, over the apron underneath, and kept it there.  
 Across the room, in the doorway, Lucas had turned round. He was looking at Silas.  
 Silas had opened his eyes. He had put his hand up, flat, against the front of his shirt, over his chest, and I saw his fingers move on the cloth, and I saw the edge of something under it. A folded square. Cloth, with charcoal lines on it, coming out a little at the top of his collar where his shirt had come open.  
 Lucas looked at it for a long moment.  
