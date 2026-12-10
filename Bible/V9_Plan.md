@@ -84,6 +84,10 @@ These must be in the early or middle chapters before the climax can work. Some a
 
 Chapter Thirty-Nine established that the Home side waits about six hours (11 PM to 5 AM) while about one hour passes on the far side, and that most of Ione's hourly openings reach the far side at **other moments**. The author wants this **explained in more detail in V9, or in a later chapter where Naomi and the others work out how time runs between the two sides.** Collect with it: Ada Fenn's watch (thirty-seven years), Silas and Theo (the same far-side era, six days apart on both sides), and the last opening being pulled to *now* from the far side.
 
+### 2g. Silas's photographs of the household (author, December 2026)
+
+**Banked from the Chapter 44 brainstorm.** In V8 Silas never uses his collar's camera on the Barren side, so **no photographs of the household exist on the Home side**. In V9 he should **take pictures throughout his time there**: the household at work, the hotel, and **group photos**. That lets a later chapter use them, for example as something only Silas can show Theo, or as the only image of Scarlett, Luna and Lucas once the tears close. Plant it lightly and early (Day Four's collar inventory lists the camera), so the photographs are a habit and not a convenience. **V8 must not mention any such photographs.**
+
 ### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
 
 **The ruling:** Silas's rescue, his hospital stay and his recovery all happen **before Christmas**. The way to get there is to **move the whole calendar back by one month**: the story starts in **September instead of October**, the tear falls in **early November instead of December 3rd**, and everything after it slides back a month with it. The environment barely changes: it still turns cold, the leaves still turn orange and fall, and it still snows a good deal, all before the rescue.
