@@ -88,6 +88,14 @@ Chapter Thirty-Nine established that the Home side waits about six hours (11 PM 
 
 **Banked from the Chapter 44 brainstorm.** In V8 Silas never uses his collar's camera on the Barren side, so **no photographs of the household exist on the Home side**. In V9 he should **take pictures throughout his time there**: the household at work, the hotel, and **group photos**. That lets a later chapter use them, for example as something only Silas can show Theo, or as the only image of Scarlett, Luna and Lucas once the tears close. Plant it lightly and early (Day Four's collar inventory lists the camera), so the photographs are a habit and not a convenience. **V8 must not mention any such photographs.**
 
+### 2h. Proper surnames for the main cast (author, December 2026)
+
+The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas gets one; the author has not chosen it yet.** Once chosen, and only on the author's word:
+- Revise the *"Mr. Silas"* lines (Ch1 twice, Ch3, Ch21, Ch35 three times, Ch37), or keep them as a deliberate form of address; the author decides.
+- Fix Ch41: *"Mr. Aiden"* twice, and the broadcast naming Silas and Aiden by first name only while Theo gets his surname.
+- Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
+- Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
+
 ### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
 
 **The ruling:** Silas's rescue, his hospital stay and his recovery all happen **before Christmas**. The way to get there is to **move the whole calendar back by one month**: the story starts in **September instead of October**, the tear falls in **early November instead of December 3rd**, and everything after it slides back a month with it. The environment barely changes: it still turns cold, the leaves still turn orange and fall, and it still snows a good deal, all before the rescue.

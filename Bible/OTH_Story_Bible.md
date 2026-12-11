@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v31
+# ON THE HORIZON — Story Bible v32
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v31 (names, December 2026):** Names only; no new story canon. At the author's request, **every surname already on the page is now recorded** in a new **Surnames** table at the head of Section III, and the main-cast headings carry them. **Aiden Vale** and **Kevin Aldridge** have been canon since Chapter Twenty-Two (Naomi: *"Aldridge and Vale: yes"*) but were never written down here. **The author has ruled that Silas gets a surname; it is not chosen yet**, so his entry carries a placeholder. Until it is chosen and the author says to fix them, **no chapter text changes**: the *"Mr. Silas"* lines and Chapter Forty-One's *"Mr. Aiden"* stay as they are (listed under Silas and Aiden, and in `Bible/V9_Plan.md` Section 2h).
 
 **What changed from v30 (handoff, December 2026):** Chapters **38 and 39 are ACCEPTED** and promoted. **Chapter 40 (*The Light at His Throat*)** and **Chapter 41 (*Every Letter*)** are drafted in `Beta Chapters/`. The author called 40 "great" and added Luna giving Theo the apron, but **has not said to promote it**; 41 is **unread**. Ask before promoting either. The Beta copies of 34 to 39 were cleared. New rules since v29 are in `CLAUDE.md`: the contrast-correction ban, no pets, and length as a guide rather than a quota. New V9 items: the one-month calendar shift and an on-page Christmas confession (2e), how time runs between the sides (2f), and more varied everyday magic. New patch: `patch_home_side_knowledge_v1.md`. **The canon of Chapters 34 to 41 is in the runway rows (Section 0-b) but not yet written into Sections II to VI** (do it on request).
 
@@ -269,7 +271,33 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 ## III. MAIN CHARACTERS
 
-### Silas
+### Surnames (v32, author request)
+
+*Every surname on the page, with where it first appears. Collars show the first name only (SILAS, SAMUEL); a surname belongs to the registry, to formal address (Mr. Vulpes, Ms. Vega, Miss Carrick) and to the news.*
+
+| Character | Surname | First on the page | Notes |
+|---|---|---|---|
+| **Silas** | **[SURNAME PENDING: author's pick]** | — | Ruled in v32 that he gets one. Until then the page has none. |
+| **Hana** | **Vega** | Ch16 (Naomi: *"Ms. Vega"*) | Naomi says *Ms. Vega*; Ost says *Miss Vega* (Ch24, Ch30). Used in narration by Aiden (Ch20, Ch26) and in the Ch41 broadcast. |
+| **Aiden** | **Vale** | Ch22 (Naomi: *"Aiden Vale comes off the wellness pipeline"*) | Only Ch22 so far. Ch41 contradicts it (see his entry). |
+| **Kevin** | **Aldridge** | Ch22 (Naomi: *"Kevin Aldridge, who has a key to my lab"*) | Only Ch22 so far. |
+| **Theo, Samuel, Marisa, Clara, Junie** | **Vulpes** | Ch16 (the shop sign, *Vulpes & Daughters*) | Theo's full name in Ch22 and the Ch41 broadcast. Latin for fox; the only species-based surname in the book, best read as a family one-off rather than a convention. |
+| **Naomi** | **Tessen** | Ch16 (*"Director Naomi Tessen"*) | |
+| **Ione** | **Carrick** | Ch32 | Naomi says *Miss Carrick*. |
+| **Ada** | **Fenn** | Ch22 | Historical (2734). |
+| **Halina** | **Brooke** | Ch30 | Historical (2781). |
+| **Elara** | **Voss** | Ch4 | Network official. |
+| **Mara** | **Ellis** | Ch41 | Skyview News anchor. |
+| *(Dean)* | **Frostwood** | Ch6 | Arctic fox, the Academy's dean; named once, no first name. |
+| **Adelia** | **Frost** | Ch22 | Not a person: Naomi's shell name. |
+
+**No surname on the page:** Scarlett, Luna, Lucas (Luna and Lucas are Halls children), Vance, Lady Voidheart, Ost, Marguerite, Hedley, Helvin, Marcus, Dex, Hollis, Wren (logged only as *Wren T.*), Odette, Dellow, Delia, Merrin, Pell, Emery, Trin, Ebon, Kael (Ch1, addressed as *Miss Kael*). Leave these as they are unless the author asks.
+
+**Sound clashes to avoid when choosing new names:** initials and sounds already in use near the main cast (S: Silas, Scarlett, Samuel; V: Vale, Vance, Voss, Vega, Vulpes, Voidheart; F: Fenn, Frost, Frostwood; C: Carrick, Clara). The Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) already sounds like **Lucas**.
+
+### Silas [SURNAME PENDING]
+
+- **Surname (v32):** the author has ruled that Silas gets a surname; **not yet chosen**. Do not invent one in prose. Once it is chosen and the author says to fix them, revise the lines that call him *"Mr. Silas"* (Ebon twice in Ch1; the Network letter in Ch3; Vance in Ch21, three times in Ch35, and Ch37), and the Ch41 broadcast, which names him only as *"Silas"*. His collar still reads **SILAS** only.
 
 - **Species:** White snow fox. The contrast against most others he meets matters visually.
 - **Age:** 21. Third-year at Eldergrove Academy.
@@ -288,6 +316,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 ### Hana Vega
 
+- **Surname:** **Vega**, on the page since Ch16. Naomi calls her *Ms. Vega*; Ost calls her *Miss Vega*.
 - **Species:** Hyena. Cybernetic gunmetal implants for eyes. Compact, athletic, hair cropped to her skull.
 - **Age:** 21. Third-year, Practical Innovation track.
 - **Skills:** Reads biometric signals, magical signatures, energy gradients, residue maps in real-time overlay. Quarter (passive), half, or full intensity. Full produces a six-to-ten-hour headache. Private database, unmonitored basement lab, sensors she disabled in October. **Habit (v22, from v7):** she **always rushes to campus and arrives out of breath, even when she is early** (*"Just in time!"* in Ch1 V9).
@@ -302,8 +331,9 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 - **NEW (Ch28).** Reported the Monday meeting and Marguerite's harp find to Aiden and Kevin in plain words, and **corrected her own Monday/Friday slip** out loud. Holds to *findings yes, addresses never*; would not give the harp woman's name, because Ost will not allow it yet (*"I think it would be worse to know it tonight"*). Called Marcus's second mug *"the only report anybody in this building has filed."* She does not know Kevin went to the shop.
 - **NEW (Ch30, Ch32).** Has stood at **Fell Street** with Naomi and held the corner for **2,060 ms**, braced against something that pushed back. She thinks she wants to know what it was and will not say yet. Told Delia only *"A friend. He is not dead."* **Owns the hand-warmer** (Aiden's gift, Ch32) and chose not to measure it. Knows Naomi will tell Ione Carrick on the 26th, and was not told the whole reason in advance (*"You'd file it"*).
 
-### Aiden
+### Aiden Vale
 
+- **Surname:** **Vale**, canon from Ch22 (Naomi, Hana's second condition; *"Aldridge and Vale: yes"*). **Collision to fix on the author's word:** Ch41 has two infirmary staff call him *"Mr. Aiden"*, and its broadcast says *"Hana Vega and Aiden"* while giving Theo his surname. Bring these into line with Vale when the author says so.
 - **Species:** Border collie. **Age:** 21. Third-year, workshop track.
 - **Established texture:** Warm, associative, sensory, more physical than analytical. Notices smells, the weight of doors, the temperature of rooms. Walks beside people. Holds doors. Brings croissants.
 - **Voice (POV):** Long associative sentences that interrupt themselves. Mid-paragraph memory tangents. *"I want to be careful about how I describe…"* IS his — but his pauses are **emotional, not analytical.**
@@ -318,8 +348,9 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 - **NEW (Ch28, seen by Kevin).** His heat-coax is still weak: warming Hana's mug took **nearly half a minute**, ears down, jaw tight, where in October he warmed a table of coffees in a breath. He told Kevin and Hana about the Marigold dinner and the Saturday order, and said ***"I'm the street… and I can't go and stand in it."*** He laughed once, imitating Silas on cold coffee. He does **not** know Kevin went to the shop.
 - **NEW (Ch32).** **Gave Hana the hand-warmer** (Clara seated the shim at the gate). Learned from Junie that **Kevin went to the reopening**, and thanked him. **Sat beside Samuel while Naomi told the family**, and said *"Yes"* when Samuel said *"You knew."* His healing **did not rise for Samuel's grief**: it only goes looking for a hurt it can find. Has been promised **a morning of his own** by Marisa, at the gate, Saturday the 30th. Rode through Thornfield at a walk in Naomi's car and did not stop. **Four boring weeks still intact.**
 
-### Kevin
+### Kevin Aldridge
 
+- **Surname:** **Aldridge**, canon from Ch22 (Naomi: *"Kevin Aldridge, who has a key to my lab"*). Not used anywhere else yet.
 - **Species:** Goat, with upward-curving horns. **Age:** 21. Third-year. Suite-mate with Marcus and Dex.
 - **History with Silas:** Said *"you take up so much space"* in the central courtyard two months pre-tear. Has been quietly orbiting him since.
 - **VOICE (POV) — LOCKED CANON as of Ch18.** Kevin must not sound like Hana. Specifically:
@@ -1076,7 +1107,7 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 - **Chapter Twenty-One — REVISED and delivered** (~9.4k), *Beneath the Tree*. Moved to Day Twelve. Dialogue preserved verbatim; expansion in narration. Fixes: day counts, the big-table line cut, the holding-hand made the first public use, Theo's *"Can I come"* scene added, Rook mechanism, Vance's parting warning, the leaf's cost paid three ways, twenty attribution stacks broken, three sky hits and one retired cadence removed.
 - **Chapter Twenty-Two (Hana, Dec 14) — WRITTEN, v2 delivered** (~8.4k), *What Came Back*. **v1 exists and is superseded.** v2 changes: Hana's retrospective framing cut from seven to two; Naomi's voice rebuilt as a director who talks in people; the shared cup tic removed; the location restaged (shuttle in, biometric credential, buttonless staff lift, mid-building floor) with the negotiation moved to the Cormorant via undercover car; the findings reordered to escalate and each given a physical object.
 - **Chapter Twenty-Three — WRITTEN, v2 accepted** (~7.2k), *The Places That Keep Happening*. Day Thirteen. **v1 (*Nothing to the East*, ~9.8k) is superseded** — it was diagnosed as a reaction chapter in which six scenes asked one question and nothing changed state; the repetition the author flagged (eighteen uses of *I don't know*, nine hand references, five stutters) was the symptom. v2 changes four things on the page: the courtyard test, the reserve spend, the site map, and the Greave market sighting. Budgets held: **one stutter, three hand references, four uses of *I don't know*.** Cut from v1 and bankable: Theo asking for his father's collar in daylight, and Lucas washing a clean cup.
-- **Chapter Twenty-Four — WRITTEN, pacing revision ACCEPTED** (~16.8k), *The Arithmetic of Rare Things*. Hana, December 15th. **The first draft (~8.6k) is superseded**; the author found it too fast. Accepted as written, including its five-scene shape (Aiden's dorm, Ost's answer, the ledger-room build decision, Naomi as director, the suite) and the names **Emery, Hedley, Helvin** and the figure of **417** gold Deluxes. Silas still has no surname on the page.
+- **Chapter Twenty-Four — WRITTEN, pacing revision ACCEPTED** (~16.8k), *The Arithmetic of Rare Things*. Hana, December 15th. **The first draft (~8.6k) is superseded**; the author found it too fast. Accepted as written, including its five-scene shape (Aiden's dorm, Ost's answer, the ledger-room build decision, Naomi as director, the suite) and the names **Emery, Hedley, Helvin** and the figure of **417** gold Deluxes. Silas still had no surname on the page at this point (v32: he will get one; see Section III, Surnames).
   - **PACING REVISION — ACCEPTED and promoted to `Chapters/Chapter 24.md`**; both Beta copies (reading and Word Import) were **deleted at the author's request** in Oct 2026, so `Chapters/Chapter 24.md` is the only copy (~16.8k, up from ~8.6k, +95%; slightly over the +50–90% benchmark, with the author's go-ahead on length). The author found the first draft too fast. Diagnosis: about a dozen state changes in 8.6k words, findings delivered as speeches, summary standing in for scenes, retrospective framing, hard cuts between locations, and Hana's body dropping out mid-chapter. **Dialogue preserved verbatim** (all 242 original lines; none added). Changes are in narration only: Ost's answer is staged ledger by ledger, with Hana reading each figure herself and the printed Ministry return brought out last; the Eldergrove no-history finding gets its own beat (the parcel index with its tabs); Marguerite's four minutes are on the page; the site argument happens standing under the paper map, where the greenhouse has no pin; connective travel added (Hana's lab at dawn re-reading her own *brace against* note, the shuttle in and out, the empty lift lobby planted before the guards question); an envelope of six figures carries the findings into the suite; Hana's body is anchored throughout (cold hands, the implant ache, the half-intensity cost felt in the moment). Hindsight lines cut or moved into the moment. **Option G was declined:** the withdrawn protection detail stays in Ch24. Small narrative additions, accepted with the chapter: Hana visits her lab before the shuttle; Marguerite actually starts the estates on the 15th, not Monday; Hana leaves her written form with Ost because nothing leaves the floor; Hana learns the desk marmot's name from Naomi.
 - **Continuity patches (status as of v19; v24 addition at the end):**
   - `patch_ch24_knees_gesture_v1.md`: **APPLIED by the author** (option C: *"He looked at the floor for a while."*).
