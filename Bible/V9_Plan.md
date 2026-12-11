@@ -90,9 +90,15 @@ Chapter Thirty-Nine established that the Home side waits about six hours (11 PM 
 
 ### 2h. Proper surnames for the main cast (author, December 2026)
 
-The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas gets one; the author has not chosen it yet.** Once chosen, and only on the author's word:
-- Revise the *"Mr. Silas"* lines (Ch1 twice, Ch3, Ch21, Ch35 three times, Ch37), or keep them as a deliberate form of address; the author decides.
-- Fix Ch41: *"Mr. Aiden"* twice, and the broadcast naming Silas and Aiden by first name only while Theo gets his surname.
+The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas is Silas Northcott** (the author's pick, December 2026).
+
+**Formal address rule (author, in their words):** *"Let other characters (not close to Silas and crew) say Mr. or Ms. along with their updated surname."* So professors, Network staff, officials, infirmary staff, Vance and the news say *Mr. Northcott, Mr. Vale, Mr. Aldridge, Ms. Vega*; friends and family keep first names.
+
+Lines this changes, **only on the author's word** (no chapter text changed yet):
+- *"Mr. Silas"* becomes *"Mr. Northcott"*: Ebon twice in Ch1; the Network letter in Ch3; Vance in Ch21, three times in Ch35, and Ch37.
+- *"Mr. Aiden"* becomes *"Mr. Vale"*: two infirmary staff in Ch41.
+- The Ch41 broadcast: name *Silas Northcott* and *Aiden Vale* in full, as it already does for Theo Vulpes and Hana Vega.
+- Elsewhere in V9, wherever someone outside the circle addresses a main character directly, use the rule.
 - Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
 - Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
 
