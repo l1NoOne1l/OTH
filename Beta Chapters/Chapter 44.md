@@ -322,7 +322,7 @@ I slept again in the middle of the day, because the stoat had said I would and I
 
 At twenty to four the Network car was at the end of the lawn.
 
-It was the same car, or one exactly like it: long and low and dark gray, with the small gold mark on the rear door that nobody outside the Network ever seems to see and everybody inside it does. The driver was a different man, older, a heavy quiet badger in a dark coat who got out and stood by the open door with his hands folded and looked at the stick, and at the distance across the grass, and at my face, and asked if I would like the car brought up to the path. I said no. He did not argue. He waited by the door with his hands folded while I came across the lawn on the stick at the pace of the stick, with Aiden beside me with two string bags of potatoes in one hand and his other hand not quite at my elbow, and when I got there he held the door, and I got in backward, as the stoat had taught me, sitting first and bringing the legs after, and he shut it on us with a soft heavy click.
+It was the same car, or one exactly like it: long and low and dark gray, with the small gold mark on the rear door that nobody outside the Network ever seems to see and everybody inside it does. There was nobody in it. There never is. It sat at the end of the path with its rear door already open and the faint patient hum the Network's cars have when they have been sent for one person and know it, and when I double-tapped the tag a small line came up on my pane asking whether I would like the car brought up to the path. I said no. It did not argue. It waited with its door open while I came across the lawn on the stick at the pace of the stick, with Aiden beside me with two string bags of potatoes in one hand and his other hand not quite at my elbow, and when I got there I got in backward, as the stoat had taught me, sitting first and bringing the legs after, and the door closed on us by itself with a soft heavy click.
 
 Aiden came round and got in the other side.
 
@@ -336,7 +336,7 @@ Then I put my hand on his.
 
 I did not look at him. I looked out of the window at the river. I felt him go still, the whole of him, for a breath; and then his hand turned over under mine, palm up, slowly, and his fingers came up between my fingers and closed, and held, and I held back, and we rode like that down the long drive and out through the east gate and along the river road toward the bridge, with our hands joined on the seat between us and neither of us looking at the other, the yellow light going over us in bars, his thumb moving, very slightly, back and forth along the side of my first finger, as if he were checking that it was there.
 
-The driver did not look round. His eyes in the mirror stayed on the road.
+The car hummed and kept to the road, and nothing in it looked round.
 
 At the bridge the Tree came into the windows.
 
@@ -350,9 +350,9 @@ I knew it as you know a street you walk at the same hour every week: the light o
 
 The car stopped outside number eleven.
 
-The shop was shut. The blind was down over the door with the sign in front of it, *CLOSED*, in Junie's square hand on a card, and the long front window was boarded across: four new pale planks, screwed edge to edge across the whole of the frame from sill to lintel, clean and raw and smelling, when the driver opened my door, faintly of sap. Across the middle plank somebody had written in pencil, in a small upright hand, a column of numbers, and under them a drawing of the window frame with its glazing bars, careful, every bar measured, and a note beside one corner that said *bracket here, not there*, and was underlined twice.
+The shop was shut. The blind was down over the door with the sign in front of it, *CLOSED*, in Junie's square hand on a card, and the long front window was boarded across: four new pale planks, screwed edge to edge across the whole of the frame from sill to lintel, clean and raw and smelling, when the car door swung open, faintly of sap. Across the middle plank somebody had written in pencil, in a small upright hand, a column of numbers, and under them a drawing of the window frame with its glazing bars, careful, every bar measured, and a note beside one corner that said *bracket here, not there*, and was underlined twice.
 
-I got out. I did it backward, the legs first this time and then the rest, with one hand on the top of the door and the other on the stick and the badger standing by not helping, which was the kindest thing he could have done. When I was up I stood on the pavement of Thornfield in the low sun with the stick, in Aiden's coat and Marcus's scarf, and looked at the boarded window.
+I got out. I did it backward, the legs first this time and then the rest, with one hand on the top of the door and the other on the stick, and the car waited, humming, with its door open, and did not hurry me, which was the kindest thing it could have done. When I was up I stood on the pavement of Thornfield in the low sun with the stick, in Aiden's coat and Marcus's scarf, and looked at the boarded window.
 
 That was where he went through. I knew that. I had known it for two months as a fact in a file, and then as a thing Theo said once in the hotel in a small flat voice with his hands round a cup: *I thought I'd fallen over at the shop.* I had not seen the place. I stood and looked at four pale boards and a pencil drawing of a window and could not make it be anything but four boards.
 
