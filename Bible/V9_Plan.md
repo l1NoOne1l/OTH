@@ -94,11 +94,12 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **Formal address rule (author, in their words):** *"Let other characters (not close to Silas and crew) say Mr. or Ms. along with their updated surname."* So professors, Network staff, officials, infirmary staff, Vance and the news say *Mr. Northcott, Mr. Vale, Mr. Aldridge, Ms. Vega*; friends and family keep first names.
 
-Lines this changes, **only on the author's word** (no chapter text changed yet):
+**DONE (December 2026, author's word):** these lines are changed in `Chapters/`:
 - *"Mr. Silas"* becomes *"Mr. Northcott"*: Ebon twice in Ch1; the Network letter in Ch3; Vance in Ch21, three times in Ch35, and Ch37.
 - *"Mr. Aiden"* becomes *"Mr. Vale"*: two infirmary staff in Ch41.
 - The Ch41 broadcast: name *Silas Northcott* and *Aiden Vale* in full, as it already does for Theo Vulpes and Hana Vega.
 - Elsewhere in V9, wherever someone outside the circle addresses a main character directly, use the rule.
+- **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, in `Beta Chapters/Chapter 01.md`, awaiting approval. Background in the Bible's Silas entry.
 - Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
 - Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
 

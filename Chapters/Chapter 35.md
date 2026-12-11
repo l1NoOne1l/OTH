@@ -132,12 +132,12 @@ Vance was standing at the mouth of it.
 He was alone. He was standing exactly where the residential street opened onto the boulevard, on the last of the old curb, with his hands folded in front of him, one over the other, in the manner of a man waiting at a graveside for the people who are late. The same long build, the same dark sand fur that went into the stone behind him and disappeared there, the same plain black and the red at the left arm and the small hard insignia at the collarbone. No sidearm that I could see. No enforcers. His collar was lit, a working Standard ring, steady blue at his throat in the morning light.  
 Lucas stopped so suddenly I walked a step past him.  
 Vance had seen us before we saw him. I knew that from how he stood, which was not the stance of a man who has just seen us, but of a man who has been watching something come up a long street for some time. He did not move as we came on. When we were perhaps twenty paces off he inclined his head, a fraction, to me; and then, a fraction less, to Lucas.  
-"Mr. Silas," he said. "Good morning."  
+"Mr. Northcott," he said. "Good morning."  
 "You knew we were coming."  
 "She did." He said it with no weight at all. "She asked me to be here at this hour and to wait. I have been here since the light." His eyes went to Lucas, and to the rebar standing up over Lucas's shoulder, and rested there a moment, and came back. "And the wolf. I am glad. She will be glad too, I think, that you did not come alone. It shows judgment."  
 "You were going to come to the hotel," I said. "Weren't you. If we hadn't."  
 Vance looked at me with something that was not quite a smile.  
-"I was going to wait here until noon," he said. "And then I was going to come to the hotel. Yes." He unfolded his hands. "But you came. So I don't have to knock on your door. I don't think your people would have liked me knocking on your door, Mr. Silas. I think the girl on the roof would have liked it least."  
+"I was going to wait here until noon," he said. "And then I was going to come to the hotel. Yes." He unfolded his hands. "But you came. So I don't have to knock on your door. I don't think your people would have liked me knocking on your door, Mr. Northcott. I think the girl on the roof would have liked it least."  
 Lucas made a sound in his throat. It was very small.  
 "Shall we," Vance said, and turned, and did not wait to see whether we came.  
 He walked half a pace behind me and to my left. I do not know how he did it; he had turned his back on us to start, and within a dozen steps he was behind my left shoulder, where he had been on the plaza thirteen days ago when he came back one step to tell me she was counting, and he stayed there. Not leading. Not following. An escort. Lucas walked on my right, a little ahead, as he walks everywhere, and kept dropping back to my shoulder and then forgetting and going ahead again, and every time he dropped back I could feel him check, without turning his head, where Vance was.  
@@ -195,7 +195,7 @@ It came out of him barely louder than breath. He had his hand up on the strap of
 "I don't know," I said.  
 That was true. It was the truest thing I had said all morning. I did not know. I knew what it needed, and it was not being given what it needed, and it was happening anyway, and I did not know.  
 Vance had stopped in the doorway. He turned round in it, with the lit room behind him, and looked at us.  
-"Mr. Silas," he said. And then, to Lucas, not unkindly: "Not you."  
+"Mr. Northcott," he said. And then, to Lucas, not unkindly: "Not you."  
 Lucas did not move.  
 "She asked for one," Vance said. "She was clear. She will see him alone." He folded his hands again, one over the other. "You have walked him to her door, which is a thing to have done, and she knows you did it, and she will not forget it. Now you will walk home. Nobody will stop you on the road. Nobody will follow you. You have my word, for whatever it is worth in your house, which I expect is not a great deal."  
 "No," Lucas said.  

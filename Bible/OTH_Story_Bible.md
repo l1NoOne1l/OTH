@@ -2,7 +2,7 @@
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
 
-**What changed from v31 (names, December 2026):** Names only; no new story canon. At the author's request, **every surname already on the page is now recorded** in a new **Surnames** table at the head of Section III, and the main-cast headings carry them. **Aiden Vale** and **Kevin Aldridge** have been canon since Chapter Twenty-Two (Naomi: *"Aldridge and Vale: yes"*) but were never written down here. **Silas's surname is Northcott** (the author's pick). Until the author says to fix them, **no chapter text changes**: the *"Mr. Silas"* lines and Chapter Forty-One's *"Mr. Aiden"* stay as they are (listed under Silas and Aiden, and in `Bible/V9_Plan.md` Section 2h).
+**What changed from v31 (names, December 2026):** Names only; no new story canon. At the author's request, **every surname already on the page is now recorded** in a new **Surnames** table at the head of Section III, and the main-cast headings carry them. **Aiden Vale** and **Kevin Aldridge** have been canon since Chapter Twenty-Two (Naomi: *"Aldridge and Vale: yes"*) but were never written down here. **Silas's surname is Northcott** (the author's pick). **New address rule (author):** people not close to Silas and his friends say Mr. or Ms. plus surname. At the author's word the chapters now follow it: the eight *"Mr. Silas"* lines read *"Mr. Northcott"*, Chapter Forty-One's *"Mr. Aiden"* reads *"Mr. Vale"*, and its broadcast names Silas Northcott and Aiden Vale in full. **Chapter One has a new paragraph in `Beta Chapters/`** where Silas reflects on the name (awaiting the author's approval).
 
 **What changed from v30 (handoff, December 2026):** Chapters **38 and 39 are ACCEPTED** and promoted. **Chapter 40 (*The Light at His Throat*)** and **Chapter 41 (*Every Letter*)** are drafted in `Beta Chapters/`. The author called 40 "great" and added Luna giving Theo the apron, but **has not said to promote it**; 41 is **unread**. Ask before promoting either. The Beta copies of 34 to 39 were cleared. New rules since v29 are in `CLAUDE.md`: the contrast-correction ban, no pets, and length as a guide rather than a quota. New V9 items: the one-month calendar shift and an on-page Christmas confession (2e), how time runs between the sides (2f), and more varied everyday magic. New patch: `patch_home_side_knowledge_v1.md`. **The canon of Chapters 34 to 41 is in the runway rows (Section 0-b) but not yet written into Sections II to VI** (do it on request).
 
@@ -277,9 +277,9 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 | Character | Surname | First on the page | Notes |
 |---|---|---|---|
-| **Silas** | **Northcott** | Not yet on the page | The author's pick (v32). |
+| **Silas** | **Northcott** | Ch1 (Ebon: *"Mr. Northcott"*) | The author's pick (v32). Background in his entry. |
 | **Hana** | **Vega** | Ch16 (Naomi: *"Ms. Vega"*) | Naomi says *Ms. Vega*; Ost says *Miss Vega* (Ch24, Ch30). Used in narration by Aiden (Ch20, Ch26) and in the Ch41 broadcast. |
-| **Aiden** | **Vale** | Ch22 (Naomi: *"Aiden Vale comes off the wellness pipeline"*) | Only Ch22 so far. Ch41 contradicts it (see his entry). |
+| **Aiden** | **Vale** | Ch22 (Naomi: *"Aiden Vale comes off the wellness pipeline"*) | Also Ch41 (*"Mr. Vale"*, and the broadcast). |
 | **Kevin** | **Aldridge** | Ch22 (Naomi: *"Kevin Aldridge, who has a key to my lab"*) | Only Ch22 so far. |
 | **Theo, Samuel, Marisa, Clara, Junie** | **Vulpes** | Ch16 (the shop sign, *Vulpes & Daughters*) | Theo's full name in Ch22 and the Ch41 broadcast. Latin for fox; the only species-based surname in the book, best read as a family one-off rather than a convention. |
 | **Naomi** | **Tessen** | Ch16 (*"Director Naomi Tessen"*) | |
@@ -299,7 +299,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 ### Silas Northcott
 
-- **Surname (v32):** **Northcott**, the author's pick. **Not on the page yet.** When the author says to fix them, revise the lines that call him *"Mr. Silas"* (Ebon twice in Ch1; the Network letter in Ch3; Vance in Ch21, three times in Ch35, and Ch37), and the Ch41 broadcast, which names him only as *"Silas"*. His collar still reads **SILAS** only.
+- **Surname (v32):** **Northcott**, the author's pick. Collars show first names only, so he hears it mostly from professors, Network letters, Vance and the news. **Background (Chapter One Beta paragraph, provisional until the author accepts it):** it comes down his **father's side**; his father signs every message with both names; his **grandmother** (the guitar player) said it was a name for people from *where the wind starts*, and that a Northcott *felt the cold like anybody and would sooner freeze than say so*. He has not decided whether the name is a compliment or a dare.
 
 - **Species:** White snow fox. The contrast against most others he meets matters visually.
 - **Age:** 21. Third-year at Eldergrove Academy.
@@ -335,7 +335,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 ### Aiden Vale
 
-- **Surname:** **Vale**, canon from Ch22 (Naomi, Hana's second condition; *"Aldridge and Vale: yes"*). **Collision to fix on the author's word:** Ch41 has two infirmary staff call him *"Mr. Aiden"*, and its broadcast says *"Hana Vega and Aiden"* while giving Theo his surname. Bring these into line with Vale when the author says so.
+- **Surname:** **Vale**, canon from Ch22 (Naomi, Hana's second condition; *"Aldridge and Vale: yes"*). Ch41 now has the infirmary staff call him *"Mr. Vale"*, and its broadcast names him in full (v32, author's word).
 - **Species:** Border collie. **Age:** 21. Third-year, workshop track.
 - **Established texture:** Warm, associative, sensory, more physical than analytical. Notices smells, the weight of doors, the temperature of rooms. Walks beside people. Holds doors. Brings croissants.
 - **Voice (POV):** Long associative sentences that interrupt themselves. Mid-paragraph memory tangents. *"I want to be careful about how I describe…"* IS his — but his pauses are **emotional, not analytical.**

@@ -3,10 +3,10 @@
 **MARA ELLIS, ANCHOR**  
 Good evening, and welcome to Skyview News. I'm Mara Ellis.  
 Tonight: how an Eldergrove student and a thirteen-year-old boy came home through a reality tear. Three weeks after the rescue, the woman who led it has given us her account of that night. She has also acknowledged that her office held evidence about other disappearances for years, and kept it from the families.  
-First, the two who came home. Theo Vulpes is back with his family in Thornfield. Silas, a third-year student at Eldergrove Academy, remains at the city's central infirmary. The infirmary confirmed this evening that his condition is serious, and unchanged.  
+First, the two who came home. Theo Vulpes is back with his family in Thornfield. Silas Northcott, a third-year student at Eldergrove Academy, remains at the city's central infirmary. The infirmary confirmed this evening that his condition is serious, and unchanged.  
 Silas disappeared from a rooftop greenhouse at the Academy on December third. Six days later, Theo was helping his father at the family bakery when a tear opened at the shop window. His father saw the glass go. He went out looking for help with his apron still on. In the days that followed, he gave the same account again and again: first to officials, then to anyone who might know where his son had gone.  
 What the Vulpes family did not know was that a department within the Focus Network had spent twenty years investigating cases like Theo's. It is called the Office of Anomalous Research. Until December thirty-first, it had never brought anyone back.  
-This afternoon we spoke with its director, Naomi Tessen. We began with the two students who went through the tear, Hana Vega and Aiden, and with what gave them reason to believe their friend was still alive.  
+This afternoon we spoke with its director, Naomi Tessen. We began with the two students who went through the tear, Hana Vega and Aiden Vale, and with what gave them reason to believe their friend was still alive.  
 **REPORTER**  
 Hana and Aiden built an instrument in a workshop at Eldergrove. What could they see with it that you couldn't?  
 **NAOMI TESSEN**  
@@ -144,7 +144,7 @@ I had not known what to write. In the end I had written *friend*, and then, beca
 I had signed it because of Theo. Because there was a collar in Silas's storage with SAMUEL cut into the band, and a boy who had asked for it on a step in a dead city and been told *in the kitchen, not here*, and Silas could not open his storage to anybody, not even to give a boy his father's collar, not while he was lying like this. So I had signed.  
 The specialist knocked on the open door before he came in, which nobody else in that building did.  
 He was old. Older than the nurse; older than Hollis, I thought. A mole, small and round-shouldered, in a dark brown coat buttoned all the way up, with spectacles on a chain and very clean pink hands that he held in front of him as he came, a little curled, as if he were carrying a full cup in each of them that he did not want to spill. He had a flat case under his arm, leather, worn pale at the corners.  
-"Mr. Aiden," he said. He had a soft, dry voice, like paper. "You signed for me. Thank you. I know it isn't a thing anybody wants to sign."  
+"Mr. Vale," he said. He had a soft, dry voice, like paper. "You signed for me. Thank you. I know it isn't a thing anybody wants to sign."  
 "No."  
 "No." He nodded, as if I had said something sensible. "I'll be as quick as I can and as quiet. You can stay or go, as you like. Most stay."  
 I stayed.  
@@ -257,7 +257,7 @@ She was looking at his throat. Not at me. At the letters.
 I looked at it.  
 I had been looking at it for three weeks. I knew it better than my own name. I looked at it and I could not tell. The S, the first S, at the left, the one nearest the window. Was it. I did not know. It looked the way it always looked. It looked. It looked a little.  
 "I don't know," I said.  
-"No. Neither do I." She straightened up. "I'll come back at nine. Eat something, Mr. Aiden. You look worse than he does."  
+"No. Neither do I." She straightened up. "I'll come back at nine. Eat something, Mr. Vale. You look worse than he does."  
 She went out, and drew the door to behind her, not shut, and the room was dark except for the night lamp low on the wall, and the light from the corridor in a thin line under the door, and, out of the window, the city: the long line of the skyway lamps across the river, and the lit windows of the tiers going up, and the four spires of the core lit silver at the top of everything, as they are every night, as they have been every night of my life.  
 I sat in the dark and looked at his collar.  
 The S.  

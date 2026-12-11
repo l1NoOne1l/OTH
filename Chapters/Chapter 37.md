@@ -113,7 +113,7 @@ They closed the lid.
 The door in the foot of the tower had opened.  
 It drew back into the stone the way it had drawn back that morning, a doorway the height of two men opening in a wall without a seam, and Vance came out of it. He came out walking, without hurry, as he does everything, the long dark-sand shape of him stepping out of the lit lobby into the sun, and he stopped on the step with his hands folded in front of him, one over the other, and looked at me.  
 He did not reach for anything. He did not lift a hand. He stood between me and nothing at all, a little way off, on the step of his own tower, and looked at me on my feet on the paving with frost on my fingers and a dark blade the length of my arm coming out of my palm, eating the light round its edge, and his face did not change.  
-"Mr. Silas," he said. "Please."  
+"Mr. Northcott," he said. "Please."  
 I do not know what he meant by it. Please stop. Please don't make me. Please understand that I have been told what to do and that I would rather not. All of it, maybe. He said it quietly, as he had said *good morning* at the mouth of the boulevard, and his eyes went to the blade and came back.  
 "Move," I said.  
 He looked at me a moment longer. Then he stepped down off the step, sideways, one pace, out of the line between me and the gap, and stood on the paving with his hands still folded, and did not move again.  
