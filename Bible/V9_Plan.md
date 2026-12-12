@@ -88,6 +88,21 @@ Chapter Thirty-Nine established that the Home side waits about six hours (11 PM 
 
 **Banked from the Chapter 44 brainstorm.** In V8 Silas never uses his collar's camera on the Barren side, so **no photographs of the household exist on the Home side**. In V9 he should **take pictures throughout his time there**: the household at work, the hotel, and **group photos**. That lets a later chapter use them, for example as something only Silas can show Theo, or as the only image of Scarlett, Luna and Lucas once the tears close. Plant it lightly and early (Day Four's collar inventory lists the camera), so the photographs are a habit and not a convenience. **V8 must not mention any such photographs.**
 
+### 2h. Proper surnames for the main cast (author, December 2026)
+
+The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas is Silas Northcott** (the author's pick, December 2026).
+
+**Formal address rule (author, in their words):** *"Let other characters (not close to Silas and crew) say Mr. or Ms. along with their updated surname."* So professors, Network staff, officials, infirmary staff, Vance and the news say *Mr. Northcott, Mr. Vale, Mr. Aldridge, Ms. Vega*; friends and family keep first names.
+
+**DONE (December 2026, author's word):** these lines are changed in `Chapters/`:
+- *"Mr. Silas"* becomes *"Mr. Northcott"*: Ebon twice in Ch1; the Network letter in Ch3; Vance in Ch21, three times in Ch35, and Ch37.
+- *"Mr. Aiden"* becomes *"Mr. Vale"*: two infirmary staff in Ch41.
+- The Ch41 broadcast: name *Silas Northcott* and *Aiden Vale* in full, as it already does for Theo Vulpes and Hana Vega.
+- Elsewhere in V9, wherever someone outside the circle addresses a main character directly, use the rule.
+- **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, in `Beta Chapters/Chapter 01.md`, awaiting approval. In the same Beta, Aiden's first line in the lobby is now *"Royal bodyguards giving you trouble, Mr. Northcott?"* in a put-on butler's voice (author request), a friendly exception to the address rule. Background in the Bible's Silas entry.
+- Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
+- Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
+
 ### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
 
 **The ruling:** Silas's rescue, his hospital stay and his recovery all happen **before Christmas**. The way to get there is to **move the whole calendar back by one month**: the story starts in **September instead of October**, the tear falls in **early November instead of December 3rd**, and everything after it slides back a month with it. The environment barely changes: it still turns cold, the leaves still turn orange and fall, and it still snows a good deal, all before the rescue.
@@ -178,6 +193,15 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
 | `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. **Matters for the bed motif:** the room layout has to be settled before the bed scenes are blocked. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
+
+### Continuity slips to fix in V9 (check of December 11, 2026; author's word)
+
+*Found in the continuity check of Chapters 42 to 44 and the Chapter 45 draft. The author has said to fix these in the V9 pass, not now.*
+
+1. **Where Kevin's chair stood, and how he learned it was taller.** Chapters 28 and 45 put it at the long table in the common room (Chapter 45: the pale square *"by the window, at the corner of the table"*). Chapters 42 and 43 put it at the desk under the window in Kevin's room (Chapter 43: *"a pale place on the floor under the desk"*). Chapter 28 has Kevin find the extra height himself (*"I sat in Marcus's once by mistake"*); Chapter 45 says he sat in it for two months *"without knowing"* until Hana measured it. **Pick one place and one moment**, then make the other chapters agree. Suggested: the common-room table, as in Chapters 28 and 45; Kevin knew it was taller but not that it was made for him, which Chapter 42 already half-says (*"Maybe he made it for whoever"*).
+2. **Kevin's magic.** Chapter 45 has *"I cast in practicals."* **Kept, at the author's word;** the Bible now says Kevin has magic and almost never uses it (Section III, Kevin). V9 can plant this earlier if wanted. Nothing else to fix.
+3. **The laundry boy's age.** Chapters 30 and 36 make him a little older than the girl at the drain, who is about seventeen. Chapter 45 says *"He's about fifteen."* Suggested: *"about eighteen"* in Chapter 45.
+4. **The infirmary lobby clerk.** Chapters 42 and 43 describe *"a stoat in a gray cardigan."* The gray cardigan is Hedley's handle at the Office (`Bible/Cast_Handles.md`, rule 2). Give the clerk another detail. There are also three stoats close together (the clerk, the physiotherapist and the girl at the drain); consider a different species for the clerk.
 
 **One line still outstanding from an applied patch:** in Chapter Twenty, Naomi's *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"* (calendar patch). Dialogue, so the author edits it by hand.
 

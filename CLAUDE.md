@@ -29,7 +29,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v31)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v32)
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include

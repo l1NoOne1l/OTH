@@ -181,7 +181,7 @@ He didn't. Or he was very good at lying. He was a professional, and a profession
 "There is no leaf," I said. "I came to see the Tree. I am leaving."  
 "You are not."  
 "I am."  
-Vance did not move for a beat. Then he said, more quietly, "Mr. Silas. I have four people. You have one wolf and your magic. I have orders. I would prefer this be civil. If it cannot be, it will not be."  
+Vance did not move for a beat. Then he said, more quietly, "Mr. Northcott. I have four people. You have one wolf and your magic. I have orders. I would prefer this be civil. If it cannot be, it will not be."  
 I was about to commit to a force blast when I felt the leaf.  
 The leaf brightened. Not in response to anything I had done. In response to what I needed — I understood with a clarity that was, in its own way, devastating, that the leaf was *aware* and had *noticed* that I was about to do something hard, and that the leaf was offering. Offering what it had. Offering itself.  
 The leaf brightened a second time. Insisting.  
