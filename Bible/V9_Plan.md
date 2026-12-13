@@ -193,6 +193,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
 | `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. **Matters for the bed motif:** the room layout has to be settled before the bed scenes are blocked. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
+| `patch_setting_collisions_v1.md` | Twenty-one setting collisions found while compiling `Skyview_Setting_Detail.md`: Silas's building, floor and lifts; Hana's home and lab; where the Academy sits; the Barren compass; the laundry sign; the balcony year; the fig. | Item by item; S16 (Barren compass) and S21 (the fig) need a ruling. S1, S3, S4, S9, S10, S12 and S18 are adopted. |
 
 ### Continuity slips to fix in V9 (check of December 11, 2026; author's word)
 

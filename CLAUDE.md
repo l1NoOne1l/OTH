@@ -29,7 +29,8 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v32)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v33)
+│   ├── Skyview_Setting_Detail.md # Every interior and exterior; how campus life works
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
@@ -104,6 +105,10 @@ the copy-paste copy replaces it.
 - **Flag, don't silently fix.** Continuity collisions outside the scope of the
   request go into a separate patch file in `Patches/`, never absorbed into a
   chapter file.
+- **Check the setting file before describing a place.** `Bible/Skyview_Setting_Detail.md`
+  holds what every room, street and campus path looks like and how classes, courts
+  and residences work, with chapter citations. Items tagged **[New]** are
+  author-adopted but not yet on the page.
 - **Check before inventing.** Search the manuscript and Bible before
   brainstorming anything net-new. Several "new" chapters have turned out to
   duplicate existing or banked material.
