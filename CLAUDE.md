@@ -29,7 +29,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v33)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v34)
 │   ├── Skyview_Setting_Detail.md # Every interior and exterior; how campus life works
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
