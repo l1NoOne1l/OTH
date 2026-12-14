@@ -2,7 +2,7 @@
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
 
-**What changed from v33 (V9 note, December 14, 2026):** V9 only; nothing changes in the current chapters or canon. At the author's word, **in V9 Silas is redesigned** (cream fur, dark purple hair and markings, a purple glow, a black jacket) **and his surname becomes Vossworth**. **Northcott stays in every current chapter and in this Bible**, because the V8 novel still uses the white fox design. The plan, including the Chapter One name paragraph that must be rewritten and three naming points for the author, is in `Bible/V9_Plan.md`, Section 2i. The Surnames table and Silas's entry point to it.
+**What changed from v33 (V9 note, December 14, 2026):** V9 only; nothing changes in the current chapters or canon. At the author's word, **in V9 Silas is redesigned** (cream fur, dark purple hair and markings, a purple glow, a black jacket) **and his surname becomes Vossworth**. **Northcott stays in every current chapter and in this Bible**, because the V8 novel still uses the white fox design. The plan, including the Chapter One name paragraph that must be rewritten and three naming points for the author, is in `Bible/V9_Plan.md`, Section 2i. Because Elara Voss shared the name, **she becomes Elara Holt in V9** (the author's pick; short surnames suit Network staff), and she stays Elara Voss in the current chapters. The Surnames table and Silas's entry point to 2i.
 
 **What changed from v32 (setting, December 13, 2026):** Setting only; no new story events. At the author's request, everything the chapters say about the look and workings of Skyview and Eldergrove is now gathered in a new companion file, **`Bible/Skyview_Setting_Detail.md`**. It covers the city's tiers, transit, skyways and lamps; the campus layout, gates and walkways; how classes, terms and the practice courts work; the residences, dining hall, library and grounds; the city place by place; and the Barren City as a second survey of the same ground. Canon is cited by chapter. Gaps are filled with items tagged **[New]**, **adopted at the author's word** ("go with your recommendations"); the main ones are listed below. **Twenty-one setting collisions** between chapters are written up for V9 in **`Patches/patch_setting_collisions_v1.md`**, and no chapter was changed. The Locations section below now points to the file.
 
@@ -299,7 +299,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 | **Ione** | **Carrick** | Ch32 | Naomi says *Miss Carrick*. |
 | **Ada** | **Fenn** | Ch22 | Historical (2734). |
 | **Halina** | **Brooke** | Ch30 | Historical (2781). |
-| **Elara** | **Voss** | Ch4 | Network official. |
+| **Elara** | **Voss** | Ch4 | Network official. **V9 (v34):** becomes **Holt**, so she no longer shares a name with Vossworth; Voss stays in the current chapters. See `Bible/V9_Plan.md` 2i. |
 | **Mara** | **Ellis** | Ch41 | Skyview News anchor. |
 | *(Dean)* | **Frostwood** | Ch6 | Arctic fox, the Academy's dean; named once, no first name. |
 | **Adelia** | **Frost** | Ch22 | Not a person: Naomi's shell name. |

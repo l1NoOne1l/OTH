@@ -115,7 +115,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **Every description of Silas as a white or snow fox**, in every chapter and in the Bible's Silas entry (*"White snow fox. The contrast against most others he meets matters visually"*), including how others pick him out (for example the Order asking at Greave after *"a white fox"*, Ch23). The Bible's own canon changes only when the author asks for a Bible update.
 
 **For the author to decide (not yet ruled):**
-- **Voss is already a surname on the page:** Elara Voss, the Network official (Ch4). *Vossworth* beside *Voss* may read as family, or as an echo. Rename one, or make the link deliberate.
+- **RULED (author, December 2026): Elara Voss becomes Elara Holt in V9.** The Network official (Ch4) shared *Voss* with Vossworth. In the V9 pass, every *Voss* for her becomes *Holt*; the current chapters and Bible keep *Elara Voss*. The author likes short surnames for Network staff, so use them for any Network people named later.
 - **Theo Vulpes is also a fox surname** (Latin). With Vossworth (German), two main characters carry fox-meaning surnames. The Bible calls Vulpes *"the only species-based surname in the book."*
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
@@ -192,7 +192,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 4. **POV fingerprints.** Same rhetorical machinery in every POV. Covered by Voice Privileges (Bible VII-d).
 5. **Too many lyrical endings** (an object, a symbolic setting, the collar, the city lights, the leaf, the guitar, the key, the untouched room). Rotate in argument, question, interruption, joke, hard cut, mundane action, one blunt sentence. Covered by Cinematic Rule 8; apply it backward across the early chapters.
 6. **One simple emotional question under every lore-heavy scene.** Later chapters have it (*where is Silas, can they get him back?*). Early chapters need their own.
-7. **Embody the Focus Network in people.** **Elara Voss** (the Outreach recruiter, not seen since before the tear) is the start of it. Give institutional power faces, manners, partial knowledge, people who believe the system is necessary. **Major lore: brainstorm with the author before adding anyone.**
+7. **Embody the Focus Network in people.** **Elara Voss** (*Elara Holt* in V9; see 2i) (the Outreach recruiter, not seen since before the tear) is the start of it. Give institutional power faces, manners, partial knowledge, people who believe the system is necessary. **Major lore: brainstorm with the author before adding anyone.**
 8. **Recurring grief beats must change state.** Nobody touches his things; then someone moves one; someone is angry about it; someone washes the cup (**done**: Kevin, Ch28); someone sleeps in the room; someone refuses to enter; two people disagree about keeping it as it is.
 9. **Species physicality as an acting tool**, sparingly (Cinematic Rule 10).
 10. **Good sentences that still have to go.** Ask *does the scene get weaker without it?*, not *is it well written?* (Cinematic Rule 4.)
