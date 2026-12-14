@@ -99,7 +99,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - *"Mr. Aiden"* becomes *"Mr. Vale"*: two infirmary staff in Ch41.
 - The Ch41 broadcast: name *Silas Northcott* and *Aiden Vale* in full, as it already does for Theo Vulpes and Hana Vega.
 - Elsewhere in V9, wherever someone outside the circle addresses a main character directly, use the rule.
-- **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, in `Beta Chapters/Chapter 01.md`, awaiting approval. In the same Beta, Aiden's first line in the lobby is now *"Royal bodyguards giving you trouble, Mr. Northcott?"* in a put-on butler's voice (author request), a friendly exception to the address rule. Background in the Bible's Silas entry.
+- **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, **accepted and promoted** to `Chapters/Chapter 01.md` (December 2026). In the same Beta, Aiden's first line in the lobby is now *"Royal bodyguards giving you trouble, Mr. Northcott?"* in a put-on butler's voice (author request), a friendly exception to the address rule. Background in the Bible's Silas entry.
 - Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
 - Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
 
