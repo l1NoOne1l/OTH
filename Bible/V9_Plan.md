@@ -90,7 +90,7 @@ Chapter Thirty-Nine established that the Home side waits about six hours (11 PM 
 
 ### 2h. Proper surnames for the main cast (author, December 2026)
 
-The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas is Silas Northcott** (the author's pick, December 2026).
+The author wants the main characters to have **proper surnames** in V9. Recorded in Bible v32, Section III (*Surnames*). **Already on the page:** Hana Vega, Aiden Vale and Kevin Aldridge (Ch22), the Vulpes family, Naomi Tessen. **Silas is Silas Northcott** (the author's pick, December 2026). **In V9 he becomes Silas Vossworth, with his new design; see 2i.** Northcott stays in the V8 chapters.
 
 **Formal address rule (author, in their words):** *"Let other characters (not close to Silas and crew) say Mr. or Ms. along with their updated surname."* So professors, Network staff, officials, infirmary staff, Vance and the news say *Mr. Northcott, Mr. Vale, Mr. Aldridge, Ms. Vega*; friends and family keep first names.
 
@@ -102,6 +102,22 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, **accepted and promoted** to `Chapters/Chapter 01.md` (December 2026). In the same Beta, Aiden's first line in the lobby is now *"Royal bodyguards giving you trouble, Mr. Northcott?"* in a put-on butler's voice (author request), a friendly exception to the address rule. Background in the Bible's Silas entry.
 - Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
 - Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
+
+### 2i. Silas's new design and the surname Vossworth (author, December 2026)
+
+**The ruling:** in V9 Silas is **redesigned**. He is no longer a white arctic fox. The new design, from the author's reference art: **cream fur; dark purple hair, ear and muzzle markings, and a purple tail with a cream tip; violet eyes; a purple glow around him; a black jacket** with glowing purple lines, worn with black trousers, a belt and dark bracers and greaves.
+
+**His surname in V9 is Vossworth** (the author's pick). *Voss* is Low German for fox; *-worth* is an old English estate ending, so the name reads as old money and carries a darker tone that can make people wary of him. It also suits Aiden's butler-voice greeting. **Northcott stays exactly as it is in the current chapters and the current Bible**, because the whole V8 novel still uses the white fox design. Change it only during the V9 pass.
+
+**What has to change in V9:**
+- **The Chapter One name paragraph** after Ebon's *"Mr. Northcott"* is rewritten. Its closing line, *"I was a white fox who had been told all my life that I was built for snow, and I still had not decided whether the name was a compliment or a dare,"* ties Northcott to snow and the north, and the grandmother's *"where the wind starts"* does the same. The new paragraph needs its own background for Vossworth. The author decides what that background is.
+- **Every** *"Mr. Northcott"* becomes *"Mr. Vossworth"*: Ebon twice and Aiden's lobby greeting in Ch1, the Network letter in Ch3, Vance in Ch21, Ch35 (three times) and Ch37, and the Ch41 broadcast's *Silas Northcott*. See 2h.
+- **Every description of Silas as a white or snow fox**, in every chapter and in the Bible's Silas entry (*"White snow fox. The contrast against most others he meets matters visually"*), including how others pick him out (for example the Order asking at Greave after *"a white fox"*, Ch23). The Bible's own canon changes only when the author asks for a Bible update.
+
+**For the author to decide (not yet ruled):**
+- **Voss is already a surname on the page:** Elara Voss, the Network official (Ch4). *Vossworth* beside *Voss* may read as family, or as an echo. Rename one, or make the link deliberate.
+- **Theo Vulpes is also a fox surname** (Latin). With Vossworth (German), two main characters carry fox-meaning surnames. The Bible calls Vulpes *"the only species-based surname in the book."*
+- **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
 ### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
 

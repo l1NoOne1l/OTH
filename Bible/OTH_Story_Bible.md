@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v33
+# ON THE HORIZON — Story Bible v34
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v33 (V9 note, December 14, 2026):** V9 only; nothing changes in the current chapters or canon. At the author's word, **in V9 Silas is redesigned** (cream fur, dark purple hair and markings, a purple glow, a black jacket) **and his surname becomes Vossworth**. **Northcott stays in every current chapter and in this Bible**, because the V8 novel still uses the white fox design. The plan, including the Chapter One name paragraph that must be rewritten and three naming points for the author, is in `Bible/V9_Plan.md`, Section 2i. The Surnames table and Silas's entry point to it.
 
 **What changed from v32 (setting, December 13, 2026):** Setting only; no new story events. At the author's request, everything the chapters say about the look and workings of Skyview and Eldergrove is now gathered in a new companion file, **`Bible/Skyview_Setting_Detail.md`**. It covers the city's tiers, transit, skyways and lamps; the campus layout, gates and walkways; how classes, terms and the practice courts work; the residences, dining hall, library and grounds; the city place by place; and the Barren City as a second survey of the same ground. Canon is cited by chapter. Gaps are filled with items tagged **[New]**, **adopted at the author's word** ("go with your recommendations"); the main ones are listed below. **Twenty-one setting collisions** between chapters are written up for V9 in **`Patches/patch_setting_collisions_v1.md`**, and no chapter was changed. The Locations section below now points to the file.
 
@@ -288,7 +290,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 | Character | Surname | First on the page | Notes |
 |---|---|---|---|
-| **Silas** | **Northcott** | Ch1 (Ebon: *"Mr. Northcott"*) | The author's pick (v32). Background in his entry. |
+| **Silas** | **Northcott** | Ch1 (Ebon: *"Mr. Northcott"*) | The author's pick (v32). Background in his entry. **V9 (v34):** becomes **Vossworth** with his new design; Northcott stays in the current chapters. See `Bible/V9_Plan.md` 2i. |
 | **Hana** | **Vega** | Ch16 (Naomi: *"Ms. Vega"*) | Naomi says *Ms. Vega*; Ost says *Miss Vega* (Ch24, Ch30). Used in narration by Aiden (Ch20, Ch26) and in the Ch41 broadcast. |
 | **Aiden** | **Vale** | Ch22 (Naomi: *"Aiden Vale comes off the wellness pipeline"*) | Also Ch41 (*"Mr. Vale"*, and the broadcast). |
 | **Kevin** | **Aldridge** | Ch22 (Naomi: *"Kevin Aldridge, who has a key to my lab"*) | Only Ch22 so far. |
@@ -312,7 +314,7 @@ Available for reuse at comparable emotional peaks: Silas's dense narration **col
 
 - **Surname (v32):** **Northcott**, the author's pick. Collars show first names only, so he hears it mostly from professors, Network letters, Vance and the news. **Background (Chapter One paragraph, accepted and promoted December 2026):** it comes down his **father's side**; his father signs every message with both names; his **grandmother** (the guitar player) said it was a name for people from *where the wind starts*, and that a Northcott *felt the cold like anybody and would sooner freeze than say so*. He has not decided whether the name is a compliment or a dare.
 
-- **Species:** White snow fox. The contrast against most others he meets matters visually.
+- **Species:** White snow fox. The contrast against most others he meets matters visually. **V9 (v34):** redesigned as a cream fox with dark purple markings and a purple glow, surname Vossworth; the current chapters keep the white fox and Northcott. See `Bible/V9_Plan.md` 2i.
 - **Age:** 21. Third-year at Eldergrove Academy.
 - **Designation:** Empowered, gold-tier, Director Deluxe. One of seven gold-tier Empowered alive in 2809.
 - **Magic:** Standard (warm white shield, levitation, repair), force (kinetic blasts and shaped force), Void (dark category, unravels matter, hardest to master). Specializes in combinations, especially the *breach punch*. **v22:** all of it is shaped base magic. **Void** comes from the cold, dark well the gold leaf opened beneath his sternum at sixteen, which is why he casts it easily.
