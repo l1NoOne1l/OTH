@@ -116,8 +116,35 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **For the author to decide (not yet ruled):**
 - **RULED (author, December 2026): Elara Voss becomes Elara Holt in V9.** The Network official (Ch4) shared *Voss* with Vossworth. In the V9 pass, every *Voss* for her becomes *Holt*; the current chapters and Bible keep *Elara Voss*. The author likes short surnames for Network staff, so use them for any Network people named later.
-- **Theo Vulpes is also a fox surname** (Latin). With Vossworth (German), two main characters carry fox-meaning surnames. The Bible calls Vulpes *"the only species-based surname in the book."*
+- **RULED (author, December 2026): Theo and Silas notice that their surnames both mean fox.** *Vulpes* is Latin for fox and *Voss* is Low German for fox, so two main characters carry fox-meaning surnames. The author wants the two of them to comment on it; the beat is planned in **2j**. The Bible's line calling Vulpes *"the only species-based surname in the book"* needs updating on the next Bible update the author asks for.
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
+
+### 2j. Silas and Theo's fox surnames (author, December 2026)
+
+**The request, in the author's words:** *"can we have Theo and Silas comment on how their last names mean 'fox' in different languages?"* **V9 only.** In V8 the name is Northcott, which does not mean fox, so the current chapters stay as they are.
+
+**Checked first (December 2026):** no such moment exists in the manuscript, the Bible or this plan. **In V8, Theo never hears Silas's surname at all.** Collars carry the first name only; Silas knows *Vulpes* from the shop sign (Ch17, Day Six), but every *"Mr. Northcott"* on the Barren side (Vance in Ch21, the Ch35 and Ch37 encounters) happens with Theo elsewhere. So this beat is also the moment Theo learns Silas's whole name.
+
+**Where it goes (suggested): Chapter Twenty-Seven, Day Twenty, at the cooking surface,** while Theo teaches Silas his father's potato rounds. Put it **before** Silas asks what else Theo remembers about his father, so it leads into the *"indicating"* exchange (*"there's the Elected"*) instead of interrupting it, and leave Silas's realization that he *"had been the thing that went by"* as the scene's turn. The scene is already about Samuel and about Theo deciding his own story, and Ch27 is ~6.7k with room for a V9 expansion.
+- **Fallbacks:** the chair by the door after dark in Chapter Twenty-Five, or the integration days of Chapter Nineteen. Avoid Ch17 (too raw on the day he arrives) and anything after Ch33 (too late for a small, warm beat).
+
+**The beat:**
+1. **Theo asks for the rest of the name.** In his house Silas was only ever *the Elected*, and his collar shows only the first name. Asking is his to do, which fits Ch27's turn from Silas answering for Theo to Theo leading.
+2. **Silas gives it: Vossworth.** In Silas's narration the name carries what it carries at home: old money, a sound that makes people careful of him, his father signing both names. One or two long sentences, no more.
+3. **Theo hears the fox in it,** because his own name has one. He offers his family's version of *Vulpes* as something his father said at the counter, not as a lesson.
+4. **Silas answers with his:** *Voss* is fox too, from his father's side. Whatever the V9 Chapter One name paragraph plants about Vossworth is what Silas draws on here, so this pays it off instead of explaining it for the first time.
+5. **A small, plain response from Theo,** and back to the pan. Nobody makes it mean fate. The change of state is in Silas: a name that makes people wary turns, in Theo's mouth, into a word about foxes, and he finds he likes it said that way. Keep it to a handful of exchanges.
+
+**Voice notes:** Silas's narration stays long and sensory (potato drying on his hands, the pan, the heat off the cooking surface), with no explaining of etymology in narration beyond what Theo or he says aloud. Theo is thirteen, direct and observant; he quotes his father, he does not lecture. No magic for Theo. Check the line against the bans: no contrast-correction, no announced speech, no bare *"Okay."* to close it.
+
+**Details invented for this plan (the author's to keep or strike):**
+- **A.** The trigger: Theo asking because his father only ever called Silas *the Elected*.
+- **B.** Samuel having a family saying about *Vulpes* meaning fox, which Theo repeats.
+- **C.** Silas knowing what *Voss* means through his father's side of the family.
+- **D.** **Naming real languages on the page.** No chapter so far names a real-world language (only the Odyssey exists as a real text). The beat can say *Latin* and *German* outright, or keep them unnamed (*"the old book language," "the old coast word"*). The author decides.
+- **E.** One candidate closing line for Theo, in his register: *"So we're both fox twice."* Use it, change it or drop it when the chapter is drafted.
+
+**Depends on:** the V9 Chapter One name paragraph (2i), which has to give Vossworth its background first.
 
 ### 2e. Shift the calendar one month earlier; the rescue and recovery before Christmas (author, December 2026)
 
