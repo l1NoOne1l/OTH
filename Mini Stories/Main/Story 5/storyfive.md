@@ -12,7 +12,13 @@ He shifted back just far enough to pull his shoes and socks off. The soft sound 
 
 I licked until the pads were wet and the taste of him was all I could focus on. When he pulled that foot back he replaced it with the other, and I did the same thing—long, open strokes of my tongue over the pads, the soft sound of it filling the space between us. My own cock was already hard inside my pants. Every time I swallowed I felt the low, heavy ache of it, and the construct kept my hands exactly where he wanted them.
 
+Silas’s ears flicked. A small, private smile touched his mouth. “I didn’t know you were into this,” he said, low and a little teasing. His thumb stroked once over my chest. “You’re being very thorough.”
+
+I made a quiet sound against his pads and licked again, slower, and felt the way his toes curled when I did.
+
 He finally set both feet down and moved lower. He worked my pants and underwear off together, careful of my tail, and left me bare from the waist down. Then he settled between my thighs and brought one foot up again, this time pressing the wet pads against the underside of my cock. The first slow drag made my hips jerk. The pads were warm and slick from my mouth, and the friction was different from a hand—broader, softer, and somehow more deliberate. He stroked me with the arch of his foot, slow and steady, the pads catching under the head on every upward pass and dragging more precome out of me in warm pulses that slicked the fur of his ankle.
+
+“Still thorough,” he murmured, almost to himself, and pressed a little harder on the next stroke.
 
 The pressure built fast. I was already close from the licking. My stomach tightened. My thighs started to shake. I tried to roll my hips up into the next stroke and the construct held me still. Silas kept the same pace, ears forward, watching the way more precome leaked onto his foot and the way my cock twitched every time the pads dragged over the sensitive spot just under the head.
 
