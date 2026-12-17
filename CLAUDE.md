@@ -34,6 +34,7 @@ OTH/
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
+│   ├── Continuity_Log.md  # Every slip the nightly continuity checks caught, with status
 │   └── Dev Notes/         # Author's development notes (reunion, climax, hospital)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
 ├── Chapters/              # Approved story chapters, one file per chapter
