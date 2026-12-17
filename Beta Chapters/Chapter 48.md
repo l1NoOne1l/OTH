@@ -268,6 +268,66 @@ Her hands stopped in the water.
 
 "He came after me," I said. "When I was gone. He went through after me, to where I was, with Hana, and found me, and brought me back. And when my heart stopped he kept his hands on me. He didn't stop. They had to take me off him." I did not know I was going to say all of it until I had. "I've loved him since about our second year. I didn't know until I was somewhere I couldn't tell him. I told him in February. The night I came home." I looked down at my hands on the table. "He'd known about himself much longer than I had."
 
+She did not turn round. Her hands started again in the water, slowly, and I watched her wash the same cup twice and not notice.
+
+"Second year," she said.
+
+"About then. There was a night on a balcony, at the spring lights, and I asked him if he knew any songs. He sang me one his grandmother taught him." I turned my hand over on the table. "I had a sentence ready when he finished. I didn't say it. It took me two years and a different city to say it."
+
+"What was the sentence?"
+
+"I don't remember. Something stupid." I did remember. I was not going to say it in my mother's kitchen. "He remembers the song. He thought I liked the song."
+
+She put the cup in the rack, at its slant, and took the next one out of the water.
+
+"What's he like?" she said. "When it's only you. Not with your father walking him round a garden that won't grow."
+
+I thought about it. I had not been asked that before. Hana did not need to ask, and Kevin would not, and Theo had looked at us both on a step and decided for himself.
+
+"He gets up before me," I said. "Every morning. He stands at the kettle in my socks, which are too long for him, with his forehead on the cupboard because it's cool, and he warms the mugs before I come in so I'll find them warm. He thinks I don't know he does it. He talks to doors. He says sorry to them if he bangs them. He brings everybody almond and remembers who doesn't like it. He can't sit still in a chair for more than about a minute, and he walks on the river side of me on every street in the city, and he thinks I haven't noticed that either." I stopped. "He sat by my bed for three weeks. Every day. They told me he slept in the chair. When I woke up he was asleep in it with his mouth open."
+
+Her hands had slowed in the water.
+
+"Does he make you laugh?"
+
+"Every day. Mostly by accident."
+
+"Your father made me laugh by accident." She rinsed the cup. "Forty years. He still doesn't know which things are the funny ones." She held it up to the light. "His name was on the news too. Aiden's. They said it in full, with yours. I remember it. *Aiden Vale.* The woman said it twice."
+
+"I know."
+
+"So if they follow you out here," she said, "they'll follow him."
+
+"I know. That's the part I lie awake about." I looked at the window over her shoulder, at the fields and the dust going across them in the low light. "I told him. In February. That it'll be like this as long as he's with me. People turning round in the street. His name in the digest. Somebody wanting to know what he had for breakfast."
+
+"What did he say?"
+
+"He said *let them.*" I heard my own voice go strange on it. "Somebody said that to him once, about something much worse, and it turned out all right. So now he says it about everything."
+
+She was quiet for a moment. Then she said, still to the window, "How do you know he's happy? You were never any good at knowing that. Not about anybody. Not about us."
+
+It was fair. I let it be fair.
+
+"His tail," I said.
+
+She made a sound. It was very small, and it was nearly a laugh.
+
+"It goes whenever I come into a room," I said. "He can't stop it. He's been trying since first year. When we're sitting down he puts his hand on it, under the table, and holds it, as if nobody can see, and it goes anyway, against the chair leg. It went at the gate, when you said *come in*. It goes when I say his name and he's not expecting it." I looked down at the table. "I don't have to be any good at knowing. He can't hide it."
+
+"Your father's ears did that," my mother said. "When we were courting. Every time I came round the end of the stall. He used to stand with his hat on so I wouldn't see." She set the cup in the rack. "I always saw."
+
+"Did you tell him?"
+
+"Not for about ten years." She took her hands out of the water and picked up the cloth, and looked out at the garden, where somewhere round the side of the house my father was telling Aiden how to water beans. "And you? Are you happy?"
+
+I did not answer straight away. She waited. She has always been good at waiting; she waited out every customer who ever stood at the stall trying to decide, and every one of my silences at this table until I was sixteen.
+
+"I think so," I said. "I don't know what it's supposed to feel like. I've never been sure." I looked at the window, and the dust going over the fields outside it, pale and endless, in the late gold light. "It feels like coming in out of that. Into a room with the door shut."
+
+My mother took the last cup out of the rack and dried it, and looked at the dust on the windowsill in front of her for a long moment.
+
+"Then that's enough to be going on with," she said.
+
 She turned round.
 
 She had a cup in one hand, dripping, and the cloth in the other, and she stood with her back to the sink and looked at me for a long time. I did not look away. I wanted to, and I did not, and I sat there at the kitchen table I had eaten breakfast at every morning until I was sixteen and let my mother look at me.
@@ -333,6 +393,54 @@ It was past seven when we got back. The city came up out of the dark ahead of us
 At the bottom of Northcourt's steps, with the car humming, before I woke him, I double-tapped my tag and opened the message at the top of the list, the one that had sat there since the twenty-second of January, and wrote under it.
 
 *Home. Coming again in April. With Aiden. Tell Dad to save me some beans.*
+
+I closed the pane and put my hand on his knee.
+
+"Aiden."
+
+He did not wake. He made a small sound in his chest and turned his face further into my shoulder, and the pie tin tipped on his knees, and I caught it.
+
+"Aiden. We're home."
+
+His eyes came open about halfway. He looked at the car's roof, and then at the window, at the steps and the canopy and the lit glass of the lobby, and did not seem to know any of it.
+
+"'m awake," he said.
+
+"You're not."
+
+"I'm nearly." He sat up, slowly, and rubbed his face with the heel of his hand, and looked round for the door. "I'll walk back. To mine. It's not far."
+
+"It's the other side of the campus."
+
+"It's not that far." He did not move. His eyes had closed again while he said it.
+
+"Come up," I said.
+
+He did not argue. That is how I knew how tired he was. He got out of the car after me with the pie tin held against his chest in both arms, as he had held the bean seeds, and came up the steps beside me at my pace, which was slow, because the hip had sat in a car for four hours and wanted me to know it, and the lobby was warm and bright and nobody was in it but the concierge, who looked up and looked down again, and the lift came with its soft chime and took us up, and Aiden leaned his shoulder against the mirrored panel at the back and shut his eyes for the whole of the ride, and opened them when it stopped, and followed me out.
+
+He put the pie tin on the kitchen counter, very carefully, in the middle, beside the four mugs in their row. Then he went down the hall to the bedroom in the dark, with his hand on the wall, and I heard him sit down on the edge of the bed, and one boot come off and hit the floor, and then a long pause, and then the other.
+
+When I got there he was lying on his side on top of the covers in his coat, with his knees drawn up a little and one arm under the pillow, and his eyes were shut.
+
+The window was the only light. The lamps along the paths came up from below, yellow and soft, and lay across the floor and the end of the bed and the side of his face. I leaned the stick against the wall. I did not try to get the blanket out from under him; I would not have managed it, and he would have woken. I held my hand out to the folded one at the foot of the bed instead, the spare, and lifted it, and it came up off the end of the bed as if it weighed nothing at all and unfolded itself in the air, slowly, and settled over him from his shoulders to his feet, and I let it go.
+
+He made a sound. He was nearly gone. I could hear it in his breathing, which had already lengthened and slowed, and in the way his hand under the pillow had loosened.
+
+I lowered myself onto the edge of the bed beside him. It took a while. Then I bent down, as far as the hip would let me, and put my mouth against his forehead, just under the place where the fur goes up between his ears, very lightly, for about as long as it takes to breathe in.
+
+His tail went.
+
+It went against the mattress under the blanket, hard, *thump*, and again, *thump*, *thump*, a fourth time, a fifth, quick and helpless, shaking the whole bed, the blanket jumping over it at the end of the bed with every beat. His eyes did not open. His face did not change at all. His hand came a little way out from under the pillow, vaguely, toward the end of the bed, as if he meant to go and hold the tail down as he does under tables, and got about as far as his own hip, and gave up there, and lay on the blanket, open.
+
+*Thump.* *Thump.*
+
+"Can't," he said, into the pillow, so low I barely heard it.
+
+It slowed. It went three more times, softer, further apart, and once more, a long while after I thought it had finished, a single heavy beat against the mattress, and then it lay still, and his breathing went long and even and deep, and he was asleep.
+
+I sat on the edge of the bed in the light from the window with my hand on the blanket over his shoulder, and thought about a kitchen in Kellow, and my mother at the sink with her back to me, and a man with his hat on at a market stall so that nobody would see his ears.
+
+She had always seen.
 
 ***
 
