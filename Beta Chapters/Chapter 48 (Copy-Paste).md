@@ -218,10 +218,11 @@ It went against the mattress under the blanket, hard, *thump*, and again, *thump
 *Thump.* *Thump.*  
 "Can't," he said, into the pillow, so low I barely heard it.  
 I bent a little closer.  
-"I love you," I said.  
+"I love you, Aiden," I said.  
 I said it quietly, to the side of his face, and I did not know whether he was still there to hear it, and I did not need him to be.  
+I put my hand on his head. I stroked it, slowly, from his forehead back between his ears and down over the warm fur at the back of his neck, and back, and again, as my mother used to when I had a fever and could not sleep, and his ears went soft and flat under my palm and stayed there.  
 It slowed. It went three more times, softer, further apart, and once more, a long while after I thought it had finished, a single heavy beat against the mattress, and then it lay still, and his breathing went long and even and deep, and he was asleep.  
-I sat on the edge of the bed in the light from the window with my hand on the blanket over his shoulder, and thought about a kitchen in Kellow, and my mother at the sink with her back to me, and a man with his hat on at a market stall so that nobody would see his ears.  
+I sat on the edge of the bed in the light from the window with my hand still moving slowly over his head, and thought about a kitchen in Kellow, and my mother at the sink with her back to me, and a man with his hat on at a market stall so that nobody would see his ears.  
 She had always seen.  
 ***
 On Wednesday the digest had it.  
