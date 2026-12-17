@@ -217,6 +217,9 @@ His tail went.
 It went against the mattress under the blanket, hard, *thump*, and again, *thump*, *thump*, a fourth time, a fifth, quick and helpless, shaking the whole bed, the blanket jumping over it at the end of the bed with every beat. His eyes did not open. His face did not change at all. His hand came a little way out from under the pillow, vaguely, toward the end of the bed, as if he meant to go and hold the tail down as he does under tables, and got about as far as his own hip, and gave up there, and lay on the blanket, open.  
 *Thump.* *Thump.*  
 "Can't," he said, into the pillow, so low I barely heard it.  
+I bent a little closer.  
+"I love you," I said.  
+I said it quietly, to the side of his face, and I did not know whether he was still there to hear it, and I did not need him to be.  
 It slowed. It went three more times, softer, further apart, and once more, a long while after I thought it had finished, a single heavy beat against the mattress, and then it lay still, and his breathing went long and even and deep, and he was asleep.  
 I sat on the edge of the bed in the light from the window with my hand on the blanket over his shoulder, and thought about a kitchen in Kellow, and my mother at the sink with her back to me, and a man with his hat on at a market stall so that nobody would see his ears.  
 She had always seen.  
