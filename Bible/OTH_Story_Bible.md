@@ -109,7 +109,7 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 | 40 | Aiden — Barren | Day Twenty-Five | *The Light at His Throat* | **written, ACCEPTED** (~12.1k; in `Chapters/Chapter 40.md`) |
 | 41 | Aiden — Home | Jan 21, 2810 | *Every Letter* | **written, ACCEPTED** (~10.4k incl. the newscast; in `Chapters/Chapter 41.md`) |
 | 42 | Hana — Home | Jan 22–24, 2810 | *The Date Field* | **written, ACCEPTED** (~10.9k; in `Chapters/Chapter 42.md`) |
-| 43 | Silas — Home | Feb 7, 2810 | *Ninety-Four Steps* | **written, ACCEPTED** (~14.2k, revised after the author's critique; in `Chapters/Chapter 43.md`) |
+| 43 | Silas — Home | Feb 7, 2810 | *Ninety-Four Steps* | **written, ACCEPTED** (~14.8k, revised after the author's critique; kiss scene revised December 2026; in `Chapters/Chapter 43.md`) |
 | 44 | Silas — Home | Feb 8, 2810 | *The First One* | **written, ACCEPTED** (~13.8k; in `Chapters/Chapter 44.md`) |
 | 45 | Kevin — Home | Feb 12, 2810 | *The Inside Pocket* | **written, ACCEPTED** (~10.6k; in `Chapters/Chapter 45.md`) |
 | 46 | Hana — Home | Feb 22 and 26, 2810 | *By Feel* | **written, ACCEPTED** (~12.7k; in `Chapters/Chapter 46.md`) |
