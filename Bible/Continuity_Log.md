@@ -2,7 +2,7 @@
 
 *Every continuity slip caught by the nightly checks of the repo, gathered in one place at the author's request (December 17, 2026). This is a record of what was found and where each item stands. It is not canon and it changes no chapter. Canon lives in `Bible/OTH_Story_Bible.md`; fixes the author has already scheduled for the rewrite live in `Bible/V9_Plan.md`.*
 
-**How to use this file.** Each slip gives the night it was caught, the chapters and files involved, the lines on both sides, the fix the check suggested, and its status. Quotes were checked against the files on `main` at commit `03eea08` (December 16, 2026). Where a quote could not be found in the current file, the item says so. Add new slips at the end of Section 1 as the nightly checks find them, and change an item's status when the author rules on it or the text is fixed.
+**How to use this file.** Each slip gives the night it was caught, the chapters and files involved, the lines on both sides, the fix the check suggested, and its status. Quotes were checked against the files on `main` at commit `03eea08` (December 16, 2026), and every item was checked again at `f3a3add` (December 18, 2026), after Chapter 48 and the Epilogue were promoted. Where a quote could not be found in the current file, the item says so. Add new slips at the end of Section 1 as the nightly checks find them, and change an item's status when the author rules on it or the text is fixed.
 
 **Status words.**
 - **Open:** reported to the author, no decision yet, text unchanged.
@@ -10,7 +10,7 @@
 - **Patch file:** written up in its own file in `Patches/`, awaiting the author.
 - **Resolved:** the author kept the line and the Bible was changed to match, or the text has been fixed.
 
-**Count (December 17, 2026).** 19 slips: **14 open**, **3 in the V9 Plan**, **1 in a patch file**, **1 resolved**. Section 2 adds three name clashes (two fixed, one optional in the V9 Plan), and Section 3 adds four minor notes the checks saw but did not report.
+**Count (December 18, 2026).** 25 slips: **19 open**, **3 in the V9 Plan**, **2 in a patch file**, **1 resolved**. Section 2 adds three name clashes (two fixed, one optional in the V9 Plan), and Section 3 adds four minor notes the checks saw but did not report. Every open item, with a suggested fix, is also gathered in `Bible/V9_Plan.md`, Section 14.
 
 | Caught | Chapters | Slips | Open | V9 Plan | Patch | Resolved |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,8 @@
 | Dec 13 | 1, 43, setting file | 3 | 3 | 0 | 0 | 0 |
 | Dec 14 | 22, 33, 36, 46, 47 | 5 | 5 | 0 | 0 | 0 |
 | Dec 15 | (nothing reported) | 0 | 0 | 0 | 0 | 0 |
-| Dec 16 | 31, 33, 44, Beta 48 | 3 | 3 | 0 | 0 | 0 |
+| Dec 16 | 31, 33, 44, 48 | 3 | 2 | 0 | 1 | 0 |
+| Dec 17 | 13, 27, 40, 41, 48, Epilogue | 6 | 6 | 0 | 0 | 0 |
 
 ---
 
@@ -59,6 +60,7 @@
 - `Chapters/Chapter 42.md`: *"A first-year cut her hand on a chisel, and it came up."*
 - `Chapters/Chapter 46.md`: *"for a first-year in the Sheds who'd cut her hand on a chisel."*
 - Suggested fix: *"the shear"* in Chapters 42 and 46 (dialogue, so the author edits it).
+- Note (December 18): `Chapters/Chapter 47.md` already has Aiden say it on the minute: *"a first-year cut her hand on the shear."* So two chapters now say shear and two say chisel.
 
 **1.6 Where the "Since when" talk happened.** Status: **Open.**
 - `Chapters/Chapter 42.md`: Hana asks *"Since when"* in the tea alcove off the eleventh-floor corridor, with Kevin standing at the end of the alcove and Silas behind a door down the corridor.
@@ -93,6 +95,7 @@
 **1.11 Where Hollow Row stands.** Status: **Open.**
 - `Bible/Skyview_Setting_Detail.md`: Hollow Row is *"a terrace of older residence houses on the east side of the residence courtyard,"* on the north side near Northcourt.
 - `Chapters/Chapter 43.md`: *"He had a room of his own on the other side of the campus."*
+- Note (December 18): `Chapters/Chapter 47.md` repeats it: *"I had a room on the other side of the campus with a radiator that came on at six."*
 - Suggested fix: move Hollow Row to the south or east edge of campus in the setting file (the placement is tagged [New], so no chapter changes).
 
 ### Check of December 14, 2026 (Chapter 47 draft, now promoted)
@@ -128,22 +131,58 @@
 
 Nothing was reported.
 
-### Check of December 16, 2026 (Chapter 48 draft, in `Beta Chapters/`)
+### Check of December 16, 2026 (Chapter 48 draft, now promoted)
 
-**1.17 Silas's reply to his parents.** Status: **Open.**
-- `Beta Chapters/Chapter 48.md`, his mother: *"Oh, we weren't expecting company,"* and *"we sent you a message and you didn't answer that either."*
+*Chapter 48 was revised and promoted to `Chapters/` on December 17. Re-checked on December 18: all three slips are still in the approved chapter, so the paths below now point to `Chapters/`.*
+
+**1.17 Silas's reply to his parents.** Status: **Patch file** (`Patches/patch_ch48_mothers_message_v1.md`, December 18, which also covers the porch line *"You didn't write"* and the night line *"the one that had sat there since the twenty-second of January"*).
+- `Chapters/Chapter 48.md`, his mother: *"Oh, we weren't expecting company,"* and *"we sent you a message and you didn't answer that either."*
 - `Chapters/Chapter 44.md`: Silas did reply: *"I'm home. I'll come and see you when I can travel. I'll bring someone."*
 - Suggested fix: have her mention that reply (for example, that they didn't know who "someone" would be).
 
 **1.18 Where Silas's parents live.** Status: **Open.**
-- `Beta Chapters/Chapter 48.md`: the year the collar came they left the city: *"They found Kellow. They went,"* and his father has written *"every week, for five years."*
+- `Chapters/Chapter 48.md`: the year the collar came they left the city: *"They found Kellow. They went,"* and his father has written *"every week, for five years."*
 - `Chapters/Chapter 33.md`: *"They are alive in that city."*
 - Suggested fix: change the Chapter 33 line, or list it in the V9 Plan.
 
 **1.19 How long NOT FOR ONE was on the board.** Status: **Open.**
-- `Beta Chapters/Chapter 48.md`: Theo *"had seen it chalked on the board on the far side every day for a week."*
+- `Chapters/Chapter 48.md`: Theo *"had seen it chalked on the board on the far side every day for a week."*
 - `Chapters/Chapter 31.md` (Days Twenty-Two to Twenty-Three): Scarlett chalks it; Chapter 35 and Chapter 37 (Day Twenty-Five) have them leave.
 - Suggested fix: *"every day for three days."*
+
+### Check of December 17, 2026 (Chapter 48 as promoted, and the Epilogue)
+
+*Found in the nightly check after the revised Chapter 48 and the Epilogue draft; both are now in `Chapters/`. Added to this log on December 18 and checked against `f3a3add`.*
+
+**1.20 When and how Aiden sang on the balcony.** Status: **Open** (the year is already item S20 in `Patches/patch_setting_collisions_v1.md`; who asked is new).
+- `Chapters/Chapter 48.md`, Silas to his mother: *"Second year."* / *"About then. There was a night on a balcony, at the spring lights, and I asked him if he knew any songs."*
+- `Chapters/Chapter 13.md`: *"at the end of my first year, on the small balcony off somebody's dorm room … and somebody had asked him to play,"* and again *"on a balcony, at the end of my first year."* `Chapters/Chapter 08.md` also says *"at the end of my first year."*
+- Suggested fix: follow S20 (second year, the spring lights) in Chapters 8 and 13, and in Chapter 13 make the asker Silas (*"and I had asked him to play"*). Both are narration, so Chapter 48's dialogue can stand.
+
+**1.21 Who was awake when Silas woke.** Status: **Open.**
+- `Chapters/Chapter 48.md`, Silas: *"They told me he slept in the chair. When I woke up he was asleep in it with his mouth open."*
+- `Chapters/Chapter 41.md`: Aiden is awake in the chair, watching the letters relight, and holds Silas's hand as he wakes; Silas's first word is *"Aiden."*
+- Suggested fix: make it another morning (for example *"Some mornings when I woke he was asleep in it with his mouth open"*). Dialogue, so the author edits it.
+
+**1.22 Which of Scarlett's arms is hurt.** Status: **Open.**
+- `Chapters/Epilogue.md`: *"with her right arm strapped across her chest in a sling."*
+- `Chapters/Chapter 40.md`: *"with her left arm held tight against her chest … the sleeve of it was dark and wet from the elbow down."*
+- Suggested fix: *"left arm"* in the Epilogue (narration). The Epilogue's later *"her arm strapped across her chest"* needs no change.
+
+**1.23 Who came first on the platform.** Status: **Open.**
+- `Chapters/Epilogue.md`, Luna: *"Two people in a fortnight, out of nothing, the first of them on a concrete platform in the west in the rain."*
+- `Chapters/Chapter 27.md`, Theo: *"Two people in a fortnight. I'm the second one."* Silas, the first, came out in the greenhouse.
+- Suggested fix: *"the second of them on a concrete platform"* (narration).
+
+**1.24 How often Silas writes home.** Status: **Open.**
+- `Chapters/Chapter 48.md`, his mother: *"You send a line at midsummer and a line at the turn of the year. Your father writes to you every week. Every week, for five years. And you answer one in three."*
+- The same chapter's narration: *"written to me every week since … and I had answered about one in three."* One in three weekly letters is about seventeen a year, not two.
+- Suggested fix: keep *"one in three"* and drop the midsummer line, or keep the midsummer line and cut *"And you answer one in three"* in both places. The mother's line is dialogue, so the author edits it.
+
+**1.25 How long NOT FOR ONE had been on the board (the Epilogue).** Status: **Open** (the same problem as 1.19, a second time).
+- `Chapters/Epilogue.md` (Days Twenty-Five and Twenty-Six): *"And under them, in the corner, where it had been for a week, NOT FOR ONE."*
+- `Chapters/Chapter 31.md` (Days Twenty-Two to Twenty-Three): Scarlett writes it.
+- Suggested fix: *"where it had been for three days"* or *"since before the walk"* (narration). Fix it together with 1.19.
 
 ---
 
@@ -163,7 +202,7 @@ These were judged too small to report on the night. They are here so nothing cau
 
 **3.1 Kevin's time in Building C** (check of December 12). `Chapters/Chapter 45.md` (February 12th): *"in two weeks in Building C"* and *"every night for two weeks."* He moved out on January 24th, about nineteen days before. Close enough to leave, or *"three weeks."*
 
-**3.2 A box filed on February 7th** (check of December 12). The check noted that Chapter 46 called it *"three weeks ago"* for a box filed on February 7th (about two weeks before February 22nd). **Could not confirm:** the phrase *"three weeks"* is not in the current `Chapters/Chapter 46.md`, so it may already have been reworded.
+**3.2 A box filed on February 7th** (check of December 12). The check noted that Chapter 46 called it *"three weeks ago"* for a box filed on February 7th (about two weeks before February 22nd). **Re-checked December 18:** the lines are in `Chapters/Chapter 46.md`: *"I had done them three weeks ago, all but one box, and the one box had been done on a Wednesday night at my desk,"* and Aiden's *"That was three weeks ago."* Read that way the forms and the late box are separate, so it holds; only Aiden's line could point at the later box. Leave it.
 
 **3.3 Ost's years at the registry** (check of December 14). `Chapters/Chapter 47.md` (February 28th): *"Thirty-one in March."* `Chapters/Chapter 24.md` (December) already has Ost as a man *"who has spent thirty-one years"* in the registry. Suggested fix: *"Thirty-two in March,"* or leave Chapter 24 as a round figure.
 

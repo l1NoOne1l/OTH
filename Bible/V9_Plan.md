@@ -249,6 +249,8 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 **One line still outstanding from an applied patch:** in Chapter Twenty, Naomi's *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"* (calendar patch). Dialogue, so the author edits it by hand.
 
+**Everything still open at the end of V8** (these four slips, the later ones, every pending patch and the naming and setting rulings) is gathered in **Section 14**, with a suggested fix for each.
+
 **Already applied (for the record):** the calendar weekdays patch (Ch7, 16, 18, 20, 24), the Ch24 knees gesture patch, and the Barren year patch (3307). The Ch24 Tuesday patch is superseded.
 
 ---
@@ -389,3 +391,79 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 - Every chapter in `Chapters/` stays paste-ready: one paragraph per line, no blank lines, two trailing spaces on paragraph lines.
 - Each V9 chapter is delivered as a reading copy and a copy-paste copy in `Beta Chapters/`, and promoted only on the author's word.
+
+---
+
+## 14. Everything V8 left open: one list (December 18, 2026)
+
+*Gathered at the author's request once V8 was finished, so every open continuity slip, pending patch and naming or setting ruling sits in one place with a suggested fix. Every item was checked against the chapters on `main` at commit `f3a3add` (December 18, 2026). Nothing here changes a chapter, and nothing is applied until the author picks it. The full quotes for each slip are in `Bible/Continuity_Log.md` (numbers in the first column); each patch file has its own options.*
+
+**Edit column.** **N** is narration, which V9 can change. **D** is dialogue, which the author edits by hand. **B** is the Bible or the setting file only.
+
+### 14a. Continuity slips still in the text (24)
+
+| Log | Chapters | The slip | Suggested fix | Edit |
+|---|---|---|---|---|
+| 1.1 | 28, 42, 43, 45 | Kevin's chair: common-room table (28, 45) or the desk in his room (42, 43); found the height himself (28) or Hana measured it (45). | Common-room table; Kevin knew it was taller but not that it was made for him. **Already in Section 7, item 1.** | N |
+| 1.3 | 30, 36, 45 | The laundry boy is older than the girl of about seventeen (30, 36), but *"about fifteen"* in 45. | *"about eighteen"* in 45. **Already in Section 7, item 3.** | N |
+| 1.4 | 42, 43 | The infirmary clerk is *"a stoat in a gray cardigan,"* which is Hedley's handle. | Another detail, and perhaps another species. **Already in Section 7, item 4.** | N |
+| 1.5 | 26, 42, 46, 47 | Wren cut her hand on the shear (26, 47) or a chisel (42, 46). | *"the shear"* in 42 and 46. **Patch file:** `patch_wren_cut_v1.md`. | D |
+| 1.6 | 42, 46 | Hana remembers asking *"Since when"* in the infirmary beside Silas (46); it happened in the tea alcove with Kevin nearby (42). | Move the memory in 46 to the alcove, with Kevin there. | N |
+| 1.7 | 46 | *"six weeks"* since she ended the monitor on January 24th; it is four weeks. | *"four weeks"* or *"a month."* | N |
+| 1.8 | 45, 46 | Kevin stood outside the laundry *"last Thursday"* (46); the visit was Monday February 12th (45). | *"the Monday before last."* | N |
+| 1.9 | 1 | Aiden's *"a semester's worth"*; the Academy has three terms. | *"a term's worth."* | D |
+| 1.10 | 43, setting file | *"the middle of term"* on February 7th, early in a term that starts in late January. | *"early in term,"* in the chapter and in the setting file's table. | N, B |
+| 1.11 | 43, 47, setting file | Aiden's room is *"on the other side of the campus"* (43, 47), but Hollow Row is placed beside Northcourt. | Move Hollow Row to the south or east edge in the setting file (tagged [New]); no chapter change. | B |
+| 1.12 | 33, 47 | *"He does not have the heat-coax. He never has"* (47); Silas warms tea and stew by hand (33). | Say he has not managed it since he woke. | N |
+| 1.13 | 36, 47 | Ione: *"I said yes before you'd finished asking"* (47); she threw Naomi out and said yes after two hours (36). | Reword Ione's line, for example around the two hours in the car. | D |
+| 1.14 | 46, 47 | Aiden cold in Silas's chair *"most of a Saturday"* (47); he spent that Saturday afternoon reading to Hana (46). | Move the cold spell to Saturday evening and Sunday. | N |
+| 1.15 | 36, 47 | The Long Mole *"on the morning of the thirtieth"* and *"three times"* (47); the visit was at noon on the 27th, and Aiden had seen her once before from a skyway (36). | *"the twenty-seventh,"* and *"four times"* or no count. | N |
+| 1.16 | 22, 47 | The panel is three lateral directors and a Ministry observer (22); only three sit at the table in 47. | Put the Ministry observer in the room in 47. | N |
+| 1.17 | 44, 48 | Silas replied *"I'll bring someone"* (44); his mother says he never answered (48), and the night scene says the message sat unanswered since January 22nd. | Option A of the patch: change 48 to match 44. **Patch file:** `patch_ch48_mothers_message_v1.md`. | D, N |
+| 1.18 | 33, 48 | *"They are alive in that city"* (33); they moved to Kellow five years ago (48). | Change 33 to *"They are alive, out past the edge of that city"* or similar. | N |
+| 1.19 | 31, 48 | Theo saw NOT FOR ONE *"every day for a week"* (48); it was chalked on Day Twenty-Two or Twenty-Three, and he left on Day Twenty-Five. | *"every day for three days."* | N |
+| 1.20 | 8, 13, 48 | The balcony song: end of first year, somebody asked him to play (8, 13); second year, the spring lights, Silas asked (48). | Second year and the spring lights in 8 and 13 (setting patch S20), and *"I had asked him to play"* in 13. | N |
+| 1.21 | 41, 48 | *"When I woke up he was asleep in it"* (48); Aiden was awake and holding his hand when Silas woke (41). | Make it another morning, for example *"Some mornings when I woke he was asleep in it."* | D |
+| 1.22 | 40, Epilogue | Scarlett's *"right arm strapped"* (Epilogue); her left arm was hurt (40). | *"left arm"* in the Epilogue. | N |
+| 1.23 | 27, Epilogue | *"the first of them on a concrete platform"* (Epilogue); Theo says *"I'm the second one"* (27), and Silas came out in the greenhouse. | *"the second of them."* | N |
+| 1.24 | 48 | His mother says he sends *"a line at midsummer and a line at the turn of the year"* and also that he answers one in three weekly letters; the narration agrees with one in three. | Keep one count: drop the midsummer line, or drop *"one in three"* in both places. | D |
+| 1.25 | 31, Epilogue | NOT FOR ONE *"where it had been for a week"* on Day Twenty-Five (Epilogue). | *"for three days"* or *"since before the walk"*; fix with 1.19. | N |
+
+**Also still open, smaller:**
+- **Chapter 20,** left over from the applied calendar patch: Naomi's *"a decision like Friday's"* should read *"like yesterday's."* (D)
+- **Log 3.1,** Chapter 45: Kevin's *"two weeks in Building C"*; it was about nineteen days. Leave, or *"three weeks."* (N)
+- **Log 3.3,** Chapters 24 and 47: Ost has *"thirty-one years"* at the registry in December and *"Thirty-one in March."* Use *"Thirty-two in March,"* or read Chapter 24 as a round figure. (D)
+- **Log 3.4,** Chapter 47: Aiden remembers *"a woman with a scraped face who opened the door"*; the check thought the Chapter 38 meeting was in a lane. Not yet checked line by line.
+
+### 14b. Patch files waiting for a ruling (9)
+
+| Patch | What is still open | Recommended in the file |
+|---|---|---|
+| `patch_wren_cut_v1.md` | Log 1.5. | *"the shear"* in Chapters 42 and 46. |
+| `patch_ch48_mothers_message_v1.md` | Log 1.17: three places in Chapter 48. | Option A: Chapter 48 follows Chapter 44. |
+| `patch_silas_door_number_v1.md` | Silas's door is *"the third one"* (Ch24) and *"The fourth door, at the end"* (Ch42). | Option A: *"the last one"* in Chapter 24. |
+| `patch_home_side_knowledge_v1.md` | Hana's *"Silas went five hundred years. So did the boy."* (Ch36) is still in the text. The Chapter 38 leaks are gone from the accepted chapter. Theo's Bible entry still says the storage opens if Silas dies. | Cut the two sentences (D); fix Theo's entry on the next Bible update. |
+| `patch_base_magic_color_v1.md` | Kael's *"gentle blue thread"* (Ch1) and Hana's *"deep blue containment magic"* (Ch6). | White in Chapter 1; drop the color in Chapter 6. |
+| `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
+| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | Option A: the later chapters are canon. Settle the layout before blocking the bed scenes (Section 4). |
+| `patch_vulpes_lease_vs_fenn_v1.md` | Eighty-one years of lease (from 2728) against a linen-draper's at the address in 2734. | Option A: the linen-draper's was the family's tenant. |
+| `patch_setting_collisions_v1.md` | Recommended and waiting: S2, S6, S7, S8, S11, S13, S14, S15, S17, S19 and S20. **Rulings needed:** S16 (the Barren City compass) and S21 (the fig in the greenhouse). S5 follows the suite patch. | Item by item; the file recommends B for S16 and A for S21. |
+
+**Closed, for the record:** `patch_barren_year_v1.md`, `patch_calendar_weekdays_v1.md` (but for the Chapter 20 line above) and `patch_ch24_knees_gesture_v1.md` are applied; `patch_ch24_tuesday_weekday_v1.md` is superseded. The two bank files (`v9_banked_moments_v1.md`, `v9_natural_speech_bank_v1.md`) are V9 work already listed in 2b and Section 8.
+
+### 14c. Naming and setting rulings
+
+1. **The dome (new canon, Chapter 48 only).** The city's protective dome appears for the first time in the last chapter. Nothing earlier contradicts it, and Chapter 8's *"a heatwave's leftovers"* fits the Bible's note that the heatwave weakened it. **Suggested:** plant it once early on each side, lightly: a Home line in Silas's first chapters (the city edge, or a news item), and a Barren line from Lucas or Scarlett about the old shield that failed. Where, and how much the Barren side knows, is the author's call.
+2. **The pizzeria Luca's** (Ch2, Ch8, Ch15, Ch16 and the setting file) sounds like Lucas. Optional (2h). Rename it, or keep it.
+3. **Building A becomes Northcourt** in Chapters 1 and 5 (adopted in Bible v33). Apply in V9; no ruling needed.
+4. **Chapter One's heading** is `# **CHAPTER ONE**`; every other chapter uses `# Chapter One — Title`. Bring it into line in V9; it needs a title.
+5. **Hollow Row's placement** (log 1.11): a setting-file change only.
+6. **Northcott becomes Vossworth, and Elara Voss becomes Elara Holt** (ruled, 2i): V9 only. No action in V8.
+7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
+8. **The fox-surname beat** (2j) has five invented details, A to E, for the author to keep or strike.
+9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
+10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."*
+
+### 14d. Decisions already listed elsewhere in this plan
+
+For completeness, these wait on the author and are written up where they stand: the rain scene's four questions (2a); the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e); Silas's one ordinary future and the thing he never tells anyone (Section 3, items 2 and 7); and how the time between the sides is explained (2f).
