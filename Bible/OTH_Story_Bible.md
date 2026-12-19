@@ -1107,7 +1107,7 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 
 ## NOVEL REVISION PROTOCOL (v9 full-manuscript overhaul — standing rules)
 
-**Pacing and bulk:** every scene gets the expansion treatment — long paragraphs, slow turns, interiority and sensory texture between dialogue beats. Benchmark growth +50–90% on revision passes. No time skips within chapters without approval.
+**Pacing and bulk:** every scene gets the expansion treatment — long paragraphs, slow turns, interiority and sensory texture between dialogue beats. **V9 length policy (author, December 19, 2026; replaces the old +50–90% benchmark):** growth only for the pre-tear chapters (1–7) and chapters under 8,000 words; every other chapter gets the cinematic line pass with no growth target; soft ceiling of about 15,000 words as a check, not a cut target; no whole-book total. See `Bible/V9_Plan.md`, Section 15, item 2. No time skips within chapters without approval.
 
 **Reveal discipline:** the reader learns Silas is Elected ONLY at the gold-collar moment in Chapter One.
 

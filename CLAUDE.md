@@ -147,8 +147,12 @@ the copy-paste copy replaces it.
   exempt (the Kevin interlude ran ~5.4k by design).
 - **The length target is a guide, not a quota (author, November 2026).** A chapter
   ends when its job is done. Never pad to reach a number; padding made Chapter 37
-  confusing. Bulk comes from fuller scenes, never from extra ones.
-- Revision passes typically grow a chapter by **+50–90%**.
+  confusing. Bulk comes from fuller scenes, never from extra ones (new scenes
+  and chapters only when the author commissions them).
+- **V9 length policy (author, December 19, 2026):** growth only for the pre-tear chapters (1–7) and chapters under 8,000 words; every other chapter gets the cinematic line pass with no growth target. **Soft ceiling:** a chapter over
+  about 15,000 words gets a *does each scene earn its place?* check (a check,
+  not a cut target). **No whole-book total;** the book is not for public
+  release. Full ruling in `Bible/V9_Plan.md`, Section 15, item 2.
 
 ## Voice differentiation (hard rule)
 
