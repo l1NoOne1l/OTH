@@ -67,6 +67,8 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 These must be in the early or middle chapters before the climax can work. Some are already on the page.
 
+**V9 reminder (author, December 2026): check this table before revising every chapter up to Chapter 39.** V8 wrote the climax (Ch40) and the hospital (Ch41) before any of these mechanics were planted, so the reader meets most of them for the first time at the moment they matter. In V9, plant each one in the chapter chosen for it, and when a chapter that holds a plant is revised, make sure the plant survives the rewrite. The same check sits in the line pass (Section 11).
+
 | Plant | Status |
 |---|---|
 | **Aiden can heal** | **On the page** (Ch26 Wren; Ch32 it does not rise for Samuel). Classified Advanced. |
@@ -76,7 +78,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **Rook is a construct**, held in Silas's collar and called out from it, not a separate machine | **Half on the page already:** Chapter Twenty-Three has Rook come *"out of storage into my palm with its rotors already turning"*, and Chapter Twenty-Five has Silas catch it and *"let it fold away"*. So the reader has seen it live in the collar. **What is missing is the word *construct*** (that Rook is made by the collar, not a machine kept in it). Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Show Rook **coming out of the collar** and **going back into it** at least once, so the reader knows it lives there. That makes both later beats read without explanation: Rook shimmering away when the collar goes dark, and Rook simply being back in the collar when Silas wakes. Ties to the dark-collar plant above. |
 | **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **Not planted.** One casual mention before the climax. |
 | **A collar dims when its holder is unconscious** (as distinct from dark at death) | **Not planted.** Needed for the hospital scene (9-b). One casual moment earlier: someone asleep or ill with their name faint. |
-| **Theo has heard about Aiden** before meeting him | Partly there; Silas has talked about home in the hotel (Ch33). Make sure Aiden's name reaches Theo. |
+| **Theo has heard about Aiden** before meeting him | **DONE IN V8 (checked December 18, 2026).** In Chapter Twenty-Seven, at the potato rounds, Silas tells Theo about the bakery Saturdays: *"Aiden went in. I waited outside, mostly,"* and *"I thought he was waving at Aiden."* **V9: keep these lines through the Ch27 rewrite** (they are dialogue, so the author edits them by hand), and decide whether one mention is enough for Theo to know Aiden at the reunion, or whether Silas's talk of home in the hotel (Ch33) should name him again. |
 
 ---
 
@@ -243,7 +245,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 *Found in the continuity check of Chapters 42 to 44 and the Chapter 45 draft. The author has said to fix these in the V9 pass, not now.*
 
 1. **Where Kevin's chair stood, and how he learned it was taller.** Chapters 28 and 45 put it at the long table in the common room (Chapter 45: the pale square *"by the window, at the corner of the table"*). Chapters 42 and 43 put it at the desk under the window in Kevin's room (Chapter 43: *"a pale place on the floor under the desk"*). Chapter 28 has Kevin find the extra height himself (*"I sat in Marcus's once by mistake"*); Chapter 45 says he sat in it for two months *"without knowing"* until Hana measured it. **Pick one place and one moment**, then make the other chapters agree. Suggested: the common-room table, as in Chapters 28 and 45; Kevin knew it was taller but not that it was made for him, which Chapter 42 already half-says (*"Maybe he made it for whoever"*).
-2. **Kevin's magic.** Chapter 45 has *"I cast in practicals."* **Kept, at the author's word;** the Bible now says Kevin has magic and almost never uses it (Section III, Kevin). V9 can plant this earlier if wanted. Nothing else to fix.
+2. **Kevin's magic.** Chapter 45 has *"I cast in practicals."* **Kept, at the author's word;** the Bible now says Kevin has magic and almost never uses it (Section III, Kevin). **DONE IN V8 (checked December 18, 2026):** the early plant already exists. In Chapter Twelve Kevin warms the kettle for Hana with *"a small, casual heat-coax... done one-handed and without looking."* **V9: keep that moment through the Ch12 rewrite**, and consider softening Kevin's *"I don't, otherwise"* in Chapter 45 so it reads as an exception for feeding someone rather than a contradiction of Ch12 (flagged in the ChatGPT review).
 3. **The laundry boy's age.** Chapters 30 and 36 make him a little older than the girl at the drain, who is about seventeen. Chapter 45 says *"He's about fifteen."* Suggested: *"about eighteen"* in Chapter 45.
 4. **The infirmary lobby clerk.** Chapters 42 and 43 describe *"a stoat in a gray cardigan."* The gray cardigan is Hedley's handle at the Office (`Bible/Cast_Handles.md`, rule 2). Give the clerk another detail. There are also three stoats close together (the clerk, the physiotherapist and the girl at the drain); consider a different species for the clerk.
 
@@ -270,6 +272,8 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 ## 9. The reunion and the climax, and the rewrite of *View Into the Future*
 
 *From the reunion notes. These chapters are not written yet; Section 0-b of the Bible governs the order. Recorded here because V9 has to plant for them (2d) and because **View Into the Future is itself a V9 item**.*
+
+**MOSTLY DONE IN V8 (checked December 18, 2026).** V8 wrote these chapters (Ch37 to Ch41), following the reunion notes. On the page: the jailbreak and convergence (Ch37, Ch38); *"You need to watch where you're going"* (Ch38); the suppression weapon going wrong (Ch40, Hana: *"it is a suppression thing, it is suppressing him"*); Theo as lookout (Ch40); *"Aiden. Let Lucas take him"* (Ch40); *"I just got you back"* before the collar fades (Ch40); Rook vanishing, the resuscitation, the dim collar relighting letter by letter, and the specialist forcing the storage (Ch40, Ch41). **Still V9 work:** (1) the *View Into the Future* rewrite below, which still has the old title, generic voices and blocking that does not match Ch40; (2) **every plant the climax depends on** (2d): Rook as a construct, a collar dimming, a collar going dark at death, resuscitation existing and costing a fortune, and the suppression weapon. In V8 each of these first appears at the climax or after it. **V9 reminder (author): think about these plants actively in every chapter before the climax, so they are not forgotten a second time.** When Ch37 to Ch41 are themselves revised, keep the beats listed above.
 
 **The shape:** *I found you. I'm taking you home. I'm losing you again.* The middle stage must have room, so the injury is a **second loss**, not the continuation of the first.
 
@@ -337,7 +341,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ## 10. Collisions between the notes and the Bible (author to rule)
 
-1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number.
+1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number. **Moot in V8 (December 18, 2026):** the chapters as written use the real day count.
 2. **Rook "shimmers into nothing." RULED: Rook is a construct** held in Silas's collar. It shimmers away when Silas dies and is **back in his Director's storage, as if it never left,** when he is resuscitated; it never reappears in the air on its own. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius). **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine (being carried, set down on a table, put in a bag).
 3. **Sole device.** The attachment notes mention *a charger where Aiden leaves his devices*, *a password*, and *Aiden sends Silas things during class*. Under the sole-device rule there are no devices to charge. Sending things during class works **through the collar**; drop the charger.
 4. **Aiden's healing is already established** (Ch26, Ch32). The notes' advice to establish it is satisfied; the remaining work is to show him **pushing it past its limit**, and to keep his *only for someone else's hurt* trait in mind (thread 26). Silas dying in his hands is the ultimate *someone else's hurt*.
@@ -371,6 +375,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Narration in the moment:** no narrator-to-reader framing or hindsight.
 - **Plain-word findings:** the reader follows every finding on first read.
 - **Everyday magic in every chapter**, both timelines. The standing request dates from Chapter Twenty-Eight, so **earlier chapters may need a spell or two added**.
+- **Plant check per chapter (author, December 2026):** before revising any chapter up to Chapter 39, look at the 2d plants table. If the chapter is where a plant goes, put it in; if it already holds one (Kevin's heat-coax in Ch12, Aiden's name in Ch27, Rook coming out of the collar in Ch23 and Ch25), keep it through the rewrite.
 - **Canon sweep per chapter:** sole device; double-tap and holographic panes; Deluxe gold static and flat; Tree-choosing and Network Election never cross; base magic white unless elemental; no Director features for anyone without a Director; banned sky language; retired cadences, phrase and word; the reserved knees gesture; meta-references.
 
 ---
