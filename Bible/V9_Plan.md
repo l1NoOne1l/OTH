@@ -467,7 +467,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
 8. **The fox-surname beat** (2j) has five invented details, A to E, for the author to keep or strike.
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
-10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."*
+10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3).
 
 ### 14d. Decisions already listed elsewhere in this plan
 
@@ -485,7 +485,13 @@ For completeness, these wait on the author and are written up where they stand: 
    - **B3, floor and soft ceiling.** 8,000–10,000 words for ordinary chapters, 12,000+ for major ones, as in `CLAUDE.md`. Any chapter over about **15,000** gets a *does each scene earn its place?* check (in V8: 24, 29). A check, not a cut target.
    - **C1, no whole-book total.** The author: the book is not for public release, so its overall length does not matter.
    - **D2, where the words come from.** Fuller existing scenes, the scenes already commissioned in this plan, and the structural plan in **Section 16**. Nothing else new without approval.
-3. **The ending.** The Bible hands *sealing against hope* (thread 53) to **"V9 or a sequel"**, and standalone or series is undecided (Quick Start). This plan never says whether V9 keeps the ending as it is, extends it, or changes it. **Decide before the pass reaches Chapter 41.**
+3. **The ending.** The Bible hands *sealing against hope* (thread 53) to **"V9 or a sequel"**, and standalone or series is undecided (Quick Start). This plan never says whether V9 keeps the ending as it is, extends it, or changes it. **RULED (author, December 21, 2026): A2 + B1 + C1 + D1 + E1 + F1.** The ending stays; one gap is repaired.
+   - **A2, a series.** V9 is the first book, and a later book picks up at Ferrow Halt.
+   - **B1, Chapter 48 keeps its last line:** *"Do you think Luna knows we got home?"*
+   - **C1, the Epilogue keeps its cliffhanger:** *"How many can you take?"*
+   - **D1, the household never learns that Silas lived.** Scarlett and Lucas believe he died; Luna refuses to decide. No sign reaches them anywhere in V9. *To confirm with the author:* whether this also binds the later book.
+   - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **Still open:** who decided, and on what grounds.
+   - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
 4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **Confirm** whether anyone else is redesigned, or correct the Quick Start wording on the next Bible update.
 5. **The calendar shift after the rescue (extends 2e).** Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
 6. **Resuscitation planted early collides with Chapter 41.** If V9 plants resuscitation before the climax (2d, 9-c), Aiden's narration in Ch41, *"I had not known you could be brought back at all, for any price,"* no longer holds. Either change that line (narration, so V9 can) or plant it where Aiden would plausibly have missed it.
