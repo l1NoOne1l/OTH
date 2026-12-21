@@ -154,14 +154,54 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **Then a Christmas scene, on the page:** Aiden, Hana and Silas together, or Aiden and Silas alone. **By this point Aiden or Silas has already said how he feels, and that confession happens on the page, not in the background.** Which of them says it, and where, is the author's to decide when the scene is brainstormed. (This is consequence, not new seeding, so it sits within the romance rule.)
 
-**What the shift touches (check every one in V9):**
-- **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays will change with the month**; redo the calendar patch (`patch_calendar_weekdays_v1.md`) for the new month.
+**RULED (author, December 21, 2026): A1 + B1.** Everything moves back **exactly four weeks (28 days)**, not a calendar month, so **every weekday stays the same**. Silas is unconscious for **one week** and in hospital for ten days after waking. Where the older notes below differ, this table wins.
+
+| Chapters | Event | V8 | V9 |
+|---|---|---|---|
+| 1 | Chapter One | Wed Oct 25 | **Wed Sep 27** |
+| 3 | The practice court | Thu Oct 26 | **Thu Sep 28** |
+| 4 | Outreach (Elara) | Sat Oct 28 | **Sat Sep 30** |
+| 5 | Building C; the suitemates move in | Wed Nov 1 | **Wed Oct 4** |
+| 6 | Opens; the Exhibition follows | Nov 15; Nov 19–20 | **Oct 18; Oct 22–23** |
+| 7 | Opens; the tear | Nov 22; Sun Dec 3 | **Oct 25; Sun Nov 5** |
+| 9, 12, 14 | The first days without him | Dec 3, 4, 6 | **Nov 5, 6, 8** |
+| 16, 18 | Theo vanishes; Naomi's visit | Sat Dec 9 | **Sat Nov 11** |
+| 20 | Thornfield | Sun Dec 10 | **Sun Nov 12** |
+| 22, 24 | The Office | Dec 14, 15 | **Nov 16, 17** |
+| 26 | The Sheds; the bakery dinner | Dec 16–17 | **Nov 18–19** |
+| 28 | The bakery reopens on Tuesday | Dec 18–19 | **Nov 20–21** |
+| 30 | Fell Street, first visit | Dec 20–21 | **Nov 22–23** |
+| 32 | The gate; the Marigold | Dec 23–24 | **Nov 25–26** |
+| 34 | Bench Four | Dec 25–27 | **Nov 27–29** |
+| 36, 39 | The Long Mole; the crossing | Dec 27–30; Dec 30–31 | **Nov 29–Dec 2; Dec 2–3** |
+| 38, 40 | Home before dawn | Sun Dec 31 | **Sun Dec 3** |
+| 41 | Silas wakes | Sun Jan 21 (21 days) | **Sun Dec 10 (7 days)** |
+| 42 | Hana ends the monitor; Kevin moves out | Jan 22–24 | **Dec 11–13** |
+| 43 | Discharge; the confession at home | Wed Feb 7 (17 days awake) | **Wed Dec 20 (10 days awake)** |
+| 44 | Thornfield | Thu Feb 8 | **Thu Dec 21** |
+| new | The Christmas scene | none | **about Mon Dec 25** |
+| 45 | Kevin at the laundry | Mon Feb 12 | **Mon Jan 15, 2810** |
+| 46 | Hana's clinic and lab | Feb 22, 26 | **Jan 25, 29** |
+| 47 | The review | Wed Feb 28 | **Wed Jan 31** |
+| 48 | Kellow; the digest | Mar 17, 21 | **Feb 17, 21** |
+
+**What follows from the table (to handle chapter by chapter):**
+1. **Hospital lengths, Chapters 41 to 48.** Every *"three weeks,"* *"twenty-one days,"* *"seventeen days,"* *"thirty-eight days"* and the like is recomputed. In Ch42 the promised *"ten days"* should become about a week, so the discharge can still run late over the paperwork as it does in Ch43. Dialogue is the author's to edit.
+2. **Aiden's review.** The threshold moves from the second week of January to the **first week of December**, so *"four weeks of being boring"* becomes about three. The letter reaches the dormitory on **Fri Dec 8**, Kevin brings it on **Sat Dec 9**, and its log runs **Nov 18 to Dec 7**. That removes the V8 slip where it counted days after it was delivered. The *"seven weeks"* he carries it (Ch47) still holds.
+3. **The next threshold and panel sitting** move from April and March to **March and February**. Naomi's supervision *until June* can stay.
+4. **Hana's *"six weeks"* since ending the monitor (Ch46) becomes correct,** which closes continuity slip 1.7 without an edit.
+5. **Gaps that change length.** Ch45 now falls almost four weeks after Ch44 instead of four days, and it falls before the winter term starts in late January. Check Kevin's *"two weeks in Building C"* (now about five) and anything that assumes classes. Ch48's green buds and *"Coming again in April"* now sit in February.
+6. **Chapters 32 to 39 lose the Christmas break** that empties the campus. Tied to the Chapter 34 decision.
+7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
+
+**What the shift touches (the older list; check every one in V9):**
+- **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays do not change** (the shift is exactly four weeks), so the calendar patch does not need redoing.
 - **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it would move to late November and lose Christmas, unless the author prefers another fix. **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
 - **The term and the break:** term ending on Friday the 22nd, the empty campus, the Sheds open over the break. In November term is still running, so the campus will not be empty; several Home scenes lean on that emptiness.
 - **Aiden's January threshold** (the second week of January) becomes the second week of December, or is re-dated.
 - **The Barren day count** (Day One about December 3rd/4th) moves with it; nothing on the Barren side names a month, so only the Bible's mapping changes.
 - **Ione's sea wall** is a winter-storm job ("two or three nights a winter"); late November still works.
-- **Naomi's February review** stays where it is, or moves to January.
+- **Naomi's February review** moves to January 31st.
 - **The Bible's timeline (Section II) and chapter map** are re-dated in the same pass.
 
 ## 3. Making the reader attached to Silas (pre-tear chapters)
@@ -493,7 +533,7 @@ For completeness, these wait on the author and are written up where they stand: 
    - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; any new dialogue needs the author's approval.
    - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
 4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **Confirm** whether anyone else is redesigned, or correct the Quick Start wording on the next Bible update.
-5. **The calendar shift after the rescue (extends 2e).** Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
+5. **The calendar shift after the rescue (extends 2e). RULED (author, December 21, 2026): A1 + B1; the full date table is in 2e.** The original note: Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
 6. **Resuscitation planted early collides with Chapter 41.** If V9 plants resuscitation before the climax (2d, 9-c), Aiden's narration in Ch41, *"I had not known you could be brought back at all, for any price,"* no longer holds. Either change that line (narration, so V9 can) or plant it where Aiden would plausibly have missed it.
 7. **The [New] setting details.** `Bible/Skyview_Setting_Detail.md` carries **50 [New] tags**: details the author adopted that are not yet on the page (index in its Section 14). Decide whether V9 works some in. Several bear on the plot: **the campus lamps that read collars**, the **touch-plates by lecture-room doors that log absences** (both matter to Aiden's welfare flag), **the rule against casting on the Spine**, the Porters' Lodges and the night porters.
 8. **Gaps in the sweep banks.** `Patches/v9_natural_speech_bank_v1.md` covers only **Chapters 15 to 30**. Chapters 1 to 14 and 31 to 34 were never banked (Chapter 12 alone has two announced-speech hits on the `CLAUDE.md` pattern). Extend the bank, or run the sweep chapter by chapter during the pass. (The pets sweep needs no extension: Chapters 37 to 48, the Epilogue and the front matter have no hits.)
