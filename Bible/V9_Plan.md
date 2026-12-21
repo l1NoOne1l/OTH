@@ -191,12 +191,20 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 3. **The next threshold and panel sitting** move from April and March to **March and February**. Naomi's supervision *until June* can stay.
 4. **Hana's *"six weeks"* since ending the monitor (Ch46) becomes correct,** which closes continuity slip 1.7 without an edit.
 5. **Gaps that change length.** Ch45 now falls almost four weeks after Ch44 instead of four days, and it falls before the winter term starts in late January. Check Kevin's *"two weeks in Building C"* (now about five) and anything that assumes classes. Ch48's green buds and *"Coming again in April"* now sit in February.
-6. **Chapters 32 to 39 lose the Christmas break** that empties the campus. Tied to the Chapter 34 decision.
+6. **The Landing Day break replaces the Christmas break. RULED (author, December 21, 2026).** The Academy has a week-long break from the close of classes on **Fri Nov 24** to **Sun Dec 3**, with classes back on Mon Dec 4. Its holiday is **Landing Day, Monday November 27th**, the anniversary of the first colonists reaching Areth, kept across the whole city.
+   - **What it saves:** the empty campus, the eleven people at dinner, the quiet Sheds and the free bench days in Chapters 32 to 39.
+   - **Chapter 34:** Landing Day morning at the bench. The greetings, the goose lunch, the clerk who comes in on his day off, and the porter's joke about last year's goose all stay, with the holiday's name changed. Kevin's *"It's Boxing Day. Or it was"* becomes the day after Landing Day.
+   - **Chapter 36:** the bank shut *"for the holiday"* and *"the day after a holiday"* now mean Landing Day. That scene falls on Wed Nov 29, two days after it, so check the wording.
+   - **Chapters 28, 30 and 32:** *"the break"* and *"term had finished on Friday"* become the Landing Day break. Term itself still ends on Fri Dec 22.
+   - **Plant it early:** one light mention in the pre-tear chapters, so the holiday is familiar before Chapter 34.
+   - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
+   - **Still the author's:** what people say to each other on the day, and any customs beyond the goose.
+   - **The Christmas scene with Silas home is now the only Christmas in the book.**
 7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
 
 **What the shift touches (the older list; check every one in V9):**
 - **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays do not change** (the shift is exactly four weeks), so the calendar patch does not need redoing.
-- **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it would move to late November and lose Christmas, unless the author prefers another fix. **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
+- **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it moves to late November and becomes **Landing Day** (item 6 above). **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
 - **The term and the break:** term ending on Friday the 22nd, the empty campus, the Sheds open over the break. In November term is still running, so the campus will not be empty; several Home scenes lean on that emptiness.
 - **Aiden's January threshold** (the second week of January) becomes the second week of December, or is re-dated.
 - **The Barren day count** (Day One about December 3rd/4th) moves with it; nothing on the Barren side names a month, so only the Bible's mapping changes.
