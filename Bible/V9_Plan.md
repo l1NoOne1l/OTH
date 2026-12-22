@@ -125,7 +125,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **RULED (author, December 22, 2026): where the name Vossworth comes from.**
 - The family **did not always have the name**. An ancestor who became rich decided it was a good name to pass down, much as a royal family does, and it has been passed down ever since.
-- **A few generations later they lost everything.** **Nobody in the family agrees how, and it stays a mystery** (author's ruling): Silas's father says it was a debt, his grandmother swears it was land. No chapter settles it. **The name was the only thing saved.**
+- **A few generations later they lost everything.** **Nobody in the family agrees how, and it stays a mystery** (author's ruling): Silas's father says it was a debt, his grandmother always swore it was land. No chapter settles it. **The name was the only thing saved.**
 - By the time Silas is born, a Vossworth sells cloth by the yard in the fourth-tier covered market (Ch48).
 - **It is funny and sad at once:** a grand name on a market stall.
 - **It makes people uneasy,** more so because Silas is Empowered and Elected. Strangers hear old money on top of the gold collar and assume he was born to it.
