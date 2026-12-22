@@ -121,6 +121,25 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **RULED (author, December 2026): Theo and Silas notice that their surnames both mean fox.** *Vulpes* is Latin for fox and *Voss* is Low German for fox, so two main characters carry fox-meaning surnames. The author wants the two of them to comment on it; the beat is planned in **2j**. The Bible's line calling Vulpes *"the only species-based surname in the book"* needs updating on the next Bible update the author asks for.
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
+**RULED (author, December 22, 2026): the fur and the glow are two separate things.**
+- **The fur:** Silas was **born** with the cream and purple fur, and **both his parents have it**. Chapter 48's *"white like mine"* line about his father is rewritten to match.
+- **The glow:** it came in **at sixteen, when the leaf that bled to purple chose him**. His parents do not have it.
+- **At rest** it is slightly noticeable but **casts no light**, so it does not break the household's light discipline.
+- **When he uses magic** it flares and does cast light, brighter with the complexity of the spell: a soft glow for repair, a bright one for Void.
+- The glow is purple and belongs to **him**. The spell itself keeps its own color (base magic stays white).
+
+### 2k. The suite-mates' designs, and slips to clear with them (author, December 22, 2026)
+
+**RULED:**
+- **Kevin is a Highland bull:** big and shaggy, with wide horns that sweep out and then up. **Keep the motif of angling his head to the side when he goes through a door.** Replaces *minotaur* (13 mentions, early chapters) and *goat* (Ch26, Ch28 twice, Ch32).
+- **Marcus is an otter,** and the easygoing one who makes the coffee. Replaces the blue jay (beak, wings, feathers, claws) in Ch1, 5, 7 and 15.
+- **Dex is quiet in every chapter,** and is **no longer a bird**. Replaces the eagle in Ch1, 5, 7 and 15, and the talkative Dex of Ch7, 12 and 15. *Species: still to be chosen.*
+
+**Slips found in the same search:**
+- **Kevin's collar reads *"K. VALE"* in Ch3.** Vale is Aiden's surname; his is Aldridge. Collars also carry first names only (2h).
+- **Kevin's home** is three hundred miles away (Ch5) or four days by shuttle (Ch32). *Still to be decided.*
+- **The suite's layout** (mezzanine hall or four-door hallway; `patch_suite_and_suitemates_v1.md`). *Still to be decided.*
+
 ### 2j. Silas and Theo's fox surnames (author, December 2026)
 
 **The request, in the author's words:** *"can we have Theo and Silas comment on how their last names mean 'fox' in different languages?"* **V9 only.** In V8 the name is Northcott, which does not mean fox, so the current chapters stay as they are.
@@ -540,7 +559,7 @@ For completeness, these wait on the author and are written up where they stand: 
    - **D1, the household never learns that Silas lived.** Scarlett and Lucas believe he died; Luna refuses to decide. No sign reaches them anywhere in V9. **This covers V9 only; book two reveals it** (author, December 21, 2026), so V9 must leave that reveal possible.
    - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; any new dialogue needs the author's approval.
    - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
-4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **Confirm** whether anyone else is redesigned, or correct the Quick Start wording on the next Bible update.
+4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **ANSWERED (author, December 22, 2026):** Silas, Kevin, Marcus and Dex. See 2i and 2k.
 5. **The calendar shift after the rescue (extends 2e). RULED (author, December 21, 2026): A1 + B1; the full date table is in 2e.** The original note: Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
 6. **Resuscitation planted early collides with Chapter 41.** If V9 plants resuscitation before the climax (2d, 9-c), Aiden's narration in Ch41, *"I had not known you could be brought back at all, for any price,"* no longer holds. Either change that line (narration, so V9 can) or plant it where Aiden would plausibly have missed it.
 7. **The [New] setting details.** `Bible/Skyview_Setting_Detail.md` carries **50 [New] tags**: details the author adopted that are not yet on the page (index in its Section 14). Decide whether V9 works some in. Several bear on the plot: **the campus lamps that read collars**, the **touch-plates by lecture-room doors that log absences** (both matter to Aiden's welfare flag), **the rule against casting on the Spine**, the Porters' Lodges and the night porters.
