@@ -51,11 +51,13 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 
 **Pays forward to:** Chapter Thirty-Three, where Silas lists **the rain** first among the things he misses about home.
 
-**Still open (answer before drafting):**
-1. **The line Silas says**, and whether the repeat is word for word or changed.
-2. **Which chapter, and when**, and what they were doing out in the rain.
-3. **Whose POV.** Aiden's (the dry hoodie, the wet floor, where he is sitting) or Silas's (who would misattribute what the *"What?"* means).
-4. **Whether the drying unit comes into it.** Chapter One has Silas stepping into a drying alcove after a shower.
+**RULED (author, December 22, 2026): the four open questions.**
+1. **The line, and the repeat: the words change.** Aiden does the butler voice as they come in dripping (one of the extra uses 2i asks for). With the wet shirt over his head, Silas says the **honest** version: the joke stings a little. Aiden: ***"What?"*** Silas tells the **funny** version instead: a rich ancestor who picked a grand fox name, and a family that now sells cloth. **Aiden works out the sting himself** and stops; Silas asks for the voice back. The reader knows what Aiden did not hear. *The lines themselves are the author's.*
+2. **When: Saturday, October 14 (V9 calendar), on the way back from the bakery,** between Chapters Five and Six, probably in a new chapter (Section 16). It puts one of the Saturday croissant walks on the page; V8 only remembers them after the tear. Samuel is behind the counter and Theo is only a boy on a stool: background, not named, nothing pointed at. Kevin, Marcus and Dex already live in the suite, so Aiden walks past them to Silas's bed and nobody comments.
+3. **POV: Silas.** He assumes the shirt muffled him; the reader may suspect another reason. **After the tear, Aiden remembers one piece of it,** as a fragment (Section 3, *Flashbacks after the tear*). Which chapter is to be decided.
+4. **The drying unit: both.** Aiden tells him to use it and Silas keeps talking, dripping on the carpet, because he would rather finish the conversation. He uses it afterward, which gives the scene its ending.
+
+**The rain itself: the one hard rain (author's ruling).** Chapter Thirty-Three has Silas remember Skyview's December rain as *"soft, not hard."* That line stands. This one is a sudden downpour in October, unlike the usual rain, which is why they are caught out and why the day is remembered.
 
 ### 2b. Lucas names base magic (Day One or Day Two)
 
@@ -559,7 +561,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14d. Decisions already listed elsewhere in this plan
 
-For completeness, these wait on the author and are written up where they stand: the rain scene's four questions (2a); the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e); Silas's one ordinary future and the thing he never tells anyone (Section 3, items 2 and 7); and how the time between the sides is explained (2f).
+For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e); Silas's one ordinary future and the thing he never tells anyone (Section 3, items 2 and 7); and how the time between the sides is explained (2f).
 
 ---
 
