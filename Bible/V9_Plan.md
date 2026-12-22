@@ -126,6 +126,8 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **The glow:** it came in **at sixteen, when the leaf that bled to purple chose him**. His parents do not have it.
 - **At rest** it is slightly noticeable but **casts no light**, so it does not break the household's light discipline.
 - **When he uses magic** it flares and does cast light, brighter with the complexity of the spell: a soft glow for repair, a bright one for Void.
+- **Keep it out of the Chapter One mirror scene.** The mirror comes before the gold-collar reveal, so the glow is first mentioned after it.
+- **It fades after the rescue:** almost gone in the hospital, then slowly returning as his magic does.
 - The glow is purple and belongs to **him**. The spell itself keeps its own color (base magic stays white).
 
 ### 2k. The suite-mates' designs, and slips to clear with them (author, December 22, 2026)
@@ -133,12 +135,17 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 **RULED:**
 - **Kevin is a Highland bull:** big and shaggy, with wide horns that sweep out and then up. **Keep the motif of angling his head to the side when he goes through a door.** Replaces *minotaur* (13 mentions, early chapters) and *goat* (Ch26, Ch28 twice, Ch32).
 - **Marcus is an otter,** and the easygoing one who makes the coffee. Replaces the blue jay (beak, wings, feathers, claws) in Ch1, 5, 7 and 15.
-- **Dex is quiet in every chapter,** and is **no longer a bird**. Replaces the eagle in Ch1, 5, 7 and 15, and the talkative Dex of Ch7, 12 and 15. *Species: still to be chosen.*
+- **Dex is quiet in every chapter,** and is **no longer a bird**. Replaces the eagle in Ch1, 5, 7 and 15, and the talkative Dex of Ch7, 12 and 15. **He is a hedgehog:** small and prickly, and he curls up when bothered. *"Stockier"* in Ch1 and Ch7 needs a check against his new size.
 
 **Slips found in the same search:**
 - **Kevin's collar reads *"K. VALE"* in Ch3.** Vale is Aiden's surname; his is Aldridge. Collars also carry first names only (2h).
-- **Kevin's home** is three hundred miles away (Ch5) or four days by shuttle (Ch32). *Still to be decided.*
-- **The suite's layout** (mezzanine hall or four-door hallway; `patch_suite_and_suitemates_v1.md`). *Still to be decided.*
+- **Kevin's home. RULED: three hundred miles away, about a day by shuttle.** Ch32's *"four days away by shuttle"* changes; the joke about the shuttle seats stays, with the species swapped.
+- **The suite's layout. RULED: the big hall with the mezzanine, in every chapter,** to show the true scale of the suite. It is the whole top floor: a double-height hall, one long glass wall, Kevin's, Dex's and Silas's rooms on the ground level, Marcus's on the mezzanine, one bathroom for four (Skyview file 6.3, Version A).
+  - **To rewrite:** every scene built on the four-door hallway. The main ones are Ch18 (Kevin at the shut door), Ch24 (Hana's first sight of the suite, and the room itself), Ch28, Ch42 (the packing) and Ch43 (Silas comes home). Check Ch12, 32, 37, 44, 45 and 46 for smaller mentions.
+  - **Keep in the new layout:** Silas's shut door as the thing everyone walks past, the lavender shelf, the long low table and its chairs, the shelf of mugs, and the skillet.
+  - **Ch24's line about the building's standard rooms** and Ch42 and Ch43's *third floor* change to the top floor.
+  - `patch_silas_door_number_v1.md` no longer applies in V9, because there is no numbered row of doors.
+  - **Block the bed scenes (Section 4) and the rain scene (2a) in this layout.**
 
 ### 2j. Silas and Theo's fox surnames (author, December 2026)
 
@@ -303,7 +310,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 |---|---|---|
 | `patch_base_magic_color_v1.md` | Kael's blue thread (Ch1) and Hana's deep blue containment magic (Ch6) should be **white** under the base-magic rule. The hearth-lattice's gold (Ch10, Ch11) reads as firelight and is probably fine. | Make the two non-elemental casts white. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. **Matters for the bed motif:** the room layout has to be settled before the bed scenes are blocked. |
+| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | **RULED for V9 (December 22, 2026); see 2k.** The mezzanine hall, otter Marcus, quiet hedgehog Dex, Highland bull Kevin. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
 | `patch_setting_collisions_v1.md` | Twenty-one setting collisions found while compiling `Skyview_Setting_Detail.md`: Silas's building, floor and lifts; Hana's home and lab; where the Academy sits; the Barren compass; the laundry sign; the balcony year; the fig. | Item by item; S16 (Barren compass) and S21 (the fig) need a ruling. S1, S3, S4, S9, S10, S12 and S18 are adopted. |
 
@@ -517,7 +524,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | `patch_home_side_knowledge_v1.md` | Hana's *"Silas went five hundred years. So did the boy."* (Ch36) is still in the text. The Chapter 38 leaks are gone from the accepted chapter. Theo's Bible entry still says the storage opens if Silas dies. | Cut the two sentences (D); fix Theo's entry on the next Bible update. |
 | `patch_base_magic_color_v1.md` | Kael's *"gentle blue thread"* (Ch1) and Hana's *"deep blue containment magic"* (Ch6). | White in Chapter 1; drop the color in Chapter 6. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | Option A: the later chapters are canon. Settle the layout before blocking the bed scenes (Section 4). |
+| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | **RULED for V9 (December 22, 2026); see 2k.** |
 | `patch_vulpes_lease_vs_fenn_v1.md` | Eighty-one years of lease (from 2728) against a linen-draper's at the address in 2734. | Option A: the linen-draper's was the family's tenant. |
 | `patch_setting_collisions_v1.md` | Recommended and waiting: S2, S6, S7, S8, S11, S13, S14, S15, S17, S19 and S20. **Rulings needed:** S16 (the Barren City compass) and S21 (the fig in the greenhouse). S5 follows the suite patch. | Item by item; the file recommends B for S16 and A for S21. |
 
