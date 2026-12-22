@@ -121,6 +121,16 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **RULED (author, December 2026): Theo and Silas notice that their surnames both mean fox.** *Vulpes* is Latin for fox and *Voss* is Low German for fox, so two main characters carry fox-meaning surnames. The author wants the two of them to comment on it; the beat is planned in **2j**. The Bible's line calling Vulpes *"the only species-based surname in the book"* needs updating on the next Bible update the author asks for.
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
+**RULED (author, December 22, 2026): where the name Vossworth comes from.**
+- The family **did not always have the name**. An ancestor who became rich decided it was a good name to pass down, much as a royal family does, and it has been passed down ever since.
+- **A few generations later they lost everything.** The cause is long forgotten (a debt, a land dispute, or something like it; *exact version still to be decided*). **The name was the only thing saved.**
+- By the time Silas is born, a Vossworth sells cloth by the yard in the fourth-tier covered market (Ch48).
+- **It is funny and sad at once:** a grand name on a market stall.
+- **It makes people uneasy,** more so because Silas is Empowered and Elected. Strangers hear old money on top of the gold collar and assume he was born to it.
+- **Aiden does not know at the start.** His butler voice (*"Royal bodyguards giving you trouble, Mr. ...?"*) lands on Silas **very slightly**. Keep it to a flicker in the lobby, and let the paragraph after Ebon says the name explain it. Both come after the gold-collar reveal, so the reveal is safe. *When Aiden finds out is still to be decided.*
+- **It fits the timeline:** the city is about two hundred years old, which leaves room for a fortune made early and lost a few generations on.
+- **It adds weight to his father signing both names** on every letter, which is already in Ch1 and Ch48.
+
 **RULED (author, December 22, 2026): the fur and the glow are two separate things.**
 - **The fur:** Silas was **born** with the cream and purple fur, and **both his parents have it**. Chapter 48's *"white like mine"* line about his father is rewritten to match.
 - **The glow:** it came in **at sixteen, when the leaf that bled to purple chose him**. His parents do not have it.
