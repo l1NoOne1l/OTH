@@ -121,6 +121,32 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **RULED (author, December 2026): Theo and Silas notice that their surnames both mean fox.** *Vulpes* is Latin for fox and *Voss* is Low German for fox, so two main characters carry fox-meaning surnames. The author wants the two of them to comment on it; the beat is planned in **2j**. The Bible's line calling Vulpes *"the only species-based surname in the book"* needs updating on the next Bible update the author asks for.
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
+**RULED (author, December 22, 2026): the fur and the glow are two separate things.**
+- **The fur:** Silas was **born** with the cream and purple fur, and **both his parents have it**. Chapter 48's *"white like mine"* line about his father is rewritten to match.
+- **The glow:** it came in **at sixteen, when the leaf that bled to purple chose him**. His parents do not have it.
+- **At rest** it is slightly noticeable but **casts no light**, so it does not break the household's light discipline.
+- **When he uses magic** it flares and does cast light, brighter with the complexity of the spell: a soft glow for repair, a bright one for Void.
+- **Keep it out of the Chapter One mirror scene.** The mirror comes before the gold-collar reveal, so the glow is first mentioned after it.
+- **It fades after the rescue:** almost gone in the hospital, then slowly returning as his magic does.
+- The glow is purple and belongs to **him**. The spell itself keeps its own color (base magic stays white).
+
+### 2k. The suite-mates' designs, and slips to clear with them (author, December 22, 2026)
+
+**RULED:**
+- **Kevin is a Highland bull:** big and shaggy, with wide horns that sweep out and then up. **Keep the motif of angling his head to the side when he goes through a door.** Replaces *minotaur* (13 mentions, early chapters) and *goat* (Ch26, Ch28 twice, Ch32).
+- **Marcus is an otter,** and the easygoing one who makes the coffee. Replaces the blue jay (beak, wings, feathers, claws) in Ch1, 5, 7 and 15.
+- **Dex is quiet in every chapter,** and is **no longer a bird**. Replaces the eagle in Ch1, 5, 7 and 15, and the talkative Dex of Ch7, 12 and 15. **He is a hedgehog:** small and prickly, and he curls up when bothered. *"Stockier"* in Ch1 and Ch7 needs a check against his new size.
+
+**Slips found in the same search:**
+- **Kevin's collar reads *"K. VALE"* in Ch3.** Vale is Aiden's surname; his is Aldridge. Collars also carry first names only (2h).
+- **Kevin's home. RULED: three hundred miles away, about a day by shuttle.** Ch32's *"four days away by shuttle"* changes; the joke about the shuttle seats stays, with the species swapped.
+- **The suite's layout. RULED: the big hall with the mezzanine, in every chapter,** to show the true scale of the suite. It is the whole top floor: a double-height hall, one long glass wall, Kevin's, Dex's and Silas's rooms on the ground level, Marcus's on the mezzanine, one bathroom for four (Skyview file 6.3, Version A).
+  - **To rewrite:** every scene built on the four-door hallway. The main ones are Ch18 (Kevin at the shut door), Ch24 (Hana's first sight of the suite, and the room itself), Ch28, Ch42 (the packing) and Ch43 (Silas comes home). Check Ch12, 32, 37, 44, 45 and 46 for smaller mentions.
+  - **Keep in the new layout:** Silas's shut door as the thing everyone walks past, the lavender shelf, the long low table and its chairs, the shelf of mugs, and the skillet.
+  - **Ch24's line about the building's standard rooms** and Ch42 and Ch43's *third floor* change to the top floor.
+  - `patch_silas_door_number_v1.md` no longer applies in V9, because there is no numbered row of doors.
+  - **Block the bed scenes (Section 4) and the rain scene (2a) in this layout.**
+
 ### 2j. Silas and Theo's fox surnames (author, December 2026)
 
 **The request, in the author's words:** *"can we have Theo and Silas comment on how their last names mean 'fox' in different languages?"* **V9 only.** In V8 the name is Northcott, which does not mean fox, so the current chapters stay as they are.
@@ -191,12 +217,20 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 3. **The next threshold and panel sitting** move from April and March to **March and February**. Naomi's supervision *until June* can stay.
 4. **Hana's *"six weeks"* since ending the monitor (Ch46) becomes correct,** which closes continuity slip 1.7 without an edit.
 5. **Gaps that change length.** Ch45 now falls almost four weeks after Ch44 instead of four days, and it falls before the winter term starts in late January. Check Kevin's *"two weeks in Building C"* (now about five) and anything that assumes classes. Ch48's green buds and *"Coming again in April"* now sit in February.
-6. **Chapters 32 to 39 lose the Christmas break** that empties the campus. Tied to the Chapter 34 decision.
+6. **The Landing Day break replaces the Christmas break. RULED (author, December 21, 2026).** The Academy has a week-long break from the close of classes on **Fri Nov 24** to **Sun Dec 3**, with classes back on Mon Dec 4. Its holiday is **Landing Day, Monday November 27th**, the anniversary of the first colonists reaching Areth, kept across the whole city.
+   - **What it saves:** the empty campus, the eleven people at dinner, the quiet Sheds and the free bench days in Chapters 32 to 39.
+   - **Chapter 34:** Landing Day morning at the bench. The greetings, the goose lunch, the clerk who comes in on his day off, and the porter's joke about last year's goose all stay, with the holiday's name changed. Kevin's *"It's Boxing Day. Or it was"* becomes the day after Landing Day.
+   - **Chapter 36:** the bank shut *"for the holiday"* and *"the day after a holiday"* now mean Landing Day. That scene falls on Wed Nov 29, two days after it, so check the wording.
+   - **Chapters 28, 30 and 32:** *"the break"* and *"term had finished on Friday"* become the Landing Day break. Term itself still ends on Fri Dec 22.
+   - **Plant it early:** one light mention in the pre-tear chapters, so the holiday is familiar before Chapter 34.
+   - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
+   - **Still the author's:** what people say to each other on the day, and any customs beyond the goose.
+   - **The Christmas scene with Silas home is now the only Christmas in the book.**
 7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
 
 **What the shift touches (the older list; check every one in V9):**
 - **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays do not change** (the shift is exactly four weeks), so the calendar patch does not need redoing.
-- **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it would move to late November and lose Christmas, unless the author prefers another fix. **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
+- **Chapter Thirty-Four is set on Christmas Day** (Hollis, the dining-hall goose, *"Happy Christmas"*); it moves to late November and becomes **Landing Day** (item 6 above). **Chapter Thirty-Six** (Marisa's Saturday, Boxing Day pie) moves likewise.
 - **The term and the break:** term ending on Friday the 22nd, the empty campus, the Sheds open over the break. In November term is still running, so the campus will not be empty; several Home scenes lean on that emptiness.
 - **Aiden's January threshold** (the second week of January) becomes the second week of December, or is re-dated.
 - **The Barren day count** (Day One about December 3rd/4th) moves with it; nothing on the Barren side names a month, so only the Bible's mapping changes.
@@ -276,7 +310,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 |---|---|---|
 | `patch_base_magic_color_v1.md` | Kael's blue thread (Ch1) and Hana's deep blue containment magic (Ch6) should be **white** under the base-magic rule. The hearth-lattice's gold (Ch10, Ch11) reads as firelight and is probably fine. | Make the two non-elemental casts white. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | Option A: the later chapters are canon. **Matters for the bed motif:** the room layout has to be settled before the bed scenes are blocked. |
+| `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | **RULED for V9 (December 22, 2026); see 2k.** The mezzanine hall, otter Marcus, quiet hedgehog Dex, Highland bull Kevin. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
 | `patch_setting_collisions_v1.md` | Twenty-one setting collisions found while compiling `Skyview_Setting_Detail.md`: Silas's building, floor and lifts; Hana's home and lab; where the Academy sits; the Barren compass; the laundry sign; the balcony year; the fig. | Item by item; S16 (Barren compass) and S21 (the fig) need a ruling. S1, S3, S4, S9, S10, S12 and S18 are adopted. |
 
@@ -490,7 +524,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | `patch_home_side_knowledge_v1.md` | Hana's *"Silas went five hundred years. So did the boy."* (Ch36) is still in the text. The Chapter 38 leaks are gone from the accepted chapter. Theo's Bible entry still says the storage opens if Silas dies. | Cut the two sentences (D); fix Theo's entry on the next Bible update. |
 | `patch_base_magic_color_v1.md` | Kael's *"gentle blue thread"* (Ch1) and Hana's *"deep blue containment magic"* (Ch6). | White in Chapter 1; drop the color in Chapter 6. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | Option A: the later chapters are canon. Settle the layout before blocking the bed scenes (Section 4). |
+| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | **RULED for V9 (December 22, 2026); see 2k.** |
 | `patch_vulpes_lease_vs_fenn_v1.md` | Eighty-one years of lease (from 2728) against a linen-draper's at the address in 2734. | Option A: the linen-draper's was the family's tenant. |
 | `patch_setting_collisions_v1.md` | Recommended and waiting: S2, S6, S7, S8, S11, S13, S14, S15, S17, S19 and S20. **Rulings needed:** S16 (the Barren City compass) and S21 (the fig in the greenhouse). S5 follows the suite patch. | Item by item; the file recommends B for S16 and A for S21. |
 
@@ -532,7 +566,7 @@ For completeness, these wait on the author and are written up where they stand: 
    - **D1, the household never learns that Silas lived.** Scarlett and Lucas believe he died; Luna refuses to decide. No sign reaches them anywhere in V9. **This covers V9 only; book two reveals it** (author, December 21, 2026), so V9 must leave that reveal possible.
    - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; any new dialogue needs the author's approval.
    - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
-4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **Confirm** whether anyone else is redesigned, or correct the Quick Start wording on the next Bible update.
+4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **ANSWERED (author, December 22, 2026):** Silas, Kevin, Marcus and Dex. See 2i and 2k.
 5. **The calendar shift after the rescue (extends 2e). RULED (author, December 21, 2026): A1 + B1; the full date table is in 2e.** The original note: Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
 6. **Resuscitation planted early collides with Chapter 41.** If V9 plants resuscitation before the climax (2d, 9-c), Aiden's narration in Ch41, *"I had not known you could be brought back at all, for any price,"* no longer holds. Either change that line (narration, so V9 can) or plant it where Aiden would plausibly have missed it.
 7. **The [New] setting details.** `Bible/Skyview_Setting_Detail.md` carries **50 [New] tags**: details the author adopted that are not yet on the page (index in its Section 14). Decide whether V9 works some in. Several bear on the plot: **the campus lamps that read collars**, the **touch-plates by lecture-room doors that log absences** (both matter to Aiden's welfare flag), **the rule against casting on the Spine**, the Porters' Lodges and the night porters.
