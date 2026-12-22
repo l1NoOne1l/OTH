@@ -47,6 +47,8 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 
 **Where it sits:** pre-tear, so it falls under the **original seeding rules** (subtle, deniable, Silas observing and misattributing). The ban on new tells applies to chapters written after the tear, not to the V9 rewrite of pre-tear material. Keep it inside the reveal discipline.
 
+**RULED (author, December 22, 2026): this is where Aiden learns about the name Vossworth** (2i): the lost fortune, the name being all that was saved, and so what his butler voice has been landing on. He stops doing it; Silas asks for it back. Keep it as unceremonious as the rest of the scene. The scene therefore comes after Chapter One and before the tear.
+
 **Pays forward to:** Chapter Thirty-Three, where Silas lists **the rain** first among the things he misses about home.
 
 **Still open (answer before drafting):**
@@ -123,11 +125,13 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **RULED (author, December 22, 2026): where the name Vossworth comes from.**
 - The family **did not always have the name**. An ancestor who became rich decided it was a good name to pass down, much as a royal family does, and it has been passed down ever since.
-- **A few generations later they lost everything.** The cause is long forgotten (a debt, a land dispute, or something like it; *exact version still to be decided*). **The name was the only thing saved.**
+- **A few generations later they lost everything.** **Nobody in the family agrees how, and it stays a mystery** (author's ruling): Silas's father says it was a debt, his grandmother swears it was land. No chapter settles it. **The name was the only thing saved.**
 - By the time Silas is born, a Vossworth sells cloth by the yard in the fourth-tier covered market (Ch48).
 - **It is funny and sad at once:** a grand name on a market stall.
 - **It makes people uneasy,** more so because Silas is Empowered and Elected. Strangers hear old money on top of the gold collar and assume he was born to it.
-- **Aiden does not know at the start.** His butler voice (*"Royal bodyguards giving you trouble, Mr. ...?"*) lands on Silas **very slightly**. Keep it to a flicker in the lobby, and let the paragraph after Ebon says the name explain it. Both come after the gold-collar reveal, so the reveal is safe. *When Aiden finds out is still to be decided.*
+- **Aiden does not know at the start.** His butler voice (*"Royal bodyguards giving you trouble, Mr. ...?"*) lands on Silas **very slightly**. Keep it to a flicker in the lobby, and let the paragraph after Ebon says the name explain it. Both come after the gold-collar reveal, so the reveal is safe.
+- **Aiden finds out in the rain scene (2a), before the tear** (author's ruling). It brings the two of them closer before Silas is taken. Kellow (Ch48) was considered and set aside as too near the ending.
+- **The butler voice carries on afterward.** Aiden stops once he knows, Silas asks for it back, and it becomes a habit the two of them share. **V8 uses the voice only in Chapter One,** so V9 needs at least one more use between Chapter One and the rain scene, and at least one after it.
 - **It fits the timeline:** the city is about two hundred years old, which leaves room for a fortune made early and lost a few generations on.
 - **It adds weight to his father signing both names** on every letter, which is already in Ch1 and Ch48.
 
