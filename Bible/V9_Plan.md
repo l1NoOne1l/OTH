@@ -105,7 +105,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - Elsewhere in V9, wherever someone outside the circle addresses a main character directly, use the rule.
 - **Silas comments on his name in Chapter One** (author request): a new paragraph after Ebon's *"Mr. Northcott"*, **accepted and promoted** to `Chapters/Chapter 01.md` (December 2026). In the same Beta, Aiden's first line in the lobby is now *"Royal bodyguards giving you trouble, Mr. Northcott?"* in a put-on butler's voice (author request), a friendly exception to the address rule. Background in the Bible's Silas entry.
 - Use the surnames where formal address or the news would use them, sparingly; collars stay first-name only.
-- Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**; rename it if the author wants.
+- Optional, from the same pass: the Eldergrove pizzeria **Luca's** (Ch2, Ch8, Ch15, Ch16) sounds like **Lucas**. **RULED (author, December 22, 2026): in V9 it becomes Gino's,** and its owner Luca becomes **Gino**. That covers the name in all four chapters and *Luca's grandfather* on the carved sign (Ch2). V8 keeps Luca's; the setting file and Bible change on the next update the author asks for.
 
 ### 2i. Silas's new design and the surname Vossworth (author, December 2026)
 
@@ -547,9 +547,9 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 ### 14c. Naming and setting rulings
 
 1. **The dome (new canon, Chapter 48 only).** The city's protective dome appears for the first time in the last chapter. Nothing earlier contradicts it, and Chapter 8's *"a heatwave's leftovers"* fits the Bible's note that the heatwave weakened it. **Suggested:** plant it once early on each side, lightly: a Home line in Silas's first chapters (the city edge, or a news item), and a Barren line from Lucas or Scarlett about the old shield that failed. Where, and how much the Barren side knows, is the author's call.
-2. **The pizzeria Luca's** (Ch2, Ch8, Ch15, Ch16 and the setting file) sounds like Lucas. Optional (2h). Rename it, or keep it.
+2. **The pizzeria Luca's** (Ch2, Ch8, Ch15, Ch16 and the setting file) sounds like Lucas. **Ruled December 22, 2026: Gino's in V9** (2h).
 3. **Building A becomes Northcourt** in Chapters 1 and 5 (adopted in Bible v33). Apply in V9; no ruling needed.
-4. **Chapter One's heading** is `# **CHAPTER ONE**`; the others use `# Chapter Two` or `# Chapter Fifteen — Title`. Bring it into line in V9; it needs a title. **Chapters Two to Fourteen and Chapter Sixteen have no title either** (checked December 22, 2026).
+4. **Chapter One's heading** is `# **CHAPTER ONE**`; the others use `# Chapter Two` or `# Chapter Fifteen — Title`. Bring it into line in V9. **RULED (author, December 22, 2026): Chapter One is titled *Face Down*,** after the way Silas leaves his collar, chosen because it gives nothing away before the gold-collar reveal. The V9 heading is `# Chapter One — Face Down`. **Chapters Two to Fourteen and Chapter Sixteen have no title either; each gets one as it is rewritten,** so agree a title with the author as part of each of those chapters.
 5. **Hollow Row's placement** (log 1.11): a setting-file change only.
 6. **Northcott becomes Vossworth, and Elara Voss becomes Elara Holt** (ruled, 2i): V9 only. No action in V8.
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
