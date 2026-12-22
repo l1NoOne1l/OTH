@@ -124,7 +124,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **Vossworth is the fourth main-cast V surname:** Vega, Vulpes, Vale, Vossworth, with Vance, Voss and Voidheart nearby. The Bible's surnames section already lists V as a sound to avoid.
 
 **RULED (author, December 22, 2026): where the name Vossworth comes from.**
-- The family **did not always have the name**. An ancestor who became rich decided it was a good name to pass down, much as a royal family does, and it has been passed down ever since.
+- The family **did not always have the name**. An ancestor who became rich decided it was a good name to pass down, much as a royal family does, and it has been passed down ever since. They chose it because *Voss* means fox (2j, ruling C).
 - **A few generations later they lost everything.** **Nobody in the family agrees how, and it stays a mystery** (author's ruling): Silas's father says it was a debt, his grandmother always swore it was land. No chapter settles it. **The name was the only thing saved.**
 - By the time Silas is born, a Vossworth sells cloth by the yard in the fourth-tier covered market (Ch48).
 - **It is funny and sad at once:** a grand name on a market stall.
@@ -174,17 +174,17 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 1. **Theo asks for the rest of the name.** In his house Silas was only ever *the Elected*, and his collar shows only the first name. Asking is his to do, which fits Ch27's turn from Silas answering for Theo to Theo leading.
 2. **Silas gives it: Vossworth.** In Silas's narration the name carries what it carries at home: old money, a sound that makes people careful of him, his father signing both names. One or two long sentences, no more.
 3. **Theo hears the fox in it,** because his own name has one. He offers his family's version of *Vulpes* as something his father said at the counter, not as a lesson.
-4. **Silas answers with his:** *Voss* is fox too, from his father's side. Whatever the V9 Chapter One name paragraph plants about Vossworth is what Silas draws on here, so this pays it off instead of explaining it for the first time.
+4. **Silas answers with his:** *Voss* is fox too, German, and the ancestor who got rich picked it for that reason (ruling C below). Whatever the V9 Chapter One name paragraph plants about Vossworth is what Silas draws on here, so this pays it off instead of explaining it for the first time.
 5. **A small, plain response from Theo,** and back to the pan. Nobody makes it mean fate. The change of state is in Silas: a name that makes people wary turns, in Theo's mouth, into a word about foxes, and he finds he likes it said that way. Keep it to a handful of exchanges.
 
 **Voice notes:** Silas's narration stays long and sensory (potato drying on his hands, the pan, the heat off the cooking surface), with no explaining of etymology in narration beyond what Theo or he says aloud. Theo is thirteen, direct and observant; he quotes his father, he does not lecture. No magic for Theo. Check the line against the bans: no contrast-correction, no announced speech, no bare *"Okay."* to close it.
 
-**Details invented for this plan (the author's to keep or strike):**
-- **A.** The trigger: Theo asking because his father only ever called Silas *the Elected*.
-- **B.** Samuel having a family saying about *Vulpes* meaning fox, which Theo repeats.
-- **C.** Silas knowing what *Voss* means through his father's side of the family.
-- **D.** **Naming real languages on the page.** No chapter so far names a real-world language (only the Odyssey exists as a real text). The beat can say *Latin* and *German* outright, or keep them unnamed (*"the old book language," "the old coast word"*). The author decides.
-- **E.** One candidate closing line for Theo, in his register: *"So we're both fox twice."* Use it, change it or drop it when the chapter is drafted.
+**RULED (author, December 22, 2026): the five details.**
+- **A. Kept.** Theo asks because his father only ever called Silas *the Elected*.
+- **B. Kept.** Samuel had a family saying about *Vulpes* meaning fox, which Theo repeats. *The saying itself is still to be written.*
+- **C. Changed.** The rich ancestor **chose** *Vossworth* because *Voss* means fox: a fox who picked a grand way of saying *fox's estate* (2i). Silas knows it as part of the family's story about the name, and Theo finds it funny.
+- **D. The real languages are named:** Latin for *Vulpes*, German for *Voss*. Everyone's families came from Earth, so the languages can exist.
+- **E. Kept for now:** Theo's closing line, *"So we're both fox twice."* The author may reword it when the scene is drafted.
 
 **Depends on:** the V9 Chapter One name paragraph (2i), which has to give Vossworth its background first.
 
@@ -549,11 +549,11 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 1. **The dome (new canon, Chapter 48 only).** The city's protective dome appears for the first time in the last chapter. Nothing earlier contradicts it, and Chapter 8's *"a heatwave's leftovers"* fits the Bible's note that the heatwave weakened it. **Suggested:** plant it once early on each side, lightly: a Home line in Silas's first chapters (the city edge, or a news item), and a Barren line from Lucas or Scarlett about the old shield that failed. Where, and how much the Barren side knows, is the author's call.
 2. **The pizzeria Luca's** (Ch2, Ch8, Ch15, Ch16 and the setting file) sounds like Lucas. Optional (2h). Rename it, or keep it.
 3. **Building A becomes Northcourt** in Chapters 1 and 5 (adopted in Bible v33). Apply in V9; no ruling needed.
-4. **Chapter One's heading** is `# **CHAPTER ONE**`; every other chapter uses `# Chapter One — Title`. Bring it into line in V9; it needs a title.
+4. **Chapter One's heading** is `# **CHAPTER ONE**`; the others use `# Chapter Two` or `# Chapter Fifteen — Title`. Bring it into line in V9; it needs a title. **Chapters Two to Fourteen and Chapter Sixteen have no title either** (checked December 22, 2026).
 5. **Hollow Row's placement** (log 1.11): a setting-file change only.
 6. **Northcott becomes Vossworth, and Elara Voss becomes Elara Holt** (ruled, 2i): V9 only. No action in V8.
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
-8. **The fox-surname beat** (2j) has five invented details, A to E, for the author to keep or strike.
+8. **The fox-surname beat** (2j) had five invented details, A to E. **All five ruled December 22, 2026** (2j).
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
 10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3).
 
