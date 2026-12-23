@@ -15,6 +15,8 @@
 
 ## Chapter changes
 
+**Two of these are spoken dialogue,** which the author edits by hand: change 1 (Chapter Eleven, line 115) and change 4 (Chapter Ten, line 31).
+
 ### 1. Chapter Eleven, Silas's confession (line 115)
 
 The order is reversed. Chapters Three and Six both wrap Void around force, and it has to be that way: the Void must touch the shield first.
@@ -115,3 +117,5 @@ Silas warms something and "the white comes up out of my palms". Chapters Twenty-
 Also needing the new shield color: the Bible's Elect car notes (lines 63 and 148), Silas's magic entry (line 329) and the "warm white light" entry (line 655).
 
 Also needing the new rule: the "Everyday magic" entry in the same section, and the rules line near the top of `Skyview_Setting_Detail.md` (line 16).
+
+`CLAUDE.md` also states the old rule under "Hard canon rules" ("Base magic is always white", with shields and containment staying white). It needs the same update, or future sessions will follow the old rule.
