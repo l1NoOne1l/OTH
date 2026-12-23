@@ -322,7 +322,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 | Patch | The problem | Recommended |
 |---|---|---|
-| `patch_base_magic_color_v1.md` | Kael's blue thread (Ch1) and Hana's deep blue containment magic (Ch6) should be **white** under the base-magic rule. The hearth-lattice's gold (Ch10, Ch11) reads as firelight and is probably fine. | Make the two non-elemental casts white. |
+| `patch_base_magic_color_v1.md` | Kael's blue thread (Ch1) and Hana's deep blue containment magic (Ch6) were filed as collisions under the old base-magic rule. **Superseded by Bible v35:** spells have their own colors, so both stay as written. | None. Use `patch_spell_colors_and_void_look_v1.md` instead. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
 | `patch_suite_and_suitemates_v1.md` | Ch5/7/12/15 vs Ch18/24: Marcus a blue jay vs an otter; Dex talkative vs near-silent; the suite a mezzanine with a glass wall vs a hallway of four doors; Kevin a *minotaur* in Ch15 vs a goat everywhere else. | **RULED for V9 (December 22, 2026); see 2k.** The mezzanine hall, otter Marcus, quiet hedgehog Dex, Highland bull Kevin. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | The Vulpes have held number eleven for eighty-one years (from 2728), but it was a linen-draper's in 2734. | Option A: the linen-draper's was the family's tenant before they began baking. |
@@ -464,7 +464,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Plain-word findings:** the reader follows every finding on first read.
 - **Everyday magic in every chapter**, both timelines. The standing request dates from Chapter Twenty-Eight, so **earlier chapters may need a spell or two added**.
 - **Plant check per chapter (author, December 2026):** before revising any chapter up to Chapter 39, look at the 2d plants table. If the chapter is where a plant goes, put it in; if it already holds one (Kevin's heat-coax in Ch12, Aiden's name in Ch27, Rook coming out of the collar in Ch23 and Ch25), keep it through the rewrite.
-- **Canon sweep per chapter:** sole device; double-tap and holographic panes; Deluxe gold static and flat; Tree-choosing and Network Election never cross; base magic white unless elemental; no Director features for anyone without a Director; banned sky language; retired cadences, phrase and word; the reserved knees gesture; meta-references.
+- **Canon sweep per chapter:** sole device; double-tap and holographic panes; Deluxe gold static and flat; Tree-choosing and Network Election never cross; spell colors match the spell (Bible v35); no Director features for anyone without a Director; banned sky language; retired cadences, phrase and word; the reserved knees gesture; meta-references.
 
 ---
 

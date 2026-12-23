@@ -13,7 +13,7 @@ Everything the manuscript says about what Skyview and Eldergrove Academy look li
 - **[New]**: invented for this file to fill a gap, and **adopted at the author's word** ("go with your recommendations," December 13, 2026). Not yet on the page. Safe to use in new chapters; the author can still overrule any of it.
 - **[Flag S#]**: two or more chapters disagree. The collision and its options are written out in `Patches/patch_setting_collisions_v1.md` under that number. **No chapter has been changed.**
 
-**Rules this file does not override:** the Director collar is the only device (Hana's implants excepted); base magic is white unless shaped into an element; the sky is always ordinary; no pets or ordinary animals (birds are fine); the Tree is alive in 2809. Where this file and the Bible disagree on canon, the Bible wins.
+**Rules this file does not override:** the Director collar is the only device (Hana's implants excepted); a spell's color matches the spell, and unshaped base magic is white (Bible v35); the sky is always ordinary; no pets or ordinary animals (birds are fine); the Tree is alive in 2809. Where this file and the Bible disagree on canon, the Bible wins.
 
 ---
 
