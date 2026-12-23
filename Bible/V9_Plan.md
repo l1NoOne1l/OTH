@@ -144,7 +144,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 - **When he uses magic** it flares and does cast light, brighter with the complexity of the spell: a soft glow for repair, a bright one for Void.
 - **Keep it out of the Chapter One mirror scene.** The mirror comes before the gold-collar reveal, so the glow is first mentioned after it.
 - **It fades after the rescue:** almost gone in the hospital, then slowly returning as his magic does.
-- The glow is purple and belongs to **him**. The spell itself keeps its own color (base magic stays white).
+- The glow is purple and belongs to **him**. The spell itself keeps **the color of the spell** (Bible v35), so a white repair or a pale yellow shield does not turn purple. Void's dark violet is the spell's own color, separate from the glow.
 
 ### 2k. The suite-mates' designs, and slips to clear with them (author, December 22, 2026)
 
@@ -194,7 +194,15 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **The ruling:** Silas's rescue, his hospital stay and his recovery all happen **before Christmas**. The way to get there is to **move the whole calendar back by one month**: the story starts in **September instead of October**, the tear falls in **early November instead of December 3rd**, and everything after it slides back a month with it. The environment barely changes: it still turns cold, the leaves still turn orange and fall, and it still snows a good deal, all before the rescue.
 
-**Then a Christmas scene, on the page:** Aiden, Hana and Silas together, or Aiden and Silas alone. **By this point Aiden or Silas has already said how he feels, and that confession happens on the page, not in the background.** Which of them says it, and where, is the author's to decide when the scene is brainstormed. (This is consequence, not new seeding, so it sits within the romance rule.)
+**Then a Christmas scene, on the page:** Aiden, Hana and Silas together, or Aiden and Silas alone. **By this point Aiden or Silas has already said how he feels, and that confession happens on the page, not in the background.** (This is consequence, not new seeding, so it sits within the romance rule.)
+
+**RULED (author, December 23, 2026): the confession and the Christmas scene.**
+- **The confession stays as written in Chapter Forty-Three:** Silas says it first, on the edge of his bed, the day he comes home (Dec 20 in V9). Aiden laughs from relief, Silas misreads it, Aiden says it back.
+- **Who is in the Christmas scene: Silas, Aiden and Hana,** the original three together again.
+- **What happens: Silas takes them for Hana's fig-and-honey gelato** (Section 3, item 2). It is his Christmas present to both of them, in the freezing cold, with his stick, and Hana gets to be right. This is the chapter where the gelato plan pays off.
+- **POV: Hana,** after two Silas chapters in a row (Ch43, Ch44).
+- **The eleven minutes** (Section 3, item 7) come up here: she raises them, he starts to answer, and says something else. She does not notice why; the reader does.
+- **Suggested, not ruled:** Aiden uses the butler voice here, the one use after the rescue that 2i asks for (holding the shop door).
 
 **RULED (author, December 21, 2026): A1 + B1.** Everything moves back **exactly four weeks (28 days)**, not a calendar month, so **every weekday stays the same**. Silas is unconscious for **one week** and in hospital for ten days after waking. Where the older notes below differ, this table wins.
 
@@ -259,7 +267,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 *From the attachment notes. These guide what the pre-tear chapters (Prologue to Chapter Seven) spend their words on.*
 
 1. **Let him be enjoyable to be around**, not only burdened. Moments where nothing is wrong: teasing Aiden, annoying Hana on purpose, a ridiculous opinion, getting competitive over something trivial, a useless skill he is proud of, a food preference everyone mocks, a habit Kevin discovers after moving in, laughing too hard at something stupid. **The goal is presence, not comic relief.**
-2. **Give him one ordinary future the reader can picture**: a place, a restaurant he and Aiden keep meaning to try, a plant he is failing to keep alive, a dish Kevin is teaching him. After the tear the question becomes *he was supposed to do that.* **RULED (author, December 22, 2026): Hana's fig-and-honey gelato.** In Ch2 and Ch3 Hana swears she once had the flavor somewhere in the city and Aiden says she dreamed it; V8 never returns to it. In V9 **Silas finds the shop before the tear and tells nobody:** he is saving it as a surprise for both of them, so only the reader knows. After the tear Hana and Aiden do not know what they missed. **Near the end, once he is home, he takes them,** and Hana gets to be right. *Still to place: the chapter where he finds it and the chapter where they go.*
+2. **Give him one ordinary future the reader can picture**: a place, a restaurant he and Aiden keep meaning to try, a plant he is failing to keep alive, a dish Kevin is teaching him. After the tear the question becomes *he was supposed to do that.* **RULED (author, December 22, 2026): Hana's fig-and-honey gelato.** In Ch2 and Ch3 Hana swears she once had the flavor somewhere in the city and Aiden says she dreamed it; V8 never returns to it. In V9 **Silas finds the shop before the tear and tells nobody:** he is saving it as a surprise for both of them, so only the reader knows. After the tear Hana and Aiden do not know what they missed. **Near the end, once he is home, he takes them,** and Hana gets to be right. They go **at Christmas** (2e). *Still to place: the chapter where he finds it.*
 3. **Every major character knows a different Silas.** Hana: the one who can share silence without performing. Kevin: the one who is weirdly competitive over a household task. Aiden: the one who stops performing competence in private. Marcus: a kindness Silas never registered. Dex: an annoying habit nobody else noticed. *The reader finds out Silas was larger than his own POV.*
 4. **Let him be wrong.** He withdraws, assumes what someone needs, avoids apologizing, takes Kevin's patience for granted, hurts Aiden without noticing, gets defensive. That is **unfinished business**: Aiden can love him and be angry; Kevin can think he is owed an apology; Hana can know which argument she will resume.
 5. **Acts of care he does not announce.** He remembers how someone takes a drink, notices Hana has not eaten, quietly stops raising a subject Marcus dislikes, leaves something mended without comment. **Already on the page:** Silas paid for Kevin's storage upgrade anonymously (Ch2); he built Kevin's chair a hand's width taller and never said so (found in Ch28); he left Hana an almond pastry the week before the third (Chapter Thirty-Four draft). V9 should make sure the reader **sees** some of these before the tear, so the absence after is physical.
@@ -530,7 +538,9 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Log 3.3,** Chapters 24 and 47: Ost has *"thirty-one years"* at the registry in December and *"Thirty-one in March."* Use *"Thirty-two in March,"* or read Chapter 24 as a round figure. (D)
 - **Log 3.4,** Chapter 47: Aiden remembers *"a woman with a scraped face who opened the door"*; the check thought the Chapter 38 meeting was in a lane. Not yet checked line by line.
 
-### 14b. Patch files waiting for a ruling (9)
+### 14b. Patch files waiting for a ruling (8)
+
+*Updated December 23, 2026: the base-magic patch is superseded, the suite patch is ruled, and the spell-color patch is new.*
 
 | Patch | What is still open | Recommended in the file |
 |---|---|---|
@@ -538,7 +548,8 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | `patch_ch48_mothers_message_v1.md` | Log 1.17: three places in Chapter 48. | Option A: Chapter 48 follows Chapter 44. |
 | `patch_silas_door_number_v1.md` | Silas's door is *"the third one"* (Ch24) and *"The fourth door, at the end"* (Ch42). | Option A: *"the last one"* in Chapter 24. |
 | `patch_home_side_knowledge_v1.md` | Hana's *"Silas went five hundred years. So did the boy."* (Ch36) is still in the text. The Chapter 38 leaks are gone from the accepted chapter. Theo's Bible entry still says the storage opens if Silas dies. | Cut the two sentences (D); fix Theo's entry on the next Bible update. |
-| `patch_base_magic_color_v1.md` | Kael's *"gentle blue thread"* (Ch1) and Hana's *"deep blue containment magic"* (Ch6). | White in Chapter 1; drop the color in Chapter 6. |
+| `patch_spell_colors_and_void_look_v1.md` | The rules are canon (Bible v35). Waiting: the wording in Chapters 10, 11, 36, 37, 40 and 48 (Chapter 10 line 31 and Chapter 11 line 115 are dialogue, which the author edits), and heat in Chapter 35. **Open question:** is a caster safe from his own Void (Ch8, invisibility)? | Option A throughout. |
+| `patch_base_magic_color_v1.md` | **Superseded by Bible v35 (December 23, 2026).** Both blues stay as written. | None. |
 | `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
 | `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | **RULED for V9 (December 22, 2026); see 2k.** |
 | `patch_vulpes_lease_vs_fenn_v1.md` | Eighty-one years of lease (from 2728) against a linen-draper's at the address in 2734. | Option A: the linen-draper's was the family's tenant. |
