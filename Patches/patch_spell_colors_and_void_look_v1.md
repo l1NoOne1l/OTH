@@ -1,6 +1,6 @@
 # Patch: spell colors, the Void core, and the breach punch (v1)
 
-**Status:** the author settled the rules on December 23, 2026. The wording below is for approval. Nothing in any chapter or in the Bible has been changed.
+**Status:** the author settled the rules on December 23, 2026. The rules are in the Bible as of v35, at the author's request. The chapter wording below is still for approval, and no chapter has been changed.
 
 **Found while:** redesigning how magic looks, from the author's Magic System reference board.
 
@@ -104,18 +104,11 @@ Silas warms something and "the white comes up out of my palms". Chapters Twenty-
 - **A.** Leave it. The same passage says he does "not have to think of it as a shape", so this is unshaped base magic, which is still white, and the simile is white breath on a cold morning. *(recommended)*
 - **B.** "the red-gold comes up out of my palms", to match the other heat scenes.
 
-## Proposed Bible wording (apply only on request)
+## Open question: Void on the caster's own body
 
-**`OTH_Story_Bible.md`, Magic System, replacing "Base magic is always white, for everyone":**
+In Chapter Eight (line 108) Silas wraps "a thin Void layer" around his body to turn invisible, and he is unharmed. Void is now inherently deadly to what it strikes. Is a caster safe from his own Void, or is invisibility a gentler shaping? The page can stay as it is either way.
 
-> **Unshaped base magic is white, for everyone. A shaped spell takes the color of the spell.** Levitation, force and repair are white. Other spells have their own colors: pale yellow for shields, red for fire, blue for water, dark violet for Void. The practice court's shields are blue, which marks them as the court's own system. The color belongs to the spell, not to the caster. An element is also shaped like the element itself.
+## Reference files
 
-**`OTH_Story_Bible.md`, Magic System, added to "Void is shaped base magic":**
-
-> As a sphere, Void is black at the center with a dark violet edge. Held in force, it has a bright tangle of white threads around it. Its filaments are dark violet. The air around it visibly warps; no other spell distorts space.
-
-Also needing the new shield color: the Bible's Elect car notes (lines 63 and 148), Silas's magic entry (line 329) and the "warm white light" entry (line 655).
-
-Also needing the new rule: the "Everyday magic" entry in the same section, and the rules line near the top of `Skyview_Setting_Detail.md` (line 16).
-
-`CLAUDE.md` also states the old rule under "Hard canon rules" ("Base magic is always white", with shields and containment staying white). It needs the same update, or future sessions will follow the old rule.
+- **Updated in Bible v35:** the Story Bible, the rules line in `Skyview_Setting_Detail.md`, and two notes in `V9_Plan.md`.
+- **Not yet updated:** `CLAUDE.md` still gives the old rule under "Hard canon rules" ("Base magic is always white") and calls the Bible v34.
