@@ -29,7 +29,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v34)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v35)
 │   ├── Skyview_Setting_Detail.md # Every interior and exterior; how campus life works
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
@@ -277,11 +277,17 @@ never in a person describing how they are about to say it.
   (elements like fire and ice, shields, force, other defensive and destructive
   spells). Categories rank difficulty, not source. Repair is the gentlest form
   of Molecular Manipulation.
-- **Base magic is always white.** It takes color and shape only from an element
-  (fire is red and shaped like real fire; water is a reflective blue blob).
-  Shields, force, light, lattices, containment and repair stay white. **Void**
-  is shaped base magic (dark violet, cold), easy for Silas because the leaf
-  opened a cold, dark well in him. **Healing is Advanced** and needs some
+- **A spell's color matches the spell (Bible v35).** Unshaped base magic is
+  white, for everyone; once shaped, it takes the color of the spell. The color
+  belongs to the spell; nobody has a personal color. **White:** levitation,
+  force and repair. **Pale yellow:** shields (the practice court's own shields
+  are blue). **Elements** keep their own color and shape (fire is red and
+  shaped like real fire; water is a reflective blue blob). **Void** is shaped
+  base magic: cold, a small black center with a dark violet edge, and it warps
+  the air around it, which normal spells never do. It comes easily to Silas
+  because the leaf opened a cold, dark well in him. **A spell with no color yet
+  is the author's to decide; ask.** How each kind of spell is cast is in the
+  Bible's Magic System. **Healing is Advanced** and needs some
   concentration. In 3307 only a few (Lucas) recognize the term *base magic*.
 - **Magic is described by feel, not mechanics.**
 - **Everyday magic in every chapter, both timelines.** A spell here and there

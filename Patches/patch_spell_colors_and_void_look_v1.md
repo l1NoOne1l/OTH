@@ -111,4 +111,4 @@ In Chapter Eight (line 108) Silas wraps "a thin Void layer" around his body to t
 ## Reference files
 
 - **Updated in Bible v35:** the Story Bible, the rules line in `Skyview_Setting_Detail.md`, and two notes in `V9_Plan.md`.
-- **Not yet updated:** `CLAUDE.md` still gives the old rule under "Hard canon rules" ("Base magic is always white") and calls the Bible v34.
+- **Updated December 24, 2026:** `CLAUDE.md`, both the rule under "Hard canon rules" and the Bible version number.
