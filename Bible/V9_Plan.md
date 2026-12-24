@@ -90,6 +90,12 @@ These must be in the early or middle chapters before the climax can work. Some a
 
 Chapter Thirty-Nine established that the Home side waits about six hours (11 PM to 5 AM) while about one hour passes on the far side, and that most of Ione's hourly openings reach the far side at **other moments**. The author wants this **explained in more detail in V9, or in a later chapter where Naomi and the others work out how time runs between the two sides.** Collect with it: Ada Fenn's watch (thirty-seven years), Silas and Theo (the same far-side era, six days apart on both sides), and the last opening being pulled to *now* from the far side.
 
+**RULED (author, December 24, 2026):**
+- **The rule: time matches on both sides until someone forces a door open.** Silas and Theo fell through natural tears, so six days apart here was six days apart there. Ione forced the way at Fell Street, so on that night the clocks slipped (six hours here, about one there). With the doors left alone, time matches again.
+- **Where: Ost gives it as his best guess at the Chapter Forty-Seven review,** where he already lays out the measurements. The lines are the author's. In V8 he asks for it to be left a question; in V9 he offers the rule and leaves only the watch as the question.
+- **What stays a mystery: Ada Fenn's watch.** The rule does not explain the thirty-seven years. Banked for book two.
+- **What it gives the ending:** while Silas is home wondering about Luna, the same number of days is passing for her. Let the reader reach this; nobody needs to say it.
+
 ### 2g. Silas's photographs of the household (author, December 2026)
 
 **Banked from the Chapter 44 brainstorm.** In V8 Silas never uses his collar's camera on the Barren side, so **no photographs of the household exist on the Home side**. In V9 he should **take pictures throughout his time there**: the household at work, the hotel, and **group photos**. That lets a later chapter use them, for example as something only Silas can show Theo, or as the only image of Scarlett, Luna and Lucas once the tears close. Plant it lightly and early (Day Four's collar inventory lists the camera), so the photographs are a habit and not a convenience. **V8 must not mention any such photographs.**
@@ -572,7 +578,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14d. Decisions already listed elsewhere in this plan
 
-For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e); and how the time between the sides is explained (2f).
+For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e).
 
 ---
 
