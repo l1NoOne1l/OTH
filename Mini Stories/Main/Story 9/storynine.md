@@ -58,15 +58,27 @@ I pulled my fingers free. I slicked myself. I lined up and pushed in slowly. The
 
 “Okay?” I asked.
 
-He nodded. His eyes were open. “Move.”
+He nodded. His eyes were open. “Move. Please.”
 
-I did. The first thrusts were shallow. Then deeper. I kept my eyes on his face because I needed to see it—the way his ears stayed soft, the way his eyes half-closed and then opened again so he could look back at me, the way his mouth shaped my name without quite saying it out loud. The wet sound of me moving in him filled the room. His cock was trapped between us, leaking steadily onto both our stomachs. I reached down and wrapped a hand around him, stroking in time with my thrusts. He tightened around me when I did.
+I did. The first thrusts were shallow, careful, just enough to feel the way he clenched and released around me. He made a small, needy sound on the third one, hips shifting up to meet me. I went deeper on the next. The head of my cock dragged over the spot inside him that made his breath catch hard. His ears flicked. His mouth opened on a quiet moan he did not try to swallow.
 
-“Harder,” he said, rough. “Aiden. Harder.”
+“There,” he said, rough. “Right there. Don’t—ah—don’t stop.”
 
-I gave it to him. The pace picked up. The bed shifted under us. I could feel the way his body answered every thrust, the way he met me, the way his claws flexed against my back when I hit the right angle and stayed there. The pressure built low in my stomach and at the base of my spine. I kept my hand moving on him. He came first. The pulses were hot and thick over my fingers and his own stomach. He clenched around me in long, rhythmic waves that dragged me over with him. I drove in deep and stayed there while I came, the release rolling through me in heavy surges, filling him while he shook under me and said my name again, quieter this time, almost against my mouth.
+I kept the angle. Each thrust was deliberate now, long and deep, pulling almost all the way out before sliding back in so he could feel every inch. The wet sound of it filled the room. His cock leaked steadily onto his stomach, a thin strand connecting the head to the fur every time I bottomed out. I wrapped my hand around him and stroked in time, thumb dragging over the tip on every upward pass. He tightened around me immediately, a low groan leaving his throat.
 
-We stayed locked together while the aftershocks faded. My hand was still on him, slick. His was still on my back. I could feel the residual twitch of him around me and the way his breathing slowly evened out against my throat. When I finally pulled out the rush of cum that followed was warm against my thigh and the sheets. I did not move far. I settled beside him, one arm over his waist, and pressed my mouth to the soft fur just below his ear. He turned his head enough to look at me. His ears were soft. There was a small, private smile at the corner of his mouth.
+“Fuck,” he breathed. “Aiden. Harder. Please.”
+
+I gave it to him. The pace picked up. The bed shifted under us with every thrust. His claws flexed against my back, pricking through the fur, and he met me on the next stroke, hips rolling up to take me deeper. A broken moan left him when I hit the right spot again and stayed there, grinding. His cock twitched hard in my hand. More precome slicked my fingers.
+
+“You feel—” His voice cracked. He tried again. “So good. Don’t stop. Please don’t stop.”
+
+I didn’t. I kept the rhythm, deep and steady, watching his face the whole time. His eyes were half-lidded but open, locked on mine. His ears were soft. Every time I thrust in he made a small, helpless sound—half moan, half gasp—and his hands tightened on my back. I could feel the way his body answered me, the way he clenched when I stroked him just right, the way his thighs trembled against my hips.
+
+“Aiden,” he said again, lower, almost begging. “I’m—close. Don’t—ah—don’t slow down.”
+
+I didn’t. I fucked him through it, hand moving faster on his cock, thrusts staying deep and hard. His breathing went ragged. His claws dug in. A low, continuous moan built in his throat and broke when he came, spilling hot and thick over my fingers and his stomach in long pulses. He clenched around me in rhythmic waves that dragged a groan out of me. I drove in deep and stayed there, grinding, while the pressure at the base of my spine snapped. I came with a rough sound against his mouth, filling him in heavy surges while he shook under me and kept saying my name, quieter now, broken between breaths.
+
+We stayed locked together while the aftershocks faded. My hand was still on him, slick and warm. His was still on my back, claws slowly relaxing. I could feel the residual twitch of him around me and the way his breathing slowly evened out against my throat. Small, leftover sounds left him every time I shifted. When I finally pulled out the rush of cum that followed was warm against my thigh and the sheets. I did not move far. I settled beside him, one arm over his waist, and pressed my mouth to the soft fur just below his ear. He turned his head enough to look at me. His ears were soft. There was a small, private smile at the corner of his mouth, and his voice, when he spoke, was still rough.
 
 “Okay?” he asked.
 
