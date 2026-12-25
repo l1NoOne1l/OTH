@@ -76,12 +76,12 @@ These must be in the early or middle chapters before the climax can work. Some a
 | Plant | Status |
 |---|---|
 | **Aiden can heal** | **On the page** (Ch26 Wren; Ch32 it does not rise for Samuel). Classified Advanced. |
-| **A collar goes dark when its holder dies.** Planted once, casually, never explained at the death. | **Partly planted:** the Bible says a Director stays live until the holder dies; Theo's father's collar is readable dead because the name is etched; spent collars go dead gray. **Needs one casual on-page moment** (Hana's research, a historical image, a Network procedure). |
+| **A collar goes dark when its holder dies.** Planted once, casually, never explained at the death. | **Partly planted:** the Bible says a Director stays live until the holder dies; Theo's father's collar is readable dead because the name is etched; spent collars go dead gray. **RULED (author, December 25, 2026): Aiden keeps his grandmother's dark collar** beside her photograph on his dorm shelf (Ch20, narration; he looks at the shelf every morning). She died when he was eight, so he already knows what a dark name looks like. No explanation at Silas's death. Carry it wherever the photograph appears (Ch24, Ch26). |
 | **The capture or suppression weapon** used by Voidheart's people | **Not planted.** Needs a brainstorm and a place; Vance or the Order's kit are the natural carriers. |
 | **Hana's tool can find Silas's signature** | **On the page in the Chapter Thirty-Four draft** (the brass instrument and the cam). A version that works in the field is still to be decided. |
 | **Rook is a construct**, held in Silas's collar and called out from it, not a separate machine | **Half on the page already:** Chapter Twenty-Three has Rook come *"out of storage into my palm with its rotors already turning"*, and Chapter Twenty-Five has Silas catch it and *"let it fold away"*. So the reader has seen it live in the collar. **What is missing is the word *construct*** (that Rook is made by the collar, not a machine kept in it). Say it in V9, plainly and once, where Rook first appears or is named (Chapter Eight, where Rook flags the shopping center, or Chapter Thirteen, the collar inventory where Rook is named). Show Rook **coming out of the collar** and **going back into it** at least once, so the reader knows it lives there. That makes both later beats read without explanation: Rook shimmering away when the collar goes dark, and Rook simply being back in the collar when Silas wakes. Ties to the dark-collar plant above. |
-| **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **Not planted.** One casual mention before the climax. |
-| **A collar dims when its holder is unconscious** (as distinct from dark at death) | **Not planted.** Needed for the hospital scene (9-b). One casual moment earlier: someone asleep or ill with their name faint. |
+| **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **RULED (author, December 25, 2026): a headline in Silas's Chapter One morning feed,** among the others: a family in debt after paying for it. One mention only. **With it, Ch41 changes:** Aiden's *"I had not known you could be brought back at all, for any price"* becomes something he knew of, but only for people with that kind of money. The clerk's bill and the waiver stay. |
+| **A collar dims when its holder is unconscious** (as distinct from dark at death) | **RULED (author, December 25, 2026): a student faints at the Exhibition (Ch6)** after pushing their magic too far. Their name fades to a glow, and the healers stay calm because it is dim, not dark, so one short moment teaches both rules. Keep the student a role, unnamed. **Already near it in V8:** Aiden's collar runs *low* with grief (Ch12, Ch14), but only he and Hana can tell, from their readouts. **Not sleep:** Silas's name stays lit while he sleeps (Ch41). |
 | **Theo has heard about Aiden** before meeting him | **DONE IN V8 (checked December 18, 2026).** In Chapter Twenty-Seven, at the potato rounds, Silas tells Theo about the bakery Saturdays: *"Aiden went in. I waited outside, mostly,"* and *"I thought he was waving at Aiden."* **V9: keep these lines through the Ch27 rewrite** (they are dialogue, so the author edits them by hand), and decide whether one mention is enough for Theo to know Aiden at the reunion, or whether Silas's talk of home in the hotel (Ch33) should name him again. |
 
 ---
@@ -423,7 +423,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Deluxe gold is static, flat and uniform** (no texture, no movement). Letters brightening in sequence is a change of **brightness**, which fits; keep the gold itself flat and plain.
 - **Collar names are etched and filled** (author ruling), so SILAS can be read dim, as the recollection needs.
 - **The hospital is on the Home timeline** (author ruling): the group makes it through, so **Theo has crossed**. This answers part of thread 31 (*what home means for Theo*) and should be recorded on the next Bible update.
-- **Plant to add to 2d:** the reader should see a collar **dim** (asleep, ill, or unconscious) somewhere earlier, so the hospital image reads at once without explanation.
+- **Plant to add to 2d:** the reader should see a collar **dim** (unconscious) somewhere earlier (ruled: the Exhibition, 2d), so the hospital image reads at once without explanation.
 
 
 ### 9-c. The resuscitation (author, November 2026)
@@ -578,7 +578,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14d. Decisions already listed elsewhere in this plan
 
-For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon, still unplanted (2d); what happens to Christmas in Chapter 34 under the calendar shift (2e).
+For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon, still unplanted (2d).
 
 ---
 
