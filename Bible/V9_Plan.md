@@ -527,6 +527,20 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14a. Continuity slips still in the text (24)
 
+**ALL RULED (author, December 26, 2026).** The suggested fixes below are approved, with these four choices and these changes for the V9 calendar. Lines marked **D** are the author's to write.
+
+- **1.1, Kevin's chair:** it stood at the **shared table** in the common room. Silas made it so Kevin had a place with everyone else. Kevin knew it was taller, but not that it was made that way for him. Ch42 and Ch43 change (part of Ch42 is dialogue).
+- **1.12, warming by hand:** Silas **can** do it; **nobody has seen him do it since he woke.** Ch47's *"He never has"* changes to say so. It sets up Ch48, where he admits he warmed his hands in the infirmary *"where nobody could see."*
+- **1.24, his letters home:** he answered about **one in three**. The *"line at midsummer and a line at the turn of the year"* goes. (D)
+- **1.4, the infirmary clerk:** a **dormouse in fingerless gloves** (Ch42, Ch43).
+- **1.7** needs no edit: the V9 calendar makes *"six weeks"* correct.
+- **1.10:** he comes home on Dec 20 in V9, so *"near the end of term."*
+- **1.15:** the Long Mole visit is **Wed Nov 29** in V9, and he has seen Ione **four** times.
+- **1.21:** the *"three weeks"* in the same line is one week in V9. (D)
+- **Log 3.1:** Kevin has been back in Building C for **about five weeks** in V9.
+- **Log 3.3:** *"Thirty-two in March."* (D)
+- **Log 3.4 (checked):** Aiden met Luna in a lane, before her face was hurt (Ch38), so nobody opened a door.
+
 | Log | Chapters | The slip | Suggested fix | Edit |
 |---|---|---|---|---|
 | 1.1 | 28, 42, 43, 45 | Kevin's chair: common-room table (28, 45) or the desk in his room (42, 43); found the height himself (28) or Hana measured it (45). | Common-room table; Kevin knew it was taller but not that it was made for him. **Already in Section 7, item 1.** | N |
