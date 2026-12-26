@@ -350,7 +350,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 ## 7. Continuity patches awaiting the author's decision
 
-*Each has its own file in `Patches/` with the options. **All ruled December 26, 2026 except S16 and S21; the rulings are in 14b.** Nothing in these has been applied.*
+*Each has its own file in `Patches/` with the options. **All ruled December 26, 2026; the rulings are in 14b.** Nothing in these has been applied.*
 
 | Patch | The problem | Recommended |
 |---|---|---|
@@ -562,7 +562,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14b. Patch files: ruled (author, December 26, 2026)
 
-*Only S16 and S21 in the setting patch still wait. Nothing is applied to V8; each ruling is applied when its chapter is rewritten.*
+*Nothing is applied to V8; each ruling is applied when its chapter is rewritten.*
 
 | Patch | Ruling for V9 (author, December 26, 2026) | Yours to write (dialogue) |
 |---|---|---|
@@ -572,10 +572,17 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | `patch_home_side_knowledge_v1.md` | **Cut** *"Silas went five hundred years. So did the boy."* from Ch36. Theo's Bible entry waits for the Bible update. | Ch36 line 213 (a cut). |
 | `patch_ch5_forearm_devices_v1.md` | **Option A.** No forearm devices; the modified collars carry the image. | None. |
 | `patch_vulpes_lease_vs_fenn_v1.md` | **Option A.** The linen-draper's rented the shop from the family before they began baking. One line, wherever the bakery's history next comes up. No number changes. | Only if the line is spoken. |
-| `patch_setting_collisions_v1.md` | **S7, S8, S11, S13, S14, S15, S17, S19 and S20 approved as recommended.** S2 (the top floor), S5 and S6 (the suite) follow the mezzanine ruling (2k); Kevin's room is on the ground level. **Still open: S16 and S21.** | Any dorm line for Hana that is spoken (S7). |
+| `patch_setting_collisions_v1.md` | **S7, S8, S11, S13, S14, S15, S17, S19 and S20 approved as recommended.** S2 (the top floor), S5 and S6 (the suite) follow the mezzanine ruling (2k); Kevin's room is on the ground level. **S16 and S21 ruled the same day;** see below the table. | Any dorm line for Hana that is spoken (S7). |
 | `patch_silas_door_number_v1.md` | **Closed:** the mezzanine suite has no numbered row of doors (2k). | None. |
 | `patch_suite_and_suitemates_v1.md` | **Ruled December 22, 2026** (2k). | None. |
 | `patch_base_magic_color_v1.md` | **Superseded by Bible v35.** Both blues stay. | None. |
+
+**S16, the Barren City compass (author, December 26, 2026): the center lies east and a little south of the hotel.** This replaces the patch file's option B. The hotel is in the northwest of the city, in Barren Thornfield beside Gino's, a short walk from the ruined Academy; the civic square comes first on the way in, and the towers stand beyond it at the far east.
+- **Keep:** Silas's east window and every *facing east* beat, the "west district," Lucas's map, and the Ch8 walk through the east gate.
+- **Change, Ch8 to 15** (*southwest*, *south and west*, *south by southwest* for the center or the pull): Ch8 (two places, with the walk *"away from the dark central towers"*), Ch10, Ch11 (twice), Ch13, Ch15.
+- **Change, Ch19 to 35** (*east-northeast*, *east and a little north* become *east-southeast*, *east and a little south*): Ch19 (three), Ch21 (three), Ch23 (two), Ch33, Ch35. A few are spoken (Ch19 line 165).
+
+**S21, the greenhouse fig (author, December 26, 2026): alive.** Ch33's *"with the fig dead in its pot"* becomes the fig grown up through the broken roof. He still misses his own small one, at home.
 
 **Closed, for the record:** `patch_barren_year_v1.md`, `patch_calendar_weekdays_v1.md` (but for the Chapter 20 line above) and `patch_ch24_knees_gesture_v1.md` are applied; `patch_ch24_tuesday_weekday_v1.md` is superseded. The two bank files (`v9_banked_moments_v1.md`, `v9_natural_speech_bank_v1.md`) are V9 work already listed in 2b and Section 8.
 

@@ -1,6 +1,6 @@
 # Patch: setting collisions across the manuscript (v1)
 
-> **Ruled for V9 (author, December 26, 2026):** every recommendation approved except S16 and S21, which are still open. S2, S5 and S6 follow the mezzanine suite (2k). See `Bible/V9_Plan.md`, 14b.
+> **Ruled for V9 (author, December 26, 2026):** every recommendation approved, except S16, which is ruled differently: **the center lies east and a little south of the hotel**. S21 is option A (the fig is alive). S2, S5 and S6 follow the mezzanine suite (2k). See `Bible/V9_Plan.md`, 14b.
 
 **Status:** for author decision, December 13, 2026. **Nothing in any chapter has been changed.**
 
