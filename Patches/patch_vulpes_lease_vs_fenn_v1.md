@@ -1,5 +1,7 @@
 # Patch: the Vulpes lease and Ada Fenn's linen-draper's (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** option A. See `Bible/V9_Plan.md`, 14b.
+
 *Filed while drafting Chapter Thirty-Two. For author decision; nothing in any chapter has been changed.*
 
 ## The collision

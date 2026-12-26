@@ -1,5 +1,7 @@
 # Patch — Chapter Five forearm devices (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** option A. See `Bible/V9_Plan.md`, 14b.
+
 **Status:** for author decision. Nothing in any chapter has been changed.
 
 **Found while:** checking spell colors for the base-magic patch.

@@ -1,5 +1,7 @@
 # Patch: setting collisions across the manuscript (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** every recommendation approved except S16 and S21, which are still open. S2, S5 and S6 follow the mezzanine suite (2k). See `Bible/V9_Plan.md`, 14b.
+
 **Status:** for author decision, December 13, 2026. **Nothing in any chapter has been changed.**
 
 **Found while:** compiling `Bible/Skyview_Setting_Detail.md` from a full read of the Prologue, Chapters 1–44, and the Beta drafts of 45 and 46.

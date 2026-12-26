@@ -1,5 +1,7 @@
 # Patch: what the Home side cannot know (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** cut the two sentences in Chapter Thirty-Six. See `Bible/V9_Plan.md`, 14b.
+
 *Filed during the Chapter Thirty-Eight critique. For author decision; nothing in any chapter has been changed.*
 
 ## The rule

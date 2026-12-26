@@ -1,5 +1,7 @@
 # Patch: how Wren cut her hand (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** the shear, everywhere. See `Bible/V9_Plan.md`, 14b.
+
 **Status:** flagged, not applied. For the author to rule on; fix in V9 or sooner on request.
 
 **The collision.** Chapter 26, where the first healing happens on the page, has Wren cut her right palm on **the sheet-metal shear** (Hollis's log: *"Shear laceration, R palm, first-year (Wren T.)"*). Two later chapters say **a chisel**:

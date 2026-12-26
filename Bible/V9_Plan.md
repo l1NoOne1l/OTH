@@ -350,7 +350,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 ## 7. Continuity patches awaiting the author's decision
 
-*Each has its own file in `Patches/` with the options. Nothing in these has been applied.*
+*Each has its own file in `Patches/` with the options. **All ruled December 26, 2026 except S16 and S21; the rulings are in 14b.** Nothing in these has been applied.*
 
 | Patch | The problem | Recommended |
 |---|---|---|
@@ -532,7 +532,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | 1.1 | 28, 42, 43, 45 | Kevin's chair: common-room table (28, 45) or the desk in his room (42, 43); found the height himself (28) or Hana measured it (45). | Common-room table; Kevin knew it was taller but not that it was made for him. **Already in Section 7, item 1.** | N |
 | 1.3 | 30, 36, 45 | The laundry boy is older than the girl of about seventeen (30, 36), but *"about fifteen"* in 45. | *"about eighteen"* in 45. **Already in Section 7, item 3.** | N |
 | 1.4 | 42, 43 | The infirmary clerk is *"a stoat in a gray cardigan,"* which is Hedley's handle. | Another detail, and perhaps another species. **Already in Section 7, item 4.** | N |
-| 1.5 | 26, 42, 46, 47 | Wren cut her hand on the shear (26, 47) or a chisel (42, 46). | *"the shear"* in 42 and 46. **Patch file:** `patch_wren_cut_v1.md`. | D |
+| 1.5 | 26, 42, 46, 47 | Wren cut her hand on the shear (26, 47) or a chisel (42, 46). | *"the shear"* in 42 and 46. **Patch file:** `patch_wren_cut_v1.md`. **RULED December 26, 2026.** | D |
 | 1.6 | 42, 46 | Hana remembers asking *"Since when"* in the infirmary beside Silas (46); it happened in the tea alcove with Kevin nearby (42). | Move the memory in 46 to the alcove, with Kevin there. | N |
 | 1.7 | 46 | *"six weeks"* since she ended the monitor on January 24th; it is four weeks. | *"four weeks"* or *"a month."* | N |
 | 1.8 | 45, 46 | Kevin stood outside the laundry *"last Thursday"* (46); the visit was Monday February 12th (45). | *"the Monday before last."* | N |
@@ -544,10 +544,10 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 | 1.14 | 46, 47 | Aiden cold in Silas's chair *"most of a Saturday"* (47); he spent that Saturday afternoon reading to Hana (46). | Move the cold spell to Saturday evening and Sunday. | N |
 | 1.15 | 36, 47 | The Long Mole *"on the morning of the thirtieth"* and *"three times"* (47); the visit was at noon on the 27th, and Aiden had seen her once before from a skyway (36). | *"the twenty-seventh,"* and *"four times"* or no count. | N |
 | 1.16 | 22, 47 | The panel is three lateral directors and a Ministry observer (22); only three sit at the table in 47. | Put the Ministry observer in the room in 47. | N |
-| 1.17 | 44, 48 | Silas replied *"I'll bring someone"* (44); his mother says he never answered (48), and the night scene says the message sat unanswered since January 22nd. | Option A of the patch: change 48 to match 44. **Patch file:** `patch_ch48_mothers_message_v1.md`. | D, N |
+| 1.17 | 44, 48 | Silas replied *"I'll bring someone"* (44); his mother says he never answered (48), and the night scene says the message sat unanswered since January 22nd. | Option A of the patch: change 48 to match 44. **Patch file:** `patch_ch48_mothers_message_v1.md`. **RULED December 26, 2026: Option A.** | D, N |
 | 1.18 | 33, 48 | *"They are alive in that city"* (33); they moved to Kellow five years ago (48). | Change 33 to *"They are alive, out past the edge of that city"* or similar. | N |
 | 1.19 | 31, 48 | Theo saw NOT FOR ONE *"every day for a week"* (48); it was chalked on Day Twenty-Two or Twenty-Three, and he left on Day Twenty-Five. | *"every day for three days."* | N |
-| 1.20 | 8, 13, 48 | The balcony song: end of first year, somebody asked him to play (8, 13); second year, the spring lights, Silas asked (48). | Second year and the spring lights in 8 and 13 (setting patch S20), and *"I had asked him to play"* in 13. | N |
+| 1.20 | 8, 13, 48 | The balcony song: end of first year, somebody asked him to play (8, 13); second year, the spring lights, Silas asked (48). | Second year and the spring lights in 8 and 13 (setting patch S20), and *"I had asked him to play"* in 13. **RULED December 26, 2026.** | N |
 | 1.21 | 41, 48 | *"When I woke up he was asleep in it"* (48); Aiden was awake and holding his hand when Silas woke (41). | Make it another morning, for example *"Some mornings when I woke he was asleep in it."* | D |
 | 1.22 | 40, Epilogue | Scarlett's *"right arm strapped"* (Epilogue); her left arm was hurt (40). | *"left arm"* in the Epilogue. | N |
 | 1.23 | 27, Epilogue | *"the first of them on a concrete platform"* (Epilogue); Theo says *"I'm the second one"* (27), and Silas came out in the greenhouse. | *"the second of them."* | N |
@@ -560,22 +560,22 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Log 3.3,** Chapters 24 and 47: Ost has *"thirty-one years"* at the registry in December and *"Thirty-one in March."* Use *"Thirty-two in March,"* or read Chapter 24 as a round figure. (D)
 - **Log 3.4,** Chapter 47: Aiden remembers *"a woman with a scraped face who opened the door"*; the check thought the Chapter 38 meeting was in a lane. Not yet checked line by line.
 
-### 14b. Patch files waiting for a ruling (8)
+### 14b. Patch files: ruled (author, December 26, 2026)
 
-*Updated December 23, 2026: the base-magic patch is superseded, the suite patch is ruled, and the spell-color patch is new.*
+*Only S16 and S21 in the setting patch still wait. Nothing is applied to V8; each ruling is applied when its chapter is rewritten.*
 
-| Patch | What is still open | Recommended in the file |
+| Patch | Ruling for V9 (author, December 26, 2026) | Yours to write (dialogue) |
 |---|---|---|
-| `patch_wren_cut_v1.md` | Log 1.5. | *"the shear"* in Chapters 42 and 46. |
-| `patch_ch48_mothers_message_v1.md` | Log 1.17: three places in Chapter 48. | Option A: Chapter 48 follows Chapter 44. |
-| `patch_silas_door_number_v1.md` | Silas's door is *"the third one"* (Ch24) and *"The fourth door, at the end"* (Ch42). | Option A: *"the last one"* in Chapter 24. |
-| `patch_home_side_knowledge_v1.md` | Hana's *"Silas went five hundred years. So did the boy."* (Ch36) is still in the text. The Chapter 38 leaks are gone from the accepted chapter. Theo's Bible entry still says the storage opens if Silas dies. | Cut the two sentences (D); fix Theo's entry on the next Bible update. |
-| `patch_spell_colors_and_void_look_v1.md` | The rules are canon (Bible v35). Waiting: the wording in Chapters 10, 11, 36, 37, 40 and 48 (Chapter 10 line 31 and Chapter 11 line 115 are dialogue, which the author edits), and heat in Chapter 35. **Open question:** is a caster safe from his own Void (Ch8, invisibility)? | Option A throughout. |
-| `patch_base_magic_color_v1.md` | **Superseded by Bible v35 (December 23, 2026).** Both blues stay as written. | None. |
-| `patch_ch5_forearm_devices_v1.md` | The containment team's forearm devices (Ch5) break the sole-device rule. | Let their modified Directors carry the image. |
-| `patch_suite_and_suitemates_v1.md` | Marcus a blue jay (Ch7) or an otter (Ch24); Dex talkative or near-silent; the suite's layout; Kevin a *"minotaur"* (Ch15). | **RULED for V9 (December 22, 2026); see 2k.** |
-| `patch_vulpes_lease_vs_fenn_v1.md` | Eighty-one years of lease (from 2728) against a linen-draper's at the address in 2734. | Option A: the linen-draper's was the family's tenant. |
-| `patch_setting_collisions_v1.md` | Recommended and waiting: S2, S6, S7, S8, S11, S13, S14, S15, S17, S19 and S20. **Rulings needed:** S16 (the Barren City compass) and S21 (the fig in the greenhouse). S5 follows the suite patch. | Item by item; the file recommends B for S16 and A for S21. |
+| `patch_spell_colors_and_void_look_v1.md` | **All the wording changes approved** (Ch10, 11, 36, 37, 40, 48). **Ch35's warming is red-gold,** not white: warming is a finished spell, so it takes its own color. **A caster is safe from their own Void as long as they are in control of it.** So Silas can wrap his fist for the breach punch and his body to turn invisible (Ch8). | Ch10 line 31; Ch11 line 115. |
+| `patch_wren_cut_v1.md` | Always **the shear**; Ch42 and Ch46 change (log 1.5). | Ch42; Ch46. |
+| `patch_ch48_mothers_message_v1.md` | **Option A.** Ch48 follows Ch44: she had *"I'll bring someone"* but not when, or who (log 1.17). | The porch and table lines in Ch48. |
+| `patch_home_side_knowledge_v1.md` | **Cut** *"Silas went five hundred years. So did the boy."* from Ch36. Theo's Bible entry waits for the Bible update. | Ch36 line 213 (a cut). |
+| `patch_ch5_forearm_devices_v1.md` | **Option A.** No forearm devices; the modified collars carry the image. | None. |
+| `patch_vulpes_lease_vs_fenn_v1.md` | **Option A.** The linen-draper's rented the shop from the family before they began baking. One line, wherever the bakery's history next comes up. No number changes. | Only if the line is spoken. |
+| `patch_setting_collisions_v1.md` | **S7, S8, S11, S13, S14, S15, S17, S19 and S20 approved as recommended.** S2 (the top floor), S5 and S6 (the suite) follow the mezzanine ruling (2k); Kevin's room is on the ground level. **Still open: S16 and S21.** | Any dorm line for Hana that is spoken (S7). |
+| `patch_silas_door_number_v1.md` | **Closed:** the mezzanine suite has no numbered row of doors (2k). | None. |
+| `patch_suite_and_suitemates_v1.md` | **Ruled December 22, 2026** (2k). | None. |
+| `patch_base_magic_color_v1.md` | **Superseded by Bible v35.** Both blues stay. | None. |
 
 **Closed, for the record:** `patch_barren_year_v1.md`, `patch_calendar_weekdays_v1.md` (but for the Chapter 20 line above) and `patch_ch24_knees_gesture_v1.md` are applied; `patch_ch24_tuesday_weekday_v1.md` is superseded. The two bank files (`v9_banked_moments_v1.md`, `v9_natural_speech_bank_v1.md`) are V9 work already listed in 2b and Section 8.
 
