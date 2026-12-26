@@ -94,7 +94,8 @@ These must be in the early or middle chapters before the climax can work. Some a
 - **The mark, Ch33:** when Rook looks at the empty square again, there is a small round hole in the paving with frost round it. The same mark is on Silas's coat in Ch40.
 - **One line, Ch37:** while showing her map, Voidheart mentions that she can hold a tear still for a few breaths, but never open one. The author writes the line. *"Not that. Not yet."* stays.
 - **Ch40 stands.** She aims at the doorway (*"The doorway. Close it."*, *"Nobody touches him"*), needs him alive, and he steps into the line to save Theo. Hana's *"it is a suppression thing"* is her first guess in the moment.
-- **The explanation, in the hospital chapters (author's addition):** a researcher explains what the slug was doing, after it was taken out of Silas. Then Aiden or Hana says the rest: it was trying to close Silas's Void. V8 never says the slug was removed, so this fills that gap too. **Open:** the scene, who explains, and when Silas is told.
+- **The explanation (author's addition; placed December 26, 2026): Ch42, the Wednesday, at Ost's desk.** The healers took the slug out and sent it to the Office. Ost explains what it does: it pulls edges together until they shut. Hana, who read the wound two days earlier, is the one who says it was trying to close Silas. Keep it very short; nobody adds anything after her. V8 never says the slug was removed, so this fills that gap too.
+- **Silas is told before Ch48,** by Hana, plainly, in one short moment (chapter to be chosen when those chapters are rewritten). When he reaches for his Void in Ch48 he is afraid of what might be missing, and it is all still there.
 - **Already in V8 and worth keeping:** in Ch42 Hana reads the wound as a page torn out *"and the edges pressed back together."* In Ch48 Silas finds his Void *"exactly the same,"* so the slug failed.
 
 **Watch Chapter Thirteen (December 26, 2026):** the construct, the dome record and the first photograph all land there. Keep each one small.
@@ -593,7 +594,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 ### 14d. Decisions already listed elsewhere in this plan
 
-For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon (**ruled December 26, 2026**, 2d; the hospital explanation is still to be placed).
+For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon (**ruled December 26, 2026**, 2d).
 
 ---
 
