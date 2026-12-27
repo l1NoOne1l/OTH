@@ -595,6 +595,9 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 - **Keep:** Silas's east window and every *facing east* beat, the "west district," Lucas's map, and the Ch8 walk through the east gate.
 - **Change, Ch8 to 15** (*southwest*, *south and west*, *south by southwest* for the center or the pull): Ch8 (two places, with the walk *"away from the dark central towers"*), Ch10, Ch11 (twice), Ch13, Ch15.
 - **Change, Ch19 to 35** (*east-northeast*, *east and a little north* become *east-southeast*, *east and a little south*): Ch19 (three), Ch21 (three), Ch23 (two), Ch33, Ch35. A few are spoken (Ch19 line 165).
+- **Change, the hotel at the cliff (found by the continuity check, December 26, 2026):** Ch35 line 226 sees the hotel from the tower lift *"at the place where the city stopped and the cliff began and the sea lay flat and bright behind it,"* but the cliff and the sea are in the south (setting file, 1.3). It becomes *"out at the northwest edge, where the city stopped"* (narration). **Ch35 line 89 stays:** the cliff *"at the bottom edge of the pane"* lies south of the hotel. **Ch37 line 65 stays:** *"a hotel at the very edge"* reads as the northwest edge.
+- **The setting file is turned to match** (December 26, 2026): its compass (1.3) now puts the Academy in the northwest, with the core east and a little south of it.
+- **Still the author's:** which way the sea lies from the towers. Ch35 line 264 has Voidheart look *"east, toward the sea,"* and the setting file keeps the sea in the south. Also the shopping center, *"about twenty minutes' walk southwest"* of the hotel (Ch8), which the ruling does not move.
 
 **S21, the greenhouse fig (author, December 26, 2026): alive.** Ch33's *"with the fig dead in its pot"* becomes the fig grown up through the broken roof. He still misses his own small one, at home.
 
