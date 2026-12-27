@@ -623,7 +623,7 @@ For completeness, these wait on the author and are written up where they stand: 
 
 *Ten things the plan did not yet capture, found when every V9 idea was checked against the V8 chapters on `main` (December 18, 2026). Added at the author's request. Nothing here changes a chapter. Items 2 to 5 need the author's ruling before the pass starts.*
 
-1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). None of it is in this plan yet. A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue (the author's to edit by hand), and it does not check house style.
+1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check started December 27, 2026 and is filed in Section 17.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue (the author's to edit by hand), and it does not check house style.
 2. **Length policy.** The revision protocol (Section 1; Bible, *Novel Revision Protocol*) says every scene grows **+50–90%**. V8 is already about **490,000 words**, so that would give roughly 735,000 to 930,000. The author has also ruled that length is **a guide, not a quota** (November 2026). **RULED (author, December 19, 2026): A3 + B3 + C1 + D2.**
    - **A3, growth.** Growth only for the pre-tear chapters (1–7) and the other chapters under 8,000 words (in V8: 2, 4, 5, 6, 7, 9, 10, 11, 15, 18, 19, 23, 27, 39). Every other chapter gets the cinematic line pass with no growth target. Chapter 7 grows by replacing its montage with full scenes, not by expanding the montage.
    - **B3, floor and soft ceiling.** 8,000–10,000 words for ordinary chapters, 12,000+ for major ones, as in `CLAUDE.md`. Any chapter over about **15,000** gets a *does each scene earn its place?* check (in V8: 24, 29). A check, not a cut target.
@@ -674,3 +674,36 @@ For completeness, these wait on the author and are written up where they stand: 
 - **Dialogue.** Cutting dialogue with a scene is fine. Any bridging dialogue needed to join two chapters is new dialogue: the author writes or approves it.
 - **The romance rule.** New pre-tear chapters fall under the original seeding rules: subtle, deniable, Silas observing and misattributing.
 - **Numbering.** Every chapter number after the insertions changes. Renumber once, at the end of the structural decisions, and update the Bible's chapter map in the same pass.
+
+---
+
+## 17. The ChatGPT review, checked item by item (started December 27, 2026)
+
+*The review lives in `ChatGPT/`. Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
+
+**Progress:** the README's six priorities, its calendar section and its five scene ideas are checked (17a, 17b). The six part files (`01` to `06`) are still to be checked line by line, one batch at a time.
+
+### 17a. The big story questions
+
+| # | The claim | Checked | Status |
+|---|---|---|---|
+| 1 | **The way home could open onto the wrong room.** Fell Street cycles five rooms and only Hana can pick one; she goes through, and Ione opens it alone | **True.** Ch36 (*"nobody else can find the room he's in"*; Hana holds *"one room out of five"*). Hana warns Aiden about the wrong *hour* and never the wrong *room*. Ch40 shows Ione's openings did reach the right corner, at other moments, so only the worry is missing. **On the page already:** the third room is the one that *pushed back* (Ch30, Ch34, Ch36) | **Waiting** |
+| 2 | **The pocket brass could be reading its own old sample.** | **True, small.** Ch36: Hana holds *"a piece of the two seconds"* into its channel on the Friday. Ch38: she takes a faint trace as proof he is alive now. Everything it reads later (the Tree, the door, his decline) is plainly live | **Waiting** |
+| 3 | **Silas says Theo's name in front of Vance.** Ch35: *"And tell Theo,"* then *"I did not say his name."* In Ch37 Voidheart does not know it | **True**, a flat contradiction | **Waiting** |
+| 4 | **Aiden dreads the tier drop he was working for.** Ch24, Ch36 and Ch47 (Naomi): dropping a tier is the goal. Ch47 (Aiden): it means *"a Standard collar"* | **True, and worse than the review says.** There are only two collars, Standard and Deluxe (Prologue; Bible, *The Director Collar*), and Aiden is not Elected, so he already wears a Standard one. The review's option of making collar demotion a separate penalty **is against canon** | **Waiting** |
+| 5a | **Thornfield cannot rank second by number of events.** | **True.** Nine doors hold 27 events. Fell Street has 4 and Thornfield 2, so the other seven share 21, and at least one has 3 or more (Ch22, Ch24) | **Waiting** |
+| 5b | **The watch's sale is not the date or place of its return.** | **True, half answered on the page:** Ost distrusts it himself in Ch47 (*"it fits too neatly"*). The watch stays a mystery (2f) | **Waiting** |
+| 6 | **Nobody chooses the sealing** | **Already settled:** Section 15, item 3, E1 (the price of Naomi's desk) | Settled |
+| 7 | **How Scarlett reaches Coldwater Row before the others** (from file `05`) | **True, small.** She is at the pane in the hotel when she sends them up Rope Lane (Ch38), and at the Row, out of breath, when they come down (Ch40). She is a cheetah, and the Epilogue has the hotel empty when the pane dies, so the run is possible; nobody says she left | **Waiting** |
+
+**Out of date in the review:** its calendar options (2e has the ruled dates), the letter that counts days after its own delivery (2e, item 2), the household's rule seen *"every day for a week"* (14a), and the question of why the weapon is used (2d).
+
+### 17b. The review's five scene ideas
+
+| Idea | Against our rulings | Status |
+|---|---|---|
+| The hotel loses sight of Silas by choice | Fits; the same gap as row 7 | **Waiting** |
+| Theo has a say in the photographs | Fits 2g; no scene needed | **Waiting** |
+| Hana told Naomi about the clinic without asking Aiden (Ch47) | **True on the page.** She keeps it out of her notes in Ch46 and tells Naomi in Ch47 | **Waiting** |
+| A small disagreement at Christmas | The Christmas scene is ruled (2e: the gelato, Hana's POV); this could only be a moment inside it | **Waiting** |
+| Theo challenges *"for one"* on Lucas's behalf (Ch48) | **Against the ruling** in Section 15, item 3, F1 | Rejected |
