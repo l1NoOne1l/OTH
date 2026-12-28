@@ -59,7 +59,7 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 **RULED (author, December 22, 2026): the four open questions.**
 1. **The line, and the repeat: the words change.** Aiden does the butler voice as they come in dripping (one of the extra uses 2i asks for). With the wet shirt over his head, Silas says the **honest** version: the joke stings a little. Aiden: ***"What?"*** Silas tells the **funny** version instead: a rich ancestor who picked a grand fox name, and a family that now sells cloth. **Aiden works out the sting himself** and stops; Silas asks for the voice back. The reader knows what Aiden did not hear.
 2. **When: Saturday, October 14 (V9 calendar), on the way back from the bakery,** between Chapters Five and Six, probably in a new chapter (Section 16). It puts one of the Saturday croissant walks on the page; V8 only remembers them after the tear. Samuel is behind the counter and Theo is only a boy on a stool: background, not named, nothing pointed at. Kevin, Marcus and Dex already live in the suite, so Aiden walks past them to Silas's bed and nobody comments.
-3. **POV: Silas.** He assumes the shirt muffled him; the reader may suspect another reason. **After the tear, Aiden remembers one piece of it,** as a fragment (Section 3, *Flashbacks after the tear*). Which chapter is to be decided.
+3. **POV: Silas.** He assumes the shirt muffled him; the reader may suspect another reason. **After the tear, Aiden remembers one piece of it,** as a fragment (Section 3, *Flashbacks after the tear*). **Ch26, the opening** (14e, item 5).
 4. **The drying unit: both.** Aiden tells him to use it and Silas keeps talking, dripping on the carpet, because he would rather finish the conversation. He uses it afterward, which gives the scene its ending.
 
 **The rain itself: the one hard rain (author's ruling).** Chapter Thirty-Three has Silas remember Skyview's December rain as *"soft, not hard."* That line stands. This one is a sudden downpour in October, unlike the usual rain, which is why they are caught out and why the day is remembered.
@@ -100,7 +100,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 - **One line, Ch37:** while showing her map, Voidheart mentions that she can hold a tear still for a few breaths, but never open one. *"Not that. Not yet."* stays.
 - **Ch40 stands.** She aims at the doorway (*"The doorway. Close it."*, *"Nobody touches him"*), needs him alive, and he steps into the line to save Theo. Hana's *"it is a suppression thing"* is her first guess in the moment.
 - **The explanation (author's addition; placed December 26, 2026): Ch42, the Wednesday, at Ost's desk.** The healers took the slug out and sent it to the Office. Ost explains what it does: it pulls edges together until they shut. Hana, who read the wound two days earlier, is the one who says it was trying to close Silas. Keep it very short; nobody adds anything after her. V8 never says the slug was removed, so this fills that gap too.
-- **Silas is told before Ch48,** by Hana, plainly, in one short moment (chapter to be chosen when those chapters are rewritten). When he reaches for his Void in Ch48 he is afraid of what might be missing, and it is all still there.
+- **Silas is told before Ch48,** by Hana, plainly, in one short moment (**Ch46,** 14e, item 3). When he reaches for his Void in Ch48 he is afraid of what might be missing, and it is all still there.
 - **Already in V8 and worth keeping:** in Ch42 Hana reads the wound as a page torn out *"and the edges pressed back together."* In Ch48 Silas finds his Void *"exactly the same,"* so the slug failed.
 
 **Watch Chapter Thirteen (December 26, 2026):** the construct, the dome record and the first photograph all land there. Keep each one small.
@@ -207,7 +207,13 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **Keep:** the reader first learns of the killing at the tower (Bible, Section 0-b). So **Scarlett must not know the reason in Ch8**; she only knows that nobody has seen one.
 
-**Waiting for the author:** whose collars she went after; her count (*"There are more than these,"* then *"a dozen people,"* both Ch37); where the reader is told; the wording of her line; and a date slip (Ch37 has her partner taken *"four years ago"* after *"a year"* out of the bunker, but the doors opened about four years ago, Ch8).
+**RULED (author, December 28, 2026):**
+- **Whose collars: mages first,** because their collars held more. That is why so few are left.
+- **Her count goes up** to an exact number, about **forty**. Both *"a dozen people"* lines in Ch37 change (hers, and Silas's *"You spent a dozen people"*). The dozen collars she raises stay: they are *"the ones I can still look at."*
+- **The reader finds out in steps:** Scarlett has never met a mage (Ch8); Silas sees the soldiers' small magic and wonders (Ch35); Voidheart explains (Ch37).
+- **Her line, calm and polite:** *"I offered each of them a place here. The ones who said no, I killed. I don't leave a mage at my back."*
+- **The date slip:** *"We'd been up out of the bunker a year"* (Ch37) becomes *"a few months."*
+- **It pays off in Ch40:** *"Stand down"* is the one time she lets a mage go. Nobody says so.
 
 ### 2j. Silas and Theo's fox surnames (author, December 2026)
 
@@ -294,7 +300,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
    - **Chapters 28, 30 and 32:** *"the break"* and *"term had finished on Friday"* become the Landing Day break. Term itself still ends on Fri Dec 22.
    - **Plant it early:** one light mention in the pre-tear chapters, so the holiday is familiar before Chapter 34.
    - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
-   - **Not yet decided:** what people say to each other on the day, and any customs beyond the goose. Claude brings options before Ch34 (14e).
+   - **RULED (author, December 28, 2026):** people say *"Happy Landing Day,"* and there is a lamp in the window for the first ships (14e, item 1).
    - **The Christmas scene with Silas home is now the only Christmas in the book.**
 7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
 
@@ -313,7 +319,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 *From the attachment notes. These guide what the pre-tear chapters (Prologue to Chapter Seven) spend their words on.*
 
 1. **Let him be enjoyable to be around**, not only burdened. Moments where nothing is wrong: teasing Aiden, annoying Hana on purpose, a ridiculous opinion, getting competitive over something trivial, a useless skill he is proud of, a food preference everyone mocks, a habit Kevin discovers after moving in, laughing too hard at something stupid. **The goal is presence, not comic relief.**
-2. **Give him one ordinary future the reader can picture**: a place, a restaurant he and Aiden keep meaning to try, a plant he is failing to keep alive, a dish Kevin is teaching him. After the tear the question becomes *he was supposed to do that.* **RULED (author, December 22, 2026): Hana's fig-and-honey gelato.** In Ch2 and Ch3 Hana swears she once had the flavor somewhere in the city and Aiden says she dreamed it; V8 never returns to it. In V9 **Silas finds the shop before the tear and tells nobody:** he is saving it as a surprise for both of them, so only the reader knows. After the tear Hana and Aiden do not know what they missed. **Near the end, once he is home, he takes them,** and Hana gets to be right. They go **at Christmas** (2e). *Still to place: the chapter where he finds it.*
+2. **Give him one ordinary future the reader can picture**: a place, a restaurant he and Aiden keep meaning to try, a plant he is failing to keep alive, a dish Kevin is teaching him. After the tear the question becomes *he was supposed to do that.* **RULED (author, December 22, 2026): Hana's fig-and-honey gelato.** In Ch2 and Ch3 Hana swears she once had the flavor somewhere in the city and Aiden says she dreamed it; V8 never returns to it. In V9 **Silas finds the shop before the tear and tells nobody:** he is saving it as a surprise for both of them, so only the reader knows. After the tear Hana and Aiden do not know what they missed. **Near the end, once he is home, he takes them,** and Hana gets to be right. They go **at Christmas** (2e). **Placed December 28, 2026:** a new chapter between the Exhibition and the tear; he asks them to keep Landing Day free (14e, item 4).
 3. **Every major character knows a different Silas.** Hana: the one who can share silence without performing. Kevin: the one who is weirdly competitive over a household task. Aiden: the one who stops performing competence in private. Marcus: a kindness Silas never registered. Dex: an annoying habit nobody else noticed. *The reader finds out Silas was larger than his own POV.*
 4. **Let him be wrong.** He withdraws, assumes what someone needs, avoids apologizing, takes Kevin's patience for granted, hurts Aiden without noticing, gets defensive. That is **unfinished business**: Aiden can love him and be angry; Kevin can think he is owed an apology; Hana can know which argument she will resume.
 5. **Acts of care he does not announce.** He remembers how someone takes a drink, notices Hana has not eaten, quietly stops raising a subject Marcus dislikes, leaves something mended without comment. **Already on the page:** Silas paid for Kevin's storage upgrade anonymously (Ch2); he built Kevin's chair a hand's width taller and never said so (found in Ch28); he left Hana an almond pastry the week before the third (Chapter Thirty-Four draft). V9 should make sure the reader **sees** some of these before the tear, so the absence after is physical.
@@ -653,7 +659,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 1 | The new name paragraph for Vossworth | 2i |
 | 10 | The white-light line in the magic talk: shields are pale yellow | 14b, spell colors (line 31) |
 | 8 | Scarlett on mages: a few kept their magic, and she has never met one | 2l |
-| 37 | Voidheart: the last mages work for her or are dead | 2l |
+| 37 | Voidheart: the last mages work for her or are dead; both *"a dozen people"* lines; *"a few months"* | 2l |
+| 34 | *"Happy Christmas"* becomes *"Happy Landing Day"* (three times), and *"It's still Christmas"* | 14e, item 1 |
+| 46 | Hana tells Silas what the slug did | 14e, item 3 |
 | 11 | The spell-color line | 14b, spell colors (line 115) |
 | 19 | *East-southeast* where the direction is spoken | S16 (line 165) |
 | 20 | Naomi: *"like yesterday's,"* not *"like Friday's"* | Calendar patch |
@@ -677,15 +685,13 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | All | Spoken contrast-corrections and pet comparisons | Section 11 |
 | Merged chapters | Any dialogue needed to join two chapters | Section 16 |
 
-**Claude still has to bring options first,** because these decide something in the story:
+**The five that needed the author's choice: all RULED December 28, 2026.**
 
-1. What people say to each other on Landing Day (Ch34).
-2. How Silas and Aiden find out that the sealing was the price of Naomi's desk (Ch48).
-3. Which chapter has Hana telling Silas about the slug.
-4. Which chapter has Silas finding the gelato.
-5. Which chapter has Aiden's piece of the rain memory.
-
-*Options for all five were given on December 28, 2026; waiting for the author.*
+1. **Landing Day (Ch34):** people say *"Happy Landing Day."* The custom is **a lamp in the window**, for the first ships. It mirrors the hotel, which has to hide its light; nobody points that out. *(Claude has offered one extra, a toast at the goose lunch; waiting.)*
+2. **The sealing and Naomi's desk (Ch48):** Silas works it out at the counter from the morning digest: one item says Naomi keeps her post, another that sealing began six days later (panel Tue Feb 13, work Mon Feb 19, digest Wed Feb 21). When Theo flies Rook over Fell Street they see her watching the work, and nobody says it aloud. It becomes one more reason he does not ask her for another opening; *"for one"* stays (Section 15, F1).
+3. **The slug (Ch46):** Hana tells Silas during his half-hour visit after her surgery. Her eyes are bandaged, so she tells him without seeing his face. It is why he keeps away from his Void until Ch48.
+4. **The gelato shop:** Silas finds it in a **new chapter between the Exhibition and the tear** (Oct 24 to Nov 4). He asks Aiden and Hana to **keep Landing Day free** and will not say why. Ch34 falls on that day, with both of them at the bench. They know he had a plan; only the reader knows what it was. This is also the early mention of the holiday that 2e asks for.
+5. **The rain memory (Ch26, the opening):** a Saturday, and Aiden's body gets up for the bakery walk on its own, the walk where the rain caught them. He already knows he loves Silas (Ch12), so he understands why he missed what Silas said: he was looking at him. A fragment, a little funny and a little painful.
 
 ---
 
@@ -704,7 +710,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
    - **B1, Chapter 48 keeps its last line:** *"Do you think Luna knows we got home?"*
    - **C1, the Epilogue keeps its cliffhanger:** *"How many can you take?"*
    - **D1, the household never learns that Silas lived.** Scarlett and Lucas believe he died; Luna refuses to decide. No sign reaches them anywhere in V9. **This covers V9 only; book two reveals it** (author, December 21, 2026), so V9 must leave that reveal possible.
-   - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; Claude brings options, then writes it (14e).
+   - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out: ruled, 14e, item 2.
    - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
 4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **ANSWERED (author, December 22, 2026):** Silas, Kevin, Marcus and Dex. See 2i and 2k.
 5. **The calendar shift after the rescue (extends 2e). RULED (author, December 21, 2026): A1 + B1; the full date table is in 2e.** The original note: Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.
@@ -751,7 +757,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). Files `02` to `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and **waiting for the author** (17d). Files `03` to `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -825,3 +831,65 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 **Already settled:** the three-category magic speech (Ch10) and the shield's grade go with the base-magic rules and 2b; surnames on collars (2h); the Barren compass (S16); *"November 2809"* (Ch8) is right under the V9 calendar.
 
 **Kept from its praise and trims:** the order of objects (the cup, Kevin's door, Lucas's weapon given back whole); the bookstore's first voice as Chapter Eight's turning point; *"The bench was warm"* (Ch9). It suggests trimming the repeated suspicion of the Network before the Ch4 meeting and the repeated rooftop lists in Ch8.
+
+### 17d. Chapters 11 to 19 (`02-Ch11-19.md`), checked December 28, 2026
+
+**Needs the author's choice (all waiting):**
+
+| # | The claim | Checked | Claude's pick |
+|---|---|---|---|
+| 1 | Silas remembers a crack he never saw (Ch7, Ch17, Ch19) | **True.** In Ch7 he is on the bench, unable to move, and only *hears* the ceiling go. In Ch17 he *"stood under that ceiling and looked up at it for about a second and a half,"* with both arms over his head. He and Theo compare the two cracks, so the reader needs to have seen his | He looks up in Ch7 and sees it. His hands reach for the tear by themselves (already in Ch7), which is what he tells Theo in Ch17 instead of the arms over his head. The review's version is a reflection in the glass wall |
+| 2 | The greenhouse never shows the same result twice in a row (Ch14) | **True.** 61 passes with no repeat is about 1 in 650,000 if each pass is a free pick from five, and Hana compares it to a card that goes back in the deck | Make it her discovery: the room has to let go of one version before it shows another. The *Key* then has to stop it letting go, and Ch30 is the first time anyone does |
+| 3 | Nobody asks whether her instrument is wrong (Ch14) | **True.** She has not been back to the greenhouse, so every pass replays the recording her eyes made that night, and the chapter never says so | Aiden asks. She replays a recording of an ordinary room and gets the same room every time |
+| 4 | Is Rook in the air while Luna runs the long route? (Ch11, Ch15) | **True.** Rule: the bird flies whenever anyone is outside (Ch11). In Ch15 *"the drone is up"* and also not going up until noon | Luna asked to run the first half on her own, and Scarlett bent her own rule. That is why she is at the window. The review's version (Rook up all morning, closer from noon) would have Scarlett see Theo before Luna does |
+| 5 | Hana breaks her promise and Aiden lets it go quickly (Ch16) | **Half true.** He does say *"You broke your promise"* and *"You did not have to spare me."* Nobody mentions Kevin, who already has a key to her lab | Aiden asks why she did not take Kevin. She has no answer |
+| 6 | Where is Theo's own collar? (Ch17) | **True, unclear.** Only SAMUEL is ever on the page, but Ch17 mentions the message *"on the boy's own"* collar and *"two working ones in my lobby."* Children do get collars (Ch26) | It was still upstairs by his bed at seven in the morning. Only his father's came through |
+| 7 | Scene idea: Lucas and Silas carry the files home (Ch19) | Fits. Ch19 only mentions Lucas losing *"the argument to the door"* with the rebar in one hand, and is under 8,000 words, so it may grow | Yes, short, inside Ch19. It sets up the strap |
+| 8 | Five people, four plates (Ch19, twice) | **True** | Silas's plate goes cold while he stands at the east window. Theo puts a second plate over it, as Luna did for Silas in Ch13 |
+
+**True and small (fix list, waiting for one approval):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 9 | The log says *"five, all non-converging"*; Hana only finds the fifth version around pass twelve (Ch14) | Five passes, none agreeing with the one before it |
+| 11, 13 | Subtitles say Day Two and Day Three | Day Three and Day Four (Bible) |
+| 11 | The bunkers were *"five centuries"* ago | About six years. **The same check for every ruin called five hundred years old:** Ch13 (window, guitar, files), Ch17 (the undergrowth), Ch21 (checked with file `03`) |
+| 11 | Scarlett whispers to Luna across two buildings | The shortwave Luna has carried for years (Ch15) |
+| 11 | The coyote drops the pipe, then is pictured holding it | He shows the missing length with empty hands |
+| 12, 14 | Aiden walked Hana home; two chapters later she walked him | Aiden walked her; Ebon told him to |
+| 12, 18 | **Found in this check:** Silas's books are sorted by author, then by size | By size |
+| 13 | The courtyard fight and the new rules were *"two days ago"*; Rook's name took *"two full days"* | Yesterday and last night; one day |
+| 13, 19 | The files cover *"the years right before the Scorch"*, then *"five hundred years"*; Ch23 has a hundred and forty | A hundred and forty years |
+| 13, 17, 19 | Lucas read the files long ago, then never opened them. Silas looks at the stack in the hotel before it has been carried there | Never opened; Lucas knows them from the register. The register is what Silas looks at |
+| 14 | Pass 61 has *"three"* earlier matches; four are listed, and each result has come up more than ten times | *"The same as pass forty-seven,"* and no count |
+| 14 | The food visit was *"thirty-one hours ago"*; that was the bathroom trip | About two days |
+| 14 | A pane goes from a millimeter to a centimeter and is called *thinner* | The other way round |
+| 14, 16 | The *Key* window is blank with a sentence in it; Hana closes it, then Naomi reads it | One sentence, one word on top; Hana means to close it and does not |
+| 15, 17 | On the roof it is *"six nights"*; in Ch17 the roof was *"four nights ago"* | Five nights; last night |
+| 15 | *"The four of us, letting you in"* | The three of us |
+| 15, 17 | The reserve is 63 before and after a part costs one point, and taking out food lowers it | 64 at the start of Ch15, so 63 after Lucas's part and 63, 61, 52 stand. Food lowers the count of stored bars |
+| 16 | Pass 73 is running, then has never started | Queued |
+| 16, 18, 24 | Naomi says a misconduct file and a wellness flag *will* come; at dinner both exist. Ch24 has the flag *"since before the third"* | Naomi says it in Ch16: the file has been open since October and nobody has read it; the flag is set and becomes a referral in ten to fourteen days. Ch24: since the first week. *(The review wanted a notice to arrive on the walk to dinner; this is simpler.)* |
+| 16 | *"Tuesday"* on a Saturday | Saturday. Ch9 and Ch12 weekdays go with the weekday calendar |
+| 16, 17 | *Samuel* and *Theo* are not on the shop sign | An officer says *Samuel*; Silas remembers a sister calling *Theo* off his stool |
+| 17 | *"Four hundred and ninety-six"* and a Scorch *"four years ago"* | Four hundred and ninety-eight; about six years ago |
+| 17 | The guitar was *"in four pieces and a rat had been living in it"*; in Ch13 it is whole, with two strings gone | Two strings gone, and a **bird** living in it (no ordinary animals but birds) |
+| 17 | *"I reconfigured it on my third day"* | The fourth day |
+| 17 | Scarlett speaks as if Eclipse might never learn of the gold; seven of them saw it on her order (Ch11) | *They have seen the gold. They do not know it works* |
+| 17 | *"How do you feel"*: Scarlett asked once before, on a roof | Luna was on the roof. Scarlett has never asked |
+| 17 | *"Scarlett knows how"* to open the storage, though he has told nobody | He will show her; he half remembers the rule from a safety lesson. He is still wrong (Section 10, item 8) |
+| 18 | Aiden told Kevin *"because I have to"* at night in Silas's bedroom | Half past six in the morning, in Kevin's room (Ch12). Silas's door stayed shut, so Kevin opening it is a first |
+| 18 | Naomi came *"this morning"* | This afternoon |
+| 18 | Marcus says *"since the Scorch"* in 2809 | *Since first year* |
+| 18 | Kevin repeats Hana's reasons for keeping quiet | Trim them; keep his admission that he is a coward about it |
+| 19 | **Found in this check:** the stack has been in the archive *"since about a month after the Scorch"*, when everyone was underground | Since about a month after the doors opened |
+| 19 | Four chairs *"because there were four of them"* before Silas came | There were three of them; the fourth became his |
+| 19 | Scarlett will watch the feed the whole way, and the household *"will not know for two hours"* | She will see it at once and still be two hours away |
+
+**Wrong or not needed:**
+- **Scarlett practicing with Rook on Day Five.** She has no collar and cannot run Rook (hard canon); she only watches the feed. Item 4 gives the useful half of that scene, the agreed check-in time, to Ch15.
+- **Luna never says the collar is standard.** Ch15 ends in the middle of the radio call and Ch17 opens on the wait, so she can have said it.
+- **The fifth chair is a waste when there is a spare.** Silas says so himself in Ch19. It costs too much, and that is the point.
+- **The fifth version's date in Ch14** is right; the slip is in Ch9.
+
+**Kept from its praise:** the borrowed book carried past Marcus (Ch12), the badly refilled lavender (Ch18), Luna and Hana choosing opposite ways to handle Aiden's and Silas's feelings, and Theo sitting down to prove Lucas wrong (Ch19).
