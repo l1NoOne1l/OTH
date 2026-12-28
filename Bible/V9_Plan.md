@@ -701,7 +701,16 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 33 | Scarlett: nowhere near the four places, and turn round if the ground leans | 17f, 4 |
 | 33 | Silas looks at Luna before she speaks for him; Lucas makes a sound before she says his voice is back; no rain *on this roof* | 17f, 5 and fix list |
 | 24, 32 | *"Seventy-five years,"* not *"a hundred and seventy-five"* | 17e, fix list |
-| Near the end | Naomi: the guard duty cancels itself when a collar goes silent (chapter settled with file `06`) | 17e, 3 |
+| 47 | The lunch room: Silas asks who sent the guards home; Naomi says nobody did, the duty cancels itself when a collar goes silent | 17e, 3; 17h, 1 |
+| 18, 43 | Aiden recruited Kevin in **Kevin's** room | 17h, fix list |
+| 42 | Silas says the coat looks warm; Kevin says it does not fit | 17h, fix list |
+| 44 | Theo: his parents think the tear dropped him in a basement | 17h, fix list |
+| 46 | Kevin asks to come and work in the lab; Hana says he has a key. Aiden's *"since about eight o'clock"* goes | 17h, 6 and fix list |
+| 47 | The elk asks about the ivy; Silas knows the Halls only from Luna; Ost: it shows where the leaf grew | 17h, 4 |
+| 47 | Naomi: *"seven weeks ago,"* not *"this morning"* | 17h, fix list |
+| 48 | Silas's mother: the copy of the waived bill told them his heart had stopped | 17h, 2 |
+| 48 | Silas to his mother: he loved Aiden from near the beginning, and had not admitted it | 17h, fix list |
+| 48 | Aiden's fear is learning on somebody; he asks the healer how to stop | 17h, 5 |
 | 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
 | 36 | Hana: cut *"Silas went five hundred years. So did the boy."* | 14b, home-side knowledge |
 | 37 | Voidheart: she can hold a tear still for a few breaths, never open one | 2d |
@@ -745,7 +754,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *Ten things the plan did not yet capture, found when every V9 idea was checked against the V8 chapters on `main` (December 18, 2026). Added at the author's request. Nothing here changes a chapter. Items 2 to 5 need the author's ruling before the pass starts.*
 
-1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check started December 27, 2026 and is filed in Section 17.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue, and it does not check house style.
+1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check ran December 27 to 28, 2026, is filed in Section 17, and is DONE.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue, and it does not check house style.
 2. **Length policy.** The revision protocol (Section 1; Bible, *Novel Revision Protocol*) says every scene grows **+50–90%**. V8 is already about **490,000 words**, so that would give roughly 735,000 to 930,000. The author has also ruled that length is **a guide, not a quota** (November 2026). **RULED (author, December 19, 2026): A3 + B3 + C1 + D2.**
    - **A3, growth.** Growth only for the pre-tear chapters (1–7) and the other chapters under 8,000 words (in V8: 2, 4, 5, 6, 7, 9, 10, 11, 15, 18, 19, 23, 27, 39). Every other chapter gets the cinematic line pass with no growth target. Chapter 7 grows by replacing its montage with full scenes, not by expanding the montage.
    - **B3, floor and soft ceiling.** 8,000–10,000 words for ordinary chapters, 12,000+ for major ones, as in `CLAUDE.md`. Any chapter over about **15,000** gets a *does each scene earn its place?* check (in V8: 24, 29). A check, not a cut target.
@@ -803,7 +812,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and ruled (17g). `06-Ending.md` is checked and **waiting for the author** (17h). It is the last file.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and ruled (17g). `06-Ending.md` is checked and ruled (17h). **The whole review is done (December 28, 2026).**
 
 ### 17a. The big story questions
 
@@ -948,7 +957,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 |---|---|---|---|
 | 1 | The watch proves too much (Ch22, Ch24, Ch47) | **True.** A pawnbroker's entry shows where the watch was in 2771. It does not show where or when it came back. 17a item 5 already covers the **time**; the **place** (four kilometers, three districts west) has the same hole, and Ch24 and Ch47 both build on it | Extend the same doubt to the place, in the same early Ch24 exchange: Ost asks Hana how far her own collar has traveled that day. *"At most thirty-seven years,"* and possibly back in the bakery itself. The review's other idea, a found-property report from Wick Street, would settle it, and the watch is meant to stay a mystery (2f) |
 | 2 | How the world erases an object (Ch20, Ch22, Ch24) | **True, two clashes.** Naomi says there is a gap in the registry (Ch20); Ost shows there is none (Ch22). Then Ost finds a one-unit slip for ordinary objects (Ch22) and later says ordinary objects close perfectly (Ch24) | One rule: **every object leaves one small slip.** For a common thing it looks like a clerk's mistake. For a rare thing six separate books disagree about the same unit, and that can be searched for. Ch20: Naomi says the numbers run on with no gap, and there should be one |
-| 3 | The guards in the empty lobby (Ch24) | **True.** Kevin only knows they were gone by nine or half past, so Hana cannot say *"under two hours"* or that it has happened six times. **Found in this check:** nothing after Ch24 ever answers it, and the Bible states it as fact | Kevin passed Emery on his way out to the library, about half past six. Hana writes it down as a suspicion. **The answer comes near the end, from Naomi:** a detail is tied to the collar, and when the collar goes silent the duty cancels itself. Nobody decided anything. It echoes Aiden, minutes earlier in the same scene and about the address: *"It'd be easier if it was a rule."* This one was a rule, and it is no easier. Exact chapter settled with file `06` |
+| 3 | The guards in the empty lobby (Ch24) | **True.** Kevin only knows they were gone by nine or half past, so Hana cannot say *"under two hours"* or that it has happened six times. **Found in this check:** nothing after Ch24 ever answers it, and the Bible states it as fact | Kevin passed Emery on his way out to the library, about half past six. Hana writes it down as a suspicion. **The answer comes near the end, from Naomi:** a detail is tied to the collar, and when the collar goes silent the duty cancels itself. Nobody decided anything. It echoes Aiden, minutes earlier in the same scene and about the address: *"It'd be easier if it was a rule."* This one was a rule, and it is no easier. **Settled (17h, item 1): the lunch room in Ch47** |
 | 4 | Naomi explains the address rule twice (Ch22, Ch24) | **True.** She tells Hana it protects Aiden from himself, and the next day both say she never explained it | Keep both, as two halves. Thursday: what he would do. Friday: what a kind interviewer could get out of him while he sits at home. Hana had only seen the first half |
 | 5 | Silas gives the leaf away (Ch21) | **True.** He decides to hide it, then asks Vance *"And the leaf?"* Nothing later depends on Vance having heard it | He asks what their instruments picked up, and never says *leaf*. Afterward he directs and **Lucas's hands** lay the stones back, since he has just collapsed and could not lift them alone before |
 | 6 | Who is the *"white fox"*? (Ch23, Ch25) | **Half true, and the review has the wrong answer.** It reads the white fox as Luna's old description and warns the redesign would erase her clue. **Luna is a hyena.** But Ch23 is muddled: the question fits Silas, while Luna says they did not ask about him and calls it her own four-year-old list. Ch25, Ch29 and Ch35 all treat the fox as Silas | The Order asks after **three** people: a fox (Silas, in his V9 colors), a boy, and a hyena with a scar, from a list four years out of date with the scar on the wrong side. *"They didn't ask about you"* goes. Luna's depot clue survives, and Theo's *"you're more famous than me"* works as written. 2i is right as it stands |
@@ -1115,9 +1124,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17h. Chapters 42 to 48 and the Epilogue (`06-Ending.md`), checked December 28, 2026
 
-**Needs the author's choice (all waiting):**
+**Needed the author's choice: all eight RULED December 28, 2026 ("go with your picks").**
 
-| # | The claim | Checked | Claude's pick |
+| # | The claim | Checked | Ruled |
 |---|---|---|---|
 | 1 | Who sent the guards home? (carried over from 17e, item 3) | Silas, Hana and Kevin all still wonder (Ch43, Ch45) | Ch47, the Office lunch room after the panel, with Silas, Aiden and Hana there. Silas asks, and Naomi says **nobody did**: the duty cancels itself when a collar goes silent |
 | 2 | How do Silas's parents know his heart stopped? (Ch48) | **True gap.** His mother says the news told her, and Silas thinks of footage of his name gone dark. The broadcast has neither | The infirmary posted them a copy of his **waived bill**, and *restarting the heart* was a line on it. The news told them the rest. It also proves Silas wrong in Ch44, where he assumes somebody official had told them first |
@@ -1128,7 +1137,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 7 | Luna never says what she does not know, yet she says Theo *"went home"* (Epilogue) | **True,** and it answers Ch48's last line, *"Do you think Luna knows we got home?"* She does not | She notices once: she saw him go into the white, and she did not see him arrive. It is too late to take the word back |
 | 8 | Why does Luna go west against Scarlett's order? (Epilogue) | **Thin.** She only says she is going to | Pell. His arm is hurt, and he is sitting on the one open platform everybody in the city has heard about |
 
-**True and small (fix list, waiting for one approval):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
