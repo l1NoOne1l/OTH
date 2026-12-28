@@ -190,6 +190,25 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
   - `patch_silas_door_number_v1.md` no longer applies in V9, because there is no numbered row of doors.
   - **Block the bed scenes (Section 4) and the rain scene (2a) in this layout.**
 
+### 2l. Where the last mages went (author, December 28, 2026)
+
+**The ruling (the author's addition to 17c, item 3):**
+- The bunkers could not hold everyone in Skyview, so the Scorch cut the population sharply. **Far fewer people were left with Directors Voidheart could spend on Ascension.**
+- By the time an attempt held, **the number of mages had dwindled to almost nothing.**
+- She then **"hired" the ones who were left.** They kept their magic by working for her. Anyone who refused was killed. The author's line, to be shaped: *"If you refuse, then I'll kill you like the rest of them. I don't want to take risks."*
+- **Her reason:** she does not like the idea that a mage **she let go willingly** might one day come back to finish her off.
+- **That is why Scarlett, and everyone else in the city, has never met a mage.** The last ones are all at Voidheart's towers.
+
+**Already on the page in V8, and it fits:**
+- Ch35: her soldiers near the towers have *"working collars and a little magic."* One warms a pot of tea in his hands; a bear lifts a beam on a white shine.
+- Ch37: a bear casts a lift on Silas during the escape. Vance says *"Please"* and steps out of his way.
+- Ch11 and Ch21: the patrols sent out to the edges carry pipes and cast nothing. In V9 the reason is that she keeps the hired mages close.
+- Ch37: *"It's also the reason I can't let you walk back out to that hotel."* The rule is now behind that line too.
+
+**Keep:** the reader first learns of the killing at the tower (Bible, Section 0-b). So **Scarlett must not know the reason in Ch8**; she only knows that nobody has seen one.
+
+**Waiting for the author:** whose collars she went after; her count (*"There are more than these,"* then *"a dozen people,"* both Ch37); where the reader is told; the wording of her line; and a date slip (Ch37 has her partner taken *"four years ago"* after *"a year"* out of the bunker, but the doors opened about four years ago, Ch8).
+
 ### 2j. Silas and Theo's fox surnames (author, December 2026)
 
 **The request, in the author's words:** *"can we have Theo and Silas comment on how their last names mean 'fox' in different languages?"* **V9 only.** In V8 the name is Northcott, which does not mean fox, so the current chapters stay as they are.
@@ -616,7 +635,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
 8. **The fox-surname beat** (2j) had five invented details, A to E. **All five ruled December 22, 2026** (2j).
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
-10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
+10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also Voidheart's entry and *New mages* (2l), and the date the Tree died (17c). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
 
 ### 14d. Decisions already listed elsewhere in this plan
 
@@ -633,6 +652,8 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 1 | Aiden: *"a term's worth"* | 14a, 1.9 |
 | 1 | The new name paragraph for Vossworth | 2i |
 | 10 | The white-light line in the magic talk: shields are pale yellow | 14b, spell colors (line 31) |
+| 8 | Scarlett on mages: a few kept their magic, and she has never met one | 2l |
+| 37 | Voidheart: the last mages work for her or are dead | 2l |
 | 11 | The spell-color line | 14b, spell colors (line 115) |
 | 19 | *East-southeast* where the direction is spoken | S16 (line 165) |
 | 20 | Naomi: *"like yesterday's,"* not *"like Friday's"* | Calendar patch |
@@ -663,6 +684,8 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 3. Which chapter has Hana telling Silas about the slug.
 4. Which chapter has Silas finding the gelato.
 5. Which chapter has Aiden's piece of the rain memory.
+
+*Options for all five were given on December 28, 2026; waiting for the author.*
 
 ---
 
@@ -728,7 +751,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and waiting for rulings (17c). Files `02` to `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). Files `02` to `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -757,19 +780,19 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17c. Chapters 1 to 10 (`01-Opening.md`), checked December 28, 2026
 
-**Needs a choice (waiting):**
+**All ruled (author, December 28, 2026):**
 
-| # | The claim | Checked |
-|---|---|---|
-| 1 | Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2) | **True.** She died when he was eight. Ch2 also says Earth broke *"before your grandparents were born."* Later chapters have her on a dock at nineteen, crossing an ocean (Ch15, 24, 26, 36), which reads as a crossing on Areth |
-| 2 | When the Tree died | **True.** *"In the Scorch"* (Ch10), a year after the doors opened (Ch8), a year after the Scorch (Bible) |
-| 3 | Whether mages died out | **True.** Scarlett says they *"haven't existed since before the Scorch"* and then that anyone who had magic kept it (Ch8) |
-| 4 | Silas asks for the Specialist shield after a warning (Ch6) | **Half true.** The review leaves out that he does stop and ask what it will cost; he goes ahead on *"momentum."* What is missing is something he wants |
-| 5 | Kevin's deleted photos come back with the upgrade (Ch3) | **True.** Extra storage does not restore deleted files |
-| 6 | Scene idea: Kevin objects to a kindness (the lift asks for Silas) | Fits Section 3, items 3 and 4, and the new pre-tear chapters (Section 16) |
-| 7 | Scene idea: Silas and Aiden try to make a dessert | Possible (Silas cannot cook), but the gelato already does this job (Section 3, item 2) |
+| # | The claim | Checked | Ruling |
+|---|---|---|---|
+| 1 | Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2) | **True.** She died when he was eight. Ch2 also says Earth broke *"before your grandparents were born."* Later chapters have her on a dock at nineteen, crossing an ocean (Ch15, 24, 26, 36), which reads as a crossing on Areth | The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays |
+| 2 | When the Tree died | **True.** *"In the Scorch"* (Ch10), a year after the doors opened (Ch8), a year after the Scorch (Bible) | It burned in the Scorch and took until about a year after the doors opened to die. Scarlett and Lucas are both right. The Bible line is corrected on the next update |
+| 3 | Whether mages died out | **True.** Scarlett says they *"haven't existed since before the Scorch"* and then that anyone who had magic kept it (Ch8) | No new mages since the Tree died; a few kept their magic, and Scarlett has never met one. **The author's reason is in 2l** |
+| 4 | Silas asks for the Specialist shield after a warning (Ch6) | **Half true.** The review leaves out that he does stop and ask what it will cost; he goes ahead on *"momentum."* What is missing is something he wants | He wants to win one thing the leaf did not give him. Ebon has a brief word with him afterward, which Ch9 already mentions |
+| 5 | Kevin's deleted photos come back with the upgrade (Ch3) | **True.** Extra storage does not restore deleted files | The Network never really deleted them; it kept them until someone paid |
+| 6 | Scene idea: Kevin objects to a kindness (the lift asks for Silas) | Fits Section 3, items 3 and 4, and the new pre-tear chapters (Section 16) | Yes, banked for the new pre-tear chapters (Section 16) |
+| 7 | Scene idea: Silas and Aiden try to make a dessert | Possible (Silas cannot cook), but the gelato already does this job (Section 3, item 2) | Skip |
 
-**True and small (fix list, waiting for one yes):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
