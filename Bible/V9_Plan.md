@@ -803,7 +803,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and ruled (17g). File `06` is still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and ruled (17g). `06-Ending.md` is checked and **waiting for the author** (17h). It is the last file.
 
 ### 17a. The big story questions
 
@@ -1112,3 +1112,53 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 - **Two extra evening runs in Ch34.** The count works once the four are cut.
 
 **Kept from its praise:** Aiden warming Theo's hands and Theo later breathing on Silas's; Kevin's message he never sends, and his begging for six o'clock; *"Nobody else in the world would mend a bridge to run away on."*
+
+### 17h. Chapters 42 to 48 and the Epilogue (`06-Ending.md`), checked December 28, 2026
+
+**Needs the author's choice (all waiting):**
+
+| # | The claim | Checked | Claude's pick |
+|---|---|---|---|
+| 1 | Who sent the guards home? (carried over from 17e, item 3) | Silas, Hana and Kevin all still wonder (Ch43, Ch45) | Ch47, the Office lunch room after the panel, with Silas, Aiden and Hana there. Silas asks, and Naomi says **nobody did**: the duty cancels itself when a collar goes silent |
+| 2 | How do Silas's parents know his heart stopped? (Ch48) | **True gap.** His mother says the news told her, and Silas thinks of footage of his name gone dark. The broadcast has neither | The infirmary posted them a copy of his **waived bill**, and *restarting the heart* was a line on it. The news told them the rest. It also proves Silas wrong in Ch44, where he assumes somebody official had told them first |
+| 3 | Hollis kept logging Aiden at bench four while he sat at the hospital (Ch47) | **True,** and Naomi puts that record in front of a panel | Hollis never lied. He wrote *"Exhibition piece, bench four"*: the piece was there every day, and he logged the piece. The office took it for the person. Aiden sees it as he reads |
+| 4 | Ivy grows in the streets there too, so how does Silas know the leaf came from the Halls? (Ch47) | **Half true.** The pale back and the rubbed edge answer it, but nobody asks, and he has never seen the Halls | The elk asks. Silas says he knows it only from Luna's telling. Ost adds that this says where the leaf **grew**, and nothing about where it crossed |
+| 5 | Aiden puts off the healer as he put off the letter (Ch48) | **True,** the same beat twice | A different fear: he could not stop with Hana, and he does not want to learn on somebody. His message asks for one thing first, how to stop |
+| 6 | Give Kevin a reason to come back to Hana's lab | **Fits.** He keeps her key in Ch42 and never uses it | In Ch46, when he sits down on her floor, he asks whether he can still come and work in the lab. She says he has a key |
+| 7 | Luna never says what she does not know, yet she says Theo *"went home"* (Epilogue) | **True,** and it answers Ch48's last line, *"Do you think Luna knows we got home?"* She does not | She notices once: she saw him go into the white, and she did not see him arrive. It is too late to take the word back |
+| 8 | Why does Luna go west against Scarlett's order? (Epilogue) | **Thin.** She only says she is going to | Pell. His arm is hurt, and he is sitting on the one open platform everybody in the city has heard about |
+
+**True and small (fix list, waiting for one approval):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 18, 43 | Aiden came to **Kevin's** room on the fourth (Ch12); both later say Silas's bedroom | Kevin's room, past Silas's shut door |
+| 42 | Hana says nobody has been in Silas's room since the third; she read it herself in December (Ch24) | Nobody but her |
+| 45 | Kevin has not walked up to the residence since he moved out; he fetched Silas's clothes (Ch43) | Once, for the clothes |
+| 42 | The docker's coat reaches Kevin's wrists and *"fits"*; it is a hand short (Ch39, Ch45) | Silas says it looks warm; Kevin says it does not fit |
+| 43, 44 | Their hands touched on the car seat (Ch43); the next day Silas remembers a gap *"all the way"* (Ch44) | Yesterday one hand lay on the other; today their fingers close |
+| 43, 48 | Silas loved him from *"near the beginning"* (Ch43), then *"about our second year"* (Ch48) | The beginning. The balcony is when he nearly said it, a bit under two years ago |
+| 48 | *"I didn't know until I was somewhere I couldn't tell him"*; he had a sentence ready on the balcony | He had not admitted it |
+| 43 | *"Four dim letters"* | *"Your name"* |
+| 44 | He has not cast since he woke, but he warmed his hands in secret (Ch48; ruled in 14a, 1.12) | The skillet is the first spell he has done **in front of the world**; the secret stays for Ch48 |
+| 44 | Seven potato rounds: at least eight get eaten and the fourth survives | No count; the fourth survives |
+| 44 | In the passage Aiden takes a hand that is holding a plate | Aiden takes the plate first |
+| 44 | Theo's parents think he was in a basement, though the news said a tear | They think the tear dropped him in a basement |
+| 45 | **Found in this check:** Kevin has a practical that afternoon, but the V9 date (Jan 15) is before term starts | A make-up practical, for one he missed in the autumn |
+| 45 | He never casts outside practicals; he warmed Aiden's kettle in Ch12 | *"Unless somebody needs feeding"* |
+| 45 | **Found in this check:** the lobby guards wore gray | Dark coats (17f) |
+| 46 | Hana has scanned nobody in six weeks, yet read Silas's walk | She watched him walk, with no scan |
+| 46 | She drank too fast at twenty past twelve; Aiden says about eight | Cut the hour |
+| 47 | Twenty-six attendances, about seventeen of them real | Recount from the V9 log dates (2e, item 2) |
+| 47 | Naomi says the finding was written *"this morning"*; the letter is seven weeks old | *"Seven weeks ago"* |
+| 48 | Silas remembers watching Rook vanish; he was unconscious (Ch43) | The memory is Theo's |
+| 48 | The table is laid for three, though his mother was not told the day | He wrote to say which day, and left out that he was bringing Aiden. Goes with 14b |
+| 43, 46, 47 | Speeches about how carefully somebody is about to speak | Trim, by the natural-speech rule |
+
+**Already settled:** the sealing (Section 15, E1); Aiden's review and the letter's dates (17a, item 4; 2e); the clinic slip (17b); the sleeping chair (14a, 1.21); Scarlett's arm (17g); Kevin's chair; the mother's message (14b); the shear.
+
+**Wrong or not needed:**
+- **Kevin should question the leaf in Ch45.** He chooses not to ask, and that is the point of the moment. The elk asks instead.
+- **Does ending Silas's monitor end Aiden's too?** Ch46 says it ended every window.
+
+**Kept from its praise:** Luna's fingers, which Silas is sure she will bind herself and Lucas binds; the little dress taken home outgrown, and Wenna's coat; the fourth mug.
