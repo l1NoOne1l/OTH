@@ -13,14 +13,17 @@
 3. **The Barren side counts days, never dates.** Day One is November 5th to 6th at home.
 4. **Leave alone:** old records, other years, and comparisons that only borrow a month (*a January sort of cold*).
 
-## 2. The one date the ruling did not catch: Chapter Four
+## 2. Chapter Four moves to Monday, October 2nd
 
-Its date is a **Saturday** (October 28th in V8, September 30th in V9), but line 16 and line 48 both say it is **Monday**, with students walking between classes. **For the author to pick:**
+**RULED (author, December 28, 2026).** Its old date was a **Saturday** (October 28th in V8, September 30th in V9), but line 16 and line 48 both say **Monday**, with students walking between classes. The Monday lines stay and the date moves. What changes with it:
 
-- **A (recommended): Monday, October 2nd.** The Monday lines stay. In exchange, Silas waits about four days to answer the Network instead of two (4:3 and the lines after it), and *three days since the meeting* (5:4) becomes two.
-- **B: keep Saturday, September 30th,** and change the two Monday lines and the class-day details.
-
-The table below uses A until the author rules.
+| Where | V8 | V9 |
+|---|---|---|
+| 4:3 | "Two days" before he answers the Network | **four days** (Thursday to Monday) |
+| 4:7, 4:8 | "the two days," "those two days" | **the four days,** with a weekend in them; check the classes, drills and dinners he lists |
+| 4:9 | "the morning of the twenty-eighth" | **the morning of the second** |
+| 4:12, 4:16 | late October; October grass | **early October; October grass stays** |
+| 5:4 | "Three days had passed," "those three days" | **two days** |
 
 ## 3. The months
 
@@ -98,7 +101,7 @@ Most gaps before December 3rd do not change, because both ends moved together. T
 
 | Where | Now | Should be |
 |---|---|---|
-| 4:16, 4:48 | Monday | see Section 2 |
+| 4:16, 4:48 | Monday | stays; the date moved (Section 2) |
 | 9:208 | "ordinary Tuesday at six" | Sunday evening |
 | 12:215 | "ordinary Wednesday" | Monday |
 | 16:21, 16:35 | "Tuesday afternoon" | Saturday |
@@ -133,9 +136,9 @@ Most gaps before December 3rd do not change, because both ends moved together. T
 
 | Line | V8 | V9 |
 |---|---|---|
-| 2 | **Subtitle:** October 28th, 2809 | **October 2nd, 2809 *(see the choice above)*** |
-| 12 | …nremarkable. Overcast again — Skyview's late October weather settling into its pattern of gr… | late September |
-| 16 | …tracing slow lines across the quad's brittle October grass. I passed the practice courts and… | September grass |
+| 2 | **Subtitle:** October 28th, 2809 | **October 2nd, 2809** |
+| 12 | …nremarkable. Overcast again — Skyview's late October weather settling into its pattern of gr… | early October |
+| 16 | …tracing slow lines across the quad's brittle October grass. I passed the practice courts and… | October grass stays |
 
 ### Chapter 5
 

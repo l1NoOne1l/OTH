@@ -106,7 +106,7 @@
 ## Chapter 4
 
 **What this chapter owes**
-- [ ] **The weekday is wrong in V8:** see `V9_Calendar.md`, Section 2.
+- [ ] **It is now Monday, October 2nd.** Silas waits four days to answer the Network, not two. (Calendar, Section 2)
 - [ ] **Elara Holt.** (2i)
 - [ ] Trim the repeated suspicion of the Network before the meeting. (17c)
 - [ ] Grows: under 8,000 words and pre-tear. (15, item 2)
@@ -118,6 +118,7 @@
 ## Chapter 5
 
 **What this chapter owes**
+- [ ] *Three days* since the Network meeting becomes **two.** (Calendar, Section 2)
 - [ ] **No forearm devices:** the containment team's modified collars carry the image. (14b)
 - [ ] The mezzanine suite here is the right one for the whole book. (2k)
 - [ ] Northcourt for Silas's building; Marcus's friend stays in Building A. (S1)

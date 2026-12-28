@@ -15,7 +15,7 @@
 2. **Which middle chapters are joined or cut** (Section 16), which decides the new chapter numbers.
 3. **The V9 Google Doc** (Section 15, item 10).
 4. **The order of the pass,** after 1 and 2.
-5. **Chapter Four's weekday** (`V9_Calendar.md`, Section 2).
+5. ~~Chapter Four's weekday~~ **RULED (December 28, 2026): Monday, October 2nd** (`V9_Calendar.md`, Section 2).
 6. **Who visits Almsgate Gardens before the tear, and when** (Section 15, item 7); settled with 1.
 7. **New chapter titles,** chosen as each chapter is rewritten (14c).
 
@@ -277,7 +277,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 |---|---|---|---|
 | 1 | Chapter One | Wed Oct 25 | **Wed Sep 27** |
 | 3 | The practice court | Thu Oct 26 | **Thu Sep 28** |
-| 4 | Outreach (Elara) | Sat Oct 28 | **Sat Sep 30** |
+| 4 | Outreach (Elara) | Sat Oct 28 | **Mon Oct 2** (moved to match the text; ruled December 28, 2026) |
 | 5 | Building C; the suitemates move in | Wed Nov 1 | **Wed Oct 4** |
 | 6 | Opens; the Exhibition follows | Nov 15; Nov 19–20 | **Oct 18; Oct 22–23** |
 | 7 | Opens; the tear | Nov 22; Sun Dec 3 | **Oct 25; Sun Nov 5** |
