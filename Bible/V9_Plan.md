@@ -705,6 +705,15 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
 | 36 | Hana: cut *"Silas went five hundred years. So did the boy."* | 14b, home-side knowledge |
 | 37 | Voidheart: she can hold a tear still for a few breaths, never open one | 2d |
+| 34 | Aiden: one needle cannot draw two lines; he also catches the trace on her collar | 17g, 1 and 2 |
+| 36 | Junie: *"Mum came. She promised."*; Hana: *"all night,"* not *"three days"* | 17g, fix list |
+| 35, 37 | Voidheart says *we* before the chapter break; *at least* a dozen | 17g, fix list |
+| 38 | Hana: *"Him,"* and the other one too, before Theo's *"That's the leaf"* | 17g, 1 |
+| 38 | Theo: **Aiden** bought the order and ate the plain one | 17g, 5 |
+| 39 | Delia never could give that coat away | 17g, fix list |
+| 40 | Voidheart tries to fold the wall first; Luna: *"that night"* | 17g, 3 and fix list |
+| 41 | The specialist clears Rook first; the broadcast is trimmed | 17g, 6 and 8 |
+| 45 | Kevin tells Ione what he asked for; she heard him | 17g, 7 |
 | 42 | Ost explains the slug; Hana says it was trying to close Silas | 2d |
 | 42, 46 | *"The shear,"* not *"chisel"* | 14a, 1.5 |
 | 42, 43 | Kevin's chair stood at the shared table | 14a, 1.1 |
@@ -794,7 +803,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and **waiting for the author** (17g). File `06` is still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and ruled (17g). File `06` is still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -1056,11 +1065,11 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17g. Chapters 34 to 41 (`05-Ch34-41.md`), checked December 28, 2026
 
-**Needs the author's choice (all waiting):**
+**Needed the author's choice: all eight RULED December 28, 2026 ("go with your picks").**
 
-| # | The claim | Checked | Claude's pick |
+| # | The claim | Checked | Ruled |
 |---|---|---|---|
-| 1 | One needle draws two lines at once (Ch34). **Found in this check:** the second line, *"the line nobody can read"* (Ch36), is never mentioned again, and no list of open threads has it | **True.** Ost asks that nobody name it, and the book then drops it | Aiden says one needle cannot draw two lines, and it has. In Ch38, when the light comes up at the foot of the Tree, Silas's line jumps to the top of the strip as it does now, and for the first time the second line jumps with it. Hana says *"Him,"* and then that the other one is there too. Theo's line, already on the page, comes next: *"That's the leaf."* Nobody explains further. Needs the author's word, since the leaf is theirs |
+| 1 | One needle draws two lines at once (Ch34). **Found in this check:** the second line, *"the line nobody can read"* (Ch36), is never mentioned again, and no list of open threads has it | **True.** Ost asks that nobody name it, and the book then drops it | Aiden says one needle cannot draw two lines, and it has. In Ch38, when the light comes up at the foot of the Tree, Silas's line jumps to the top of the strip as it does now, and for the first time the second line jumps with it. Hana says *"Him,"* and then that the other one is there too. Theo's line, already on the page, comes next: *"That's the leaf."* Nobody explains further. The second line **is the leaf** (author, December 28, 2026) |
 | 2 | Hana picks brass because her collar writes to the Network, while the same collar compares both sites all night (Ch34) | **True** | Aiden catches it. The site readings are already the Office's. What must not be written down is Silas's own trace beside them, and she has just put it on the pane. She closes it |
 | 3 | Voidheart can fold streets, so why fire a weapon past a boy? (Ch40) | **Half settled.** 2d explains the weapon and the order to close the doorway. Nothing explains why she does not simply fold the wall | She tries. This close to a waking tear the stone will not answer her, for the first time. Then she turns to the case |
 | 4 | Silas floats down a tower and over a street, then nearly kills himself mending a bridge (Ch37) | **True** | He tries to float across first, sinks a meter out, and scrambles back. The cut is too wide to cross on what he has left |
@@ -1069,7 +1078,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 7 | Scene idea: Kevin meets Ione after begging for one more opening (Ch39) | **Fits.** Nobody ever returns to it | Yes, one short moment in Ch45, his chapter. He tells her what he asked for. She heard him at the time |
 | 8 | The broadcast retells the rescue (Ch41) | **True.** About thirty lines repeat what Ch39 showed | Trim the hour-by-hour part. Keep the Network's claim about his status, the families, and the sealing |
 
-**True and small (fix list, waiting for one approval):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
