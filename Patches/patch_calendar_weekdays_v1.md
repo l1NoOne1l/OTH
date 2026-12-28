@@ -55,7 +55,8 @@ December 10th a Sunday. Because Chapter 20 takes place the day after December 9t
 "yesterday" is the cleanest fix throughout.
 
 **Dialogue lines are marked in bold.** Under the revision rules the author edits
-dialogue by hand; the proposals above are suggestions only.
+dialogue by hand; the proposals above are suggestions only. *(V9: Claude makes
+the change; one line is still outstanding, Ch20. V9 Plan, 14e.)*
 
 ### Note A — Chapter 7's school-day framing
 

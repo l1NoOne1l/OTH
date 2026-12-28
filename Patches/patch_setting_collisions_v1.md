@@ -1,5 +1,7 @@
 # Patch: setting collisions across the manuscript (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** every recommendation approved, except S16, which is ruled differently: **the center lies east and a little south of the hotel**. S21 is option A (the fig is alive). S2, S5 and S6 follow the mezzanine suite (2k). See `Bible/V9_Plan.md`, 14b.
+
 **Status:** for author decision, December 13, 2026. **Nothing in any chapter has been changed.**
 
 **Found while:** compiling `Bible/Skyview_Setting_Detail.md` from a full read of the Prologue, Chapters 1–44, and the Beta drafts of 45 and 46.
@@ -54,7 +56,7 @@
 
 - **On campus:** "Hana peeling off toward her dormitory" (Ch4); Aiden waits "outside her dorm until I had heard her lock the door" (Ch12). The harvest notes the same in Ch2 and Ch16.
 - **Off campus:** a flat a fifty-one-minute shuttle ride away (Ch24, Ch34), with a shared corridor and a lamp outside her door (Ch42), stairs, a landing window and the shuttle stop at the end of her street (Ch46 Beta).
-- **Recommendation:** the flat is canon. Ch12's "old building" is her first-year residence. V9 changes the "dorm/dormitory" lines in Ch2, Ch4, Ch12 and Ch16 to fit: walking her to the shuttle stop, or to "her building." Where a line is dialogue, the author edits it by hand.
+- **Recommendation:** the flat is canon. Ch12's "old building" is her first-year residence. V9 changes the "dorm/dormitory" lines in Ch2, Ch4, Ch12 and Ch16 to fit: walking her to the shuttle stop, or to "her building." Where a line is dialogue, Claude makes the change in V9 (V9 Plan, 14e).
 
 ### S8. Where Hana's lab is — **Recommended**
 

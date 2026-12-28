@@ -1,6 +1,8 @@
 # Patch: Silas's reply to his mother, Chapter 44 against Chapter 48 (v1)
 
-**Status:** flagged, not applied. The lines involved are mostly dialogue, which the author edits by hand. Found while updating Section VI for the finished V8.
+> **Ruled for V9 (author, December 26, 2026):** option A. See `Bible/V9_Plan.md`, 14b.
+
+**Status:** flagged, not applied. The lines involved are mostly dialogue, and Claude makes the change in V9 (V9 Plan, 14e). Found while updating Section VI for the finished V8.
 
 ## The collision
 

@@ -1,5 +1,7 @@
 # Patch: spell colors, the Void core, and the breach punch (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** all recommended wording approved, except the Chapter Thirty-Five warming, which is **red-gold (option B)**. A caster is safe from their own Void as long as they are in control of it. See `Bible/V9_Plan.md`, 14b.
+
 **Status:** the author settled the rules on December 23, 2026. The rules are in the Bible as of v35, at the author's request. The chapter wording below is still for approval, and no chapter has been changed.
 
 **Found while:** redesigning how magic looks, from the author's Magic System reference board.
@@ -15,7 +17,7 @@
 
 ## Chapter changes
 
-**Two of these are spoken dialogue,** which the author edits by hand: change 1 (Chapter Eleven, line 115) and change 4 (Chapter Ten, line 31).
+**Two of these are spoken dialogue,** and Claude makes the change in V9 (V9 Plan, 14e): change 1 (Chapter Eleven, line 115) and change 4 (Chapter Ten, line 31).
 
 ### 1. Chapter Eleven, Silas's confession (line 115)
 

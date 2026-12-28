@@ -1,5 +1,7 @@
 # Patch: which door is Silas's (v1)
 
+> **Ruled for V9 (author, December 26, 2026):** closed; the mezzanine suite has no numbered doors (2k). See `Bible/V9_Plan.md`, 14b.
+
 **Status:** for author decision. Nothing in any approved chapter has been changed.
 
 **Found while:** revising Chapter 43 after the author's critique.
