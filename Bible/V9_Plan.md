@@ -689,6 +689,17 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 24 | Kevin saw Emery at about half past six; Aiden told him at half past six in the morning; Hana only suspects | 17e, 3 and fix list |
 | 24 | Kevin calls about his lab time and chooses the suite | 17e, 8 |
 | 24 | Hedley: *"Eight. I've got six squares."* | 17e, fix list |
+| 24 | Hana: the needles have not been opened since 2801 and no two agree, so counting is the honest measure | 17f, 3 |
+| 28 | Hana says *report* first; the guards were gone by nine | 17f, fix list |
+| 29 | Scarlett gives the food count on the roof, after Merrin's trade | 17f, 1 |
+| 29 | Lucas wonders whether two of the twelve were there before the light | 17f, 8 |
+| 30 | Hana admits the old needle is right; Ost adds the music shop's tuning slip | 17f, 3 and 7 |
+| 30 | *"Three times in this room"*; the doors are more than fifty years apart | 17f, fix list |
+| 32 | Aiden's unfair question to Kevin; Kevin mentions the worn rung | 17f, 6 and fix list |
+| 32 | Marisa and Aiden: he has pictures of Theo and no sound | 17f, 2 |
+| 32 | The van: two on the lease, one guest; Thornfield goes down under Adelia's name | 17f, fix list |
+| 33 | Scarlett: nowhere near the four places, and turn round if the ground leans | 17f, 4 |
+| 33 | Silas looks at Luna before she speaks for him; Lucas makes a sound before she says his voice is back; no rain *on this roof* | 17f, 5 and fix list |
 | 24, 32 | *"Seventy-five years,"* not *"a hundred and seventy-five"* | 17e, fix list |
 | Near the end | Naomi: the guard duty cancels itself when a collar goes silent (chapter settled with file `06`) | 17e, 3 |
 | 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
@@ -783,7 +794,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and **waiting for the author** (17f). Files `05` and `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). Files `05` and `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -986,9 +997,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17f. Chapters 27 to 33 (`04-Ch27-33.md`), checked December 28, 2026
 
-**Needs the author's choice (all waiting):**
+**Needed the author's choice: all eight RULED December 28, 2026 ("go with your picks").**
 
-| # | The claim | Checked | Claude's pick |
+| # | The claim | Checked | Ruled |
 |---|---|---|---|
 | 1 | Silas betrays a roof secret that was never told on the roof (Ch29, Ch31, Ch33) | **True.** Scarlett gives him the count (*"about six"* days of food) downstairs, with Theo in the room. On the roof she only says how much she wants to know what Voidheart is doing with the time. The argument, her hurt and their whole reconciliation say the count came off the roof | Move the count to the roof, after Merrin's trade, so the beans and flour are already in it. The beans joke stays downstairs |
 | 2 | Aiden forgets what he remembered (Ch26, Ch32) | **True.** In Ch26 he gives the family the ankles round the stool and the blue book with the ship. A week later he cannot remember a stool and has only one glance. Marisa agrees he has none | He has pictures and **no sound**. He could draw the book, and never heard Theo say a word. Marisa offers him one with a voice in it |
@@ -999,7 +1010,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 7 | The harp proof has a hole (Ch28, Ch30, Ch34) | **True, small.** The programme shows she played that harp in October. It does not show the harp was still hers in January; she could have sold it | Ost adds one more slip of paper: the **music shop** under her flat (already canon, Ch34) tuned that harp upstairs the week before her rent stopped. *Nobody noticed her* stays true |
 | 8 | Ten people pass the hotel, twelve are in the garden (Ch29) | **True, and never remarked on** | Lucas wonders whether two were already there before the light. Nobody answers. It fits Voidheart's grid (Ch37) |
 
-**True and small (fix list, waiting for one approval):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
