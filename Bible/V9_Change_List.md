@@ -21,7 +21,10 @@
 - [ ] **New chapter: the house war** over the dish rack, in the first week with four people (16)
 - [ ] **New chapter: the rain,** the whole Saturday from bakery to suite (2a, 16)
 - [ ] **New chapter: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
-- [ ] **New chapter or two: Silas's guilt,** before Building C *(not yet designed; 16)*
+- [ ] **New chapter: the list,** Silas buying upgrades for strangers; Hana calls him on it (16)
+- [ ] **New chapter: the Standard day,** Aiden joins in; Silas deletes the photo for good (16)
+- [ ] **After the tear:** Aiden has his own copy of that photo; place it with the author (16)
+- [ ] **Thin the guilt** in V8's Chapters 1 to 5, so these two chapters carry it (16)
 - [ ] **After the tear:** Kevin finds the dish rack loaded wrong, with nobody to argue with (16)
 - [ ] The bed motif and the pre-tear routines (4)
 - [ ] The tag plates, the campus lamps and the no-casting rule on the Spine, before the tear (15, item 7)

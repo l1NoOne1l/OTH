@@ -11,7 +11,7 @@
 - **`Patches/v9_natural_speech_bank_v1.md`**: announced speech, bare replies and recaps, now for the whole book.
 
 **STILL OPEN BEFORE THE REWRITE STARTS (December 28, 2026):**
-1. **The one or two guilt chapters** before Building C (Section 16). The other three new chapters are ruled.
+1. ~~How many chapters to add before the tear, and what each is for~~ **RULED (December 28, 2026): five new chapters** (Section 16). The tear becomes the twelfth chapter.
 2. **Which middle chapters are joined or cut** (Section 16), which decides the new chapter numbers.
 3. **The V9 Google Doc** (Section 15, item 10).
 4. **The order of the pass,** after 1 and 2.
@@ -819,7 +819,12 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 - **The gelato hunt** (Sat Oct 28; after V8's Ch6). Silas follows Hana's half-remembered clues across the city alone, gets it wrong twice, and finds the shop beside **Almsgate Gardens**, which the reader sees alive. He tells nobody and asks Aiden and Hana to keep Landing Day free (3, item 2; 14e, item 4).
 - **V8's Ch7** trades its summary for two full scenes: Silas turns down Aiden's drill for the third time that week and promises him **Monday**; and **Saturday dinner on November 4th**, all six at the table, loud, with nothing wrong. The tear comes on Sunday.
 - **The lamps, the door plates and the no-casting rule** go into these chapters and the early ones; there is no separate school-day chapter.
-- **Also commissioned, not yet designed:** one or two chapters **between Kevin's confrontation (Sep 27) and the evacuation of Building C (Oct 4)**, showing how heavily guilt sits on Silas. Open days: Fri Sep 29 to Sun Oct 1, and Tue Oct 3.
+- **The two guilt chapters** (between Kevin's confrontation and the evacuation of Building C). Kevin said *"Guilt's free,"* so Silas tries to pay for it twice, and both ways fail. When he opens the suite in V8's Ch5 it works, because he is **sharing**. Nobody says this pattern aloud.
+  - **The list** (Sat Sep 30; before V8's Ch4). He promised to help Kevin *"and anybody else I can find"* (Ch1). He buys storage upgrades for strangers and cannot stop. **One student, a role with no name,** works out that it was him and wants to give it back. **Hana** has counted the upgrades and calls him on it. In Ch4, on Monday, Elara tells him the limit was only ever a setting.
+  - **The Standard day** (Tue Oct 3; after V8's Ch4). He gives up the private lift, the drone breakfast and the unlimited storage for a day. People still step aside for the collar, and he knows he can switch it all back on at midnight. **Aiden** joins in and makes it fun, which bothers him more than a lecture would. The lamps and the door plates fit here.
+  - **The photo.** To fit 64 gigabytes he deletes pictures, as Kevin had to. One he deletes for good and never tells anyone: a photo **Aiden took of him laughing. Aiden still has his copy.** After the tear Aiden can be looking at a picture Silas believes is gone; where that lands is chosen in the rewrite, with the author.
+  - **Kevin is only seen from a distance;** Silas leaves so as not to be in his way. Their next talk is in the lobby on Wednesday.
+  - **Keep both funny.** Each one shows Silas doing something about the guilt, and the mentions of it in Ch1 to Ch5 are thinned to make room.
 
 1. **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
 2. *(Mostly ruled; see above.)* **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
