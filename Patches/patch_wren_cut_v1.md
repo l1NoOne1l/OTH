@@ -9,4 +9,4 @@
 - `Chapters/Chapter 42.md`, Aiden to Hana: *"A first-year cut her hand on a chisel, and it came up."*
 - `Chapters/Chapter 46.md`, Aiden to Hana, following Chapter 42: *"for a first-year in the Sheds who'd cut her hand on a chisel"*.
 
-**Suggested fix.** Chapter 26 is the scene itself and the Bible agrees with it (Wren, *"Cut her right palm on the sheet-metal shear"*). Change *chisel* to *the shear* in Chapters 42 and 46. Both are lines of dialogue, so the author edits them by hand.
+**Suggested fix.** Chapter 26 is the scene itself and the Bible agrees with it (Wren, *"Cut her right palm on the sheet-metal shear"*). Change *chisel* to *the shear* in Chapters 42 and 46. Both are lines of dialogue, and Claude makes the change in V9 (V9 Plan, 14e).

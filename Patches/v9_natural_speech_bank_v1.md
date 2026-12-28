@@ -2,7 +2,7 @@
 
 *Banked at the author's request after Chapter Thirty, for the V9 full-manuscript pass. Nothing here is applied. The rules that prevent these in new chapters are in `CLAUDE.md` and Bible Section VII-e.*
 
-**Dialogue is the author's to edit by hand** (standing rule). This file lists where to look; the suggested fixes are options, not replacements.
+**Claude makes these changes in V9, dialogue included** (author, December 28, 2026; V9 Plan, Section 1). This file lists where to look; the suggested fixes are options, not replacements.
 
 ---
 

@@ -90,7 +90,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 | **The household photographs** (2g) | **RULED (author, December 26, 2026).** **Start:** Chapter Thirteen, Luna's idea; everyone in one picture, Scarlett half turned away; then one every few Barren chapters. **Payoff:** the end of Chapter Forty-Eight, the group photograph open between Silas and Theo at *"Do you think Luna knows we got home?"* |
 | **Resuscitation exists, is rare, and costs more than most people will ever have** (9-c) | **RULED (author, December 25, 2026): a headline in Silas's Chapter One morning feed,** among the others: a family in debt after paying for it. One mention only. **With it, Ch41 changes:** Aiden's *"I had not known you could be brought back at all, for any price"* becomes something he knew of, but only for people with that kind of money. The clerk's bill and the waiver stay. |
 | **A collar dims when its holder is unconscious** (as distinct from dark at death) | **RULED (author, December 25, 2026): a student faints at the Exhibition (Ch6)** after pushing their magic too far. Their name fades to a glow, and the healers stay calm because it is dim, not dark, so one short moment teaches both rules. Keep the student a role, unnamed. **Already near it in V8:** Aiden's collar runs *low* with grief (Ch12, Ch14), but only he and Hana can tell, from their readouts. **Not sleep:** Silas's name stays lit while he sleeps (Ch41). |
-| **Theo has heard about Aiden** before meeting him | **DONE IN V8 (checked December 18, 2026).** In Chapter Twenty-Seven, at the potato rounds, Silas tells Theo about the bakery Saturdays: *"Aiden went in. I waited outside, mostly,"* and *"I thought he was waving at Aiden."* **V9: keep these lines through the Ch27 rewrite** (they are dialogue, so the author edits them by hand), and decide whether one mention is enough for Theo to know Aiden at the reunion, or whether Silas's talk of home in the hotel (Ch33) should name him again. |
+| **Theo has heard about Aiden** before meeting him | **DONE IN V8 (checked December 18, 2026).** In Chapter Twenty-Seven, at the potato rounds, Silas tells Theo about the bakery Saturdays: *"Aiden went in. I waited outside, mostly,"* and *"I thought he was waving at Aiden."* **V9: keep these lines through the Ch27 rewrite** (they are dialogue, so carry them over word for word), and decide whether one mention is enough for Theo to know Aiden at the reunion, or whether Silas's talk of home in the hotel (Ch33) should name him again. |
 
 **The weapon (author, December 26, 2026).** Voidheart's people built it for tears: it fires a scored slug into a thin place to hold it still or shut. It was never meant for a person. When it hits Silas, it reads his Void as a tear and tries to **close** it.
 
@@ -143,7 +143,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 **His surname in V9 is Vossworth** (the author's pick). *Voss* is Low German for fox; *-worth* is an old English estate ending, so the name reads as old money and carries a darker tone that can make people wary of him. It also suits Aiden's butler-voice greeting. **Northcott stays exactly as it is in the current chapters and the current Bible**, because the whole V8 novel still uses the white fox design. Change it only during the V9 pass.
 
 **What has to change in V9:**
-- **The Chapter One name paragraph** after Ebon's *"Mr. Northcott"* is rewritten. Its closing line, *"I was a white fox who had been told all my life that I was built for snow, and I still had not decided whether the name was a compliment or a dare,"* ties Northcott to snow and the north, and the grandmother's *"where the wind starts"* does the same. The new paragraph needs its own background for Vossworth. The author decides what that background is.
+- **The Chapter One name paragraph** after Ebon's *"Mr. Northcott"* is rewritten. Its closing line, *"I was a white fox who had been told all my life that I was built for snow, and I still had not decided whether the name was a compliment or a dare,"* ties Northcott to snow and the north, and the grandmother's *"where the wind starts"* does the same. The new paragraph needs its own background for Vossworth. That background is ruled below.
 - **Every** *"Mr. Northcott"* becomes *"Mr. Vossworth"*: Ebon twice and Aiden's lobby greeting in Ch1, the Network letter in Ch3, Vance in Ch21, Ch35 (three times) and Ch37, and the Ch41 broadcast's *Silas Northcott*. See 2h.
 - **Every description of Silas as a white or snow fox**, in every chapter and in the Bible's Silas entry (*"White snow fox. The contrast against most others he meets matters visually"*), including how others pick him out (for example the Order asking at Greave after *"a white fox"*, Ch23). The Bible's own canon changes only when the author asks for a Bible update.
 
@@ -210,10 +210,10 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 
 **RULED (author, December 22, 2026): the five details.**
 - **A. Kept.** Theo asks because his father only ever called Silas *the Elected*.
-- **B. Kept.** Samuel had a family saying about *Vulpes* meaning fox, which Theo repeats. *The saying itself is still to be written.*
+- **B. Kept.** Samuel had a family saying about *Vulpes* meaning fox, which Theo repeats. *Claude writes the saying when the scene is drafted (14e).*
 - **C. Changed.** The rich ancestor **chose** *Vossworth* because *Voss* means fox: a fox who picked a grand way of saying *fox's estate* (2i). Silas knows it as part of the family's story about the name, and Theo finds it funny.
 - **D. The real languages are named:** Latin for *Vulpes*, German for *Voss*. Everyone's families came from Earth, so the languages can exist.
-- **E. Kept for now:** Theo's closing line, *"So we're both fox twice."* The author may reword it when the scene is drafted.
+- **E. Kept for now:** Theo's closing line, *"So we're both fox twice."* Claude drafts it as written; the author can change it in Beta.
 
 **Depends on:** the V9 Chapter One name paragraph (2i), which has to give Vossworth its background first.
 
@@ -275,7 +275,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
    - **Chapters 28, 30 and 32:** *"the break"* and *"term had finished on Friday"* become the Landing Day break. Term itself still ends on Fri Dec 22.
    - **Plant it early:** one light mention in the pre-tear chapters, so the holiday is familiar before Chapter 34.
    - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
-   - **Still the author's:** what people say to each other on the day, and any customs beyond the goose.
+   - **Not yet decided:** what people say to each other on the day, and any customs beyond the goose. Claude brings options before Ch34 (14e).
    - **The Christmas scene with Silas home is now the only Christmas in the book.**
 7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
 
@@ -476,7 +476,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 
 8. **The storage does not open. RULED (November 2026), replacing the Bible's rule.** When Silas dies, his Director storage **stays locked**. Later, **while Silas is recovering in the hospital**, a **specialist has to force the storage open** to get Samuel's collar out. This was decided after the reunion notes were written; the notes themselves say nothing about the storage.
    - **On the page already:** in Chapter Seventeen Silas promises Theo, *"If something happens to me, the storage opens to the group. Scarlett knows how."* Chapter Twenty-Nine and Chapter Thirty-Three build on that promise (Theo: *"You said if you* died*. You never said what happens if you don't."*).
-   - **Recommended: leave those chapters as they are.** Silas *believed* it would open, and he was wrong. The promise failing at his death becomes part of the payoff, and nobody has to rewrite dialogue. (The alternative is a V9 change to Chapter Seventeen's promise, which is dialogue and would be the author's to edit by hand.)
+   - **Recommended: leave those chapters as they are.** Silas *believed* it would open, and he was wrong. The promise failing at his death becomes part of the payoff, and nobody has to rewrite dialogue. (The alternative is a V9 change to Chapter Seventeen's promise, which is dialogue.)
    - **Bible to correct on the next update:** Section V (*Samuel's collar*: "If Silas dies the storage opens to the group") and thread 40 (*"The storage opens to the group only if he dies"*), which currently state the old rule as fact.
    - **Partly answered by the hospital recollection** (`Bible/Dev Notes/Hospital_Awakening_Recollected.md`, see Section 9-b): Silas survives, unconscious, from the suppression technology; his collar is **dim, not dark**, and relights letter by letter as he wakes; **Theo** comes briefly and **retrieves his father's Director**.
    - **Answered (author, November 2026):**
@@ -616,11 +616,53 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
 8. **The fox-surname beat** (2j) had five invented details, A to E. **All five ruled December 22, 2026** (2j).
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
-10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3).
+10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
 
 ### 14d. Decisions already listed elsewhere in this plan
 
 For completeness, these wait on the author and are written up where they stand: the capture or suppression weapon (**ruled December 26, 2026**, 2d).
+
+### 14e. Lines once left to the author, now Claude's (December 28, 2026)
+
+Gathered from every earlier reply, patch, log entry and pull request, so nothing is lost. **Claude writes all of these in V9** (Section 1). Check this list before each chapter and mark a line **DONE** when it is in the approved chapter.
+
+**Ruled. Claude writes them; nothing more is needed from the author.**
+
+| Chapter | Line | From |
+|---|---|---|
+| 1 | Aiden: *"a term's worth"* | 14a, 1.9 |
+| 1 | The new name paragraph for Vossworth | 2i |
+| 10 | The white-light line in the magic talk: shields are pale yellow | 14b, spell colors (line 31) |
+| 11 | The spell-color line | 14b, spell colors (line 115) |
+| 19 | *East-southeast* where the direction is spoken | S16 (line 165) |
+| 20 | Naomi: *"like yesterday's,"* not *"like Friday's"* | Calendar patch |
+| 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
+| 36 | Hana: cut *"Silas went five hundred years. So did the boy."* | 14b, home-side knowledge |
+| 37 | Voidheart: she can hold a tear still for a few breaths, never open one | 2d |
+| 42 | Ost explains the slug; Hana says it was trying to close Silas | 2d |
+| 42, 46 | *"The shear,"* not *"chisel"* | 14a, 1.5 |
+| 42, 43 | Kevin's chair stood at the shared table | 14a, 1.1 |
+| 41 to 48 | Every spoken *"three weeks"* and similar, recounted | 2e |
+| 47 | Ost offers the rule for how time runs; only the watch stays open | 2f |
+| 47 | Ost: *"Thirty-two in March"* | 14a, Log 3.3 |
+| 47 | Ione's *"before you'd finished asking"* allows for the two hours | 14a, 1.13 |
+| 47 | Aiden's kitchen talk: the case number replaces the *"Standard collar"* fear | 17a, 4 |
+| 48 | Aiden asleep in the chair on **some** mornings | 14a, 1.21 |
+| 48 | His mother: he answers one letter in three; the midsummer line goes | 14a, 1.24 |
+| 48 | The porch and table lines about *"I'll bring someone"* | 14b, mother's message |
+| Any | Spoken *"dorm"* lines for Hana, who has a flat | S7 |
+| Any | The linen-draper's line, if somebody says it aloud | 14b, lease |
+| 15 to 29 | The flagged lines in the natural-speech bank | `v9_natural_speech_bank_v1.md` |
+| All | Spoken contrast-corrections and pet comparisons | Section 11 |
+| Merged chapters | Any dialogue needed to join two chapters | Section 16 |
+
+**Claude still has to bring options first,** because these decide something in the story:
+
+1. What people say to each other on Landing Day (Ch34).
+2. How Silas and Aiden find out that the sealing was the price of Naomi's desk (Ch48).
+3. Which chapter has Hana telling Silas about the slug.
+4. Which chapter has Silas finding the gelato.
+5. Which chapter has Aiden's piece of the rain memory.
 
 ---
 
@@ -639,7 +681,7 @@ For completeness, these wait on the author and are written up where they stand: 
    - **B1, Chapter 48 keeps its last line:** *"Do you think Luna knows we got home?"*
    - **C1, the Epilogue keeps its cliffhanger:** *"How many can you take?"*
    - **D1, the household never learns that Silas lived.** Scarlett and Lucas believe he died; Luna refuses to decide. No sign reaches them anywhere in V9. **This covers V9 only; book two reveals it** (author, December 21, 2026), so V9 must leave that reveal possible.
-   - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; any new dialogue needs the author's approval.
+   - **E1, the sealing stays, and V9 shows who decided it and why.** In Chapter 41 Naomi says what sealing means for someone still coming back is *"a question we have to answer before we close one"*; in Chapter 48 the work has begun and nobody says who answered it. **RULED (author, December 21, 2026): it is the price of Naomi's desk.** The review lets her stay as Director only if the sealing goes ahead. She accepts, because refusing would hand the Office to someone who would not care who might still come through. That is why she says nothing to Silas and Aiden beforehand, and why she is at Fell Street watching the work when Theo finds her through Rook. **To write in V9:** a few lines in Chapter 48. How Silas and Aiden find out is still to be brainstormed; Claude brings options, then writes it (14e).
    - **F1, Silas's *"for one"* refusal stays as written.** Theo does not argue Lucas's side.
 4. **"Character redesigns," plural.** The Bible's Quick Start lists *"the character redesigns"* among the V9 items; this plan has only Silas's (2i). **ANSWERED (author, December 22, 2026):** Silas, Kevin, Marcus and Dex. See 2i and 2k.
 5. **The calendar shift after the rescue (extends 2e). RULED (author, December 21, 2026): A1 + B1; the full date table is in 2e.** The original note: Section 2e lists the dates only up to December 30th. These move too and are not yet listed: waking (**January 21st**), discharge (**February 7th**), Kevin at the laundry (**Monday February 12th**, Ch45), the review letter (delivered January 9th–10th, counting attendances to January 11th, Ch41 and Ch47), Aiden's **April** threshold, **Kellow (March 21st)**, Naomi's supervision **to June**, and the start of the new term. Recompute every interval (twenty-one days unconscious, seventeen awake in hospital) against the new dates; the ChatGPT README (*Three clocks to repair together*) works two versions through.

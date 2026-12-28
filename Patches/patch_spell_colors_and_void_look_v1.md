@@ -17,7 +17,7 @@
 
 ## Chapter changes
 
-**Two of these are spoken dialogue,** which the author edits by hand: change 1 (Chapter Eleven, line 115) and change 4 (Chapter Ten, line 31).
+**Two of these are spoken dialogue,** and Claude makes the change in V9 (V9 Plan, 14e): change 1 (Chapter Eleven, line 115) and change 4 (Chapter Ten, line 31).
 
 ### 1. Chapter Eleven, Silas's confession (line 115)
 

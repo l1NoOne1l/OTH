@@ -59,7 +59,7 @@
 - `Chapters/Chapter 26.md` and the Bible: she cut her right palm on the sheet-metal shear.
 - `Chapters/Chapter 42.md`: *"A first-year cut her hand on a chisel, and it came up."*
 - `Chapters/Chapter 46.md`: *"for a first-year in the Sheds who'd cut her hand on a chisel."*
-- Suggested fix: *"the shear"* in Chapters 42 and 46 (dialogue, so the author edits it).
+- Suggested fix: *"the shear"* in Chapters 42 and 46 (dialogue; Claude makes the change in V9 (V9 Plan, 14e)).
 - Note (December 18): `Chapters/Chapter 47.md` already has Aiden say it on the minute: *"a first-year cut her hand on the shear."* So two chapters now say shear and two say chisel.
 
 **1.6 Where the "Since when" talk happened.** Status: **Open.**
@@ -84,7 +84,7 @@
 **1.9 Semester or term.** Status: **Open.**
 - `Chapters/Chapter 01.md`, Aiden: *"For most people it's a semester's worth of whatever they'd spend on anything that isn't food."*
 - `Bible/OTH_Story_Bible.md` (v33 notes): *"There are three terms."*
-- Suggested fix: *"a term's worth."* Dialogue, so the author edits it.
+- Suggested fix: *"a term's worth."* Dialogue; Claude makes the change in V9 (V9 Plan, 14e).
 
 **1.10 "The middle of term" in early February.** Status: **Open.**
 - `Chapters/Chapter 43.md` (February 7th): *"It was a Wednesday morning in the middle of term."*
@@ -110,7 +110,7 @@
 **1.13 How Ione said yes.** Status: **Open.**
 - `Chapters/Chapter 47.md`, Ione: *"I said yes before you'd finished asking."*
 - `Chapters/Chapter 36.md`, Ione: *"I threw her out"*; then Naomi *"went and sat in her car outside my house … For two hours,"* and only then did Ione get in.
-- Suggested fix: reword Ione's line in Chapter 47 (dialogue, so the author edits it).
+- Suggested fix: reword Ione's line in Chapter 47 (dialogue; Claude makes the change in V9 (V9 Plan, 14e)).
 
 **1.14 Aiden's cold Saturday.** Status: **Open.**
 - `Chapters/Chapter 47.md`: *"I had slept most of the Friday. I had been cold all of the Saturday … I sat in Silas's chair by the window,"* and later Silas says he spent *"most of a Saturday"* in that chair *"under two coats."*
@@ -162,7 +162,7 @@ Nothing was reported.
 **1.21 Who was awake when Silas woke.** Status: **Open.**
 - `Chapters/Chapter 48.md`, Silas: *"They told me he slept in the chair. When I woke up he was asleep in it with his mouth open."*
 - `Chapters/Chapter 41.md`: Aiden is awake in the chair, watching the letters relight, and holds Silas's hand as he wakes; Silas's first word is *"Aiden."*
-- Suggested fix: make it another morning (for example *"Some mornings when I woke he was asleep in it with his mouth open"*). Dialogue, so the author edits it.
+- Suggested fix: make it another morning (for example *"Some mornings when I woke he was asleep in it with his mouth open"*). Dialogue; Claude makes the change in V9 (V9 Plan, 14e).
 
 **1.22 Which of Scarlett's arms is hurt.** Status: **Open.**
 - `Chapters/Epilogue.md`: *"with her right arm strapped across her chest in a sling."*
@@ -177,7 +177,7 @@ Nothing was reported.
 **1.24 How often Silas writes home.** Status: **Open.**
 - `Chapters/Chapter 48.md`, his mother: *"You send a line at midsummer and a line at the turn of the year. Your father writes to you every week. Every week, for five years. And you answer one in three."*
 - The same chapter's narration: *"written to me every week since … and I had answered about one in three."* One in three weekly letters is about seventeen a year, not two.
-- Suggested fix: keep *"one in three"* and drop the midsummer line, or keep the midsummer line and cut *"And you answer one in three"* in both places. The mother's line is dialogue, so the author edits it.
+- Suggested fix: keep *"one in three"* and drop the midsummer line, or keep the midsummer line and cut *"And you answer one in three"* in both places. The mother's line is dialogue; Claude makes the change in V9 (V9 Plan, 14e).
 
 **1.25 How long NOT FOR ONE had been on the board (the Epilogue).** Status: **Open** (the same problem as 1.19, a second time).
 - `Chapters/Epilogue.md` (Days Twenty-Five and Twenty-Six): *"And under them, in the corner, where it had been for a week, NOT FOR ONE."*
