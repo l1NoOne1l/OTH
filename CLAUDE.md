@@ -132,6 +132,9 @@ the copy-paste copy replaces it.
 - **Revision passes preserve dialogue verbatim.** The author edits dialogue by
   hand. Expansion happens in narration, interiority and description around it.
   New dialogue is only permitted where a new scene has been commissioned.
+  **Exception, the V9 rewrite (author, December 28, 2026):** Claude makes every
+  change itself, dialogue included, so nothing depends on the author remembering
+  to add a line by hand. Full rule in `Bible/V9_Plan.md`, Section 1.
 - **Time skips within a chapter require explicit author approval.**
 
 ## Prose density

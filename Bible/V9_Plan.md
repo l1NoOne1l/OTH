@@ -23,7 +23,12 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 
 - **The hybrid plan (Bible v19).** Chapter One was rewritten first as the cinematic test case. Sections VII-c (Cinematic Rules) and VII-d (Voice Privileges) apply to every new chapter from then on. **The full V9 cinematic pass across the manuscript is deferred until the draft is complete.**
 - **Chapter One V9: DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. Its heading reads `# **CHAPTER ONE**` rather than the house form; decide during V9 whether to bring it into line. **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
-- **Standing protocol for the pass** (Bible, *Novel Revision Protocol*): every scene gets the expansion treatment, **growth only where the V9 length policy allows it (Section 15, item 2; the old +50–90% benchmark is retired)**, dialogue preserved verbatim unless the author rewrites it by hand, one chapter per step, Beta first, author approval before promotion.
+- **Standing protocol for the pass** (Bible, *Novel Revision Protocol*): every scene gets the expansion treatment, **growth only where the V9 length policy allows it (Section 15, item 2; the old +50–90% benchmark is retired)**, ~~dialogue preserved verbatim~~ (replaced for V9, next bullet), one chapter per step, Beta first, author approval before promotion.
+- **RULED (author, December 28, 2026): Claude makes every change in the V9 rewrite, dialogue included.** Some V8 slips happened because a suggested line was left for the author to add by hand and was forgotten. From now on nothing is left that way.
+  - **This replaces every older note in this plan, the patches and the banks** that says a line is *"the author's to write"* or *"to edit by hand,"* or marks an edit **D**. Claude writes those lines into the chapter.
+  - **What Claude may change in dialogue:** whatever a ruling calls for, whatever a house rule bans (announced speech, contrast-correction, pets, and so on), and new lines in scenes the author has approved or in chapters marked for growth. Every other line of dialogue stays as it is.
+  - **The author still approves each chapter in Beta.** Each Beta chapter comes with a short list of the dialogue that changed and of the rulings it applied, so nothing is changed unseen or left out.
+  - **Not changed by this:** the author owns the story. New plot, backstory and lore are still brought as options first.
 - **The goal in one line** (from the V8 notes): *trust the reader sooner; dramatize the important moments; compress what merely connects them; let characters carry emotion physically; let subtext survive without explanation; be willing to cut good writing when it delays something better.*
 - **The emotional goal for the pre-tear chapters** (from the attachment notes): *make Silas ordinary enough to be taken for granted, so that everyone, the reader included, finds out how much space he was occupying only when he is gone.* Spend less time convincing the reader Silas deserves to be saved and more making them wish he were still in the room.
 
@@ -52,7 +57,7 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 **Pays forward to:** Chapter Thirty-Three, where Silas lists **the rain** first among the things he misses about home.
 
 **RULED (author, December 22, 2026): the four open questions.**
-1. **The line, and the repeat: the words change.** Aiden does the butler voice as they come in dripping (one of the extra uses 2i asks for). With the wet shirt over his head, Silas says the **honest** version: the joke stings a little. Aiden: ***"What?"*** Silas tells the **funny** version instead: a rich ancestor who picked a grand fox name, and a family that now sells cloth. **Aiden works out the sting himself** and stops; Silas asks for the voice back. The reader knows what Aiden did not hear. *The lines themselves are the author's.*
+1. **The line, and the repeat: the words change.** Aiden does the butler voice as they come in dripping (one of the extra uses 2i asks for). With the wet shirt over his head, Silas says the **honest** version: the joke stings a little. Aiden: ***"What?"*** Silas tells the **funny** version instead: a rich ancestor who picked a grand fox name, and a family that now sells cloth. **Aiden works out the sting himself** and stops; Silas asks for the voice back. The reader knows what Aiden did not hear.
 2. **When: Saturday, October 14 (V9 calendar), on the way back from the bakery,** between Chapters Five and Six, probably in a new chapter (Section 16). It puts one of the Saturday croissant walks on the page; V8 only remembers them after the tear. Samuel is behind the counter and Theo is only a boy on a stool: background, not named, nothing pointed at. Kevin, Marcus and Dex already live in the suite, so Aiden walks past them to Silas's bed and nobody comments.
 3. **POV: Silas.** He assumes the shirt muffled him; the reader may suspect another reason. **After the tear, Aiden remembers one piece of it,** as a fragment (Section 3, *Flashbacks after the tear*). Which chapter is to be decided.
 4. **The drying unit: both.** Aiden tells him to use it and Silas keeps talking, dripping on the carpet, because he would rather finish the conversation. He uses it afterward, which gives the scene its ending.
@@ -92,7 +97,7 @@ These must be in the early or middle chapters before the climax can work. Some a
 - **This settles a V8 mismatch.** In Ch29 the long case holds the dark thing on three legs in the garden (*"That's what was in the case"*); in Ch37 the same case holds the tube and slugs. In V9 they are one device.
 - **First use, Ch29:** through Rook, Silas sees them load something dark into it and step back.
 - **The mark, Ch33:** when Rook looks at the empty square again, there is a small round hole in the paving with frost round it. The same mark is on Silas's coat in Ch40.
-- **One line, Ch37:** while showing her map, Voidheart mentions that she can hold a tear still for a few breaths, but never open one. The author writes the line. *"Not that. Not yet."* stays.
+- **One line, Ch37:** while showing her map, Voidheart mentions that she can hold a tear still for a few breaths, but never open one. *"Not that. Not yet."* stays.
 - **Ch40 stands.** She aims at the doorway (*"The doorway. Close it."*, *"Nobody touches him"*), needs him alive, and he steps into the line to save Theo. Hana's *"it is a suppression thing"* is her first guess in the moment.
 - **The explanation (author's addition; placed December 26, 2026): Ch42, the Wednesday, at Ost's desk.** The healers took the slug out and sent it to the Office. Ost explains what it does: it pulls edges together until they shut. Hana, who read the wound two days earlier, is the one who says it was trying to close Silas. Keep it very short; nobody adds anything after her. V8 never says the slug was removed, so this fills that gap too.
 - **Silas is told before Ch48,** by Hana, plainly, in one short moment (chapter to be chosen when those chapters are rewritten). When he reaches for his Void in Ch48 he is afraid of what might be missing, and it is all still there.
@@ -108,7 +113,7 @@ Chapter Thirty-Nine established that the Home side waits about six hours (11 PM 
 
 **RULED (author, December 24, 2026):**
 - **The rule: time matches on both sides until someone forces a door open.** Silas and Theo fell through natural tears, so six days apart here was six days apart there. Ione forced the way at Fell Street, so on that night the clocks slipped (six hours here, about one there). With the doors left alone, time matches again.
-- **Where: Ost gives it as his best guess at the Chapter Forty-Seven review,** where he already lays out the measurements. The lines are the author's. In V8 he asks for it to be left a question; in V9 he offers the rule and leaves only the watch as the question.
+- **Where: Ost gives it as his best guess at the Chapter Forty-Seven review,** where he already lays out the measurements. In V8 he asks for it to be left a question; in V9 he offers the rule and leaves only the watch as the question.
 - **What stays a mystery: Ada Fenn's watch.** The rule does not explain the thirty-seven years. Banked for book two.
 - **What it gives the ending:** while Silas is home wondering about Luna, the same number of days is passing for her. Let the reader reach this; nobody needs to say it.
 
@@ -258,7 +263,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 | 48 | Kellow; the digest | Mar 17, 21 | **Feb 17, 21** |
 
 **What follows from the table (to handle chapter by chapter):**
-1. **Hospital lengths, Chapters 41 to 48.** Every *"three weeks,"* *"twenty-one days,"* *"seventeen days,"* *"thirty-eight days"* and the like is recomputed. In Ch42 the promised *"ten days"* should become about a week, so the discharge can still run late over the paperwork as it does in Ch43. Dialogue is the author's to edit.
+1. **Hospital lengths, Chapters 41 to 48.** Every *"three weeks,"* *"twenty-one days,"* *"seventeen days,"* *"thirty-eight days"* and the like is recomputed. In Ch42 the promised *"ten days"* should become about a week, so the discharge can still run late over the paperwork as it does in Ch43. Dialogue is changed in the rewrite too.
 2. **Aiden's review.** The threshold moves from the second week of January to the **first week of December**, so *"four weeks of being boring"* becomes about three. The letter reaches the dormitory on **Fri Dec 8**, Kevin brings it on **Sat Dec 9**, and its log runs **Nov 18 to Dec 7**. That removes the V8 slip where it counted days after it was delivered. The *"seven weeks"* he carries it (Ch47) still holds.
 3. **The next threshold and panel sitting** move from April and March to **March and February**. Naomi's supervision *until June* can stay.
 4. **Hana's *"six weeks"* since ending the monitor (Ch46) becomes correct,** which closes continuity slip 1.7 without an edit.
@@ -369,7 +374,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 3. **The laundry boy's age.** Chapters 30 and 36 make him a little older than the girl at the drain, who is about seventeen. Chapter 45 says *"He's about fifteen."* Suggested: *"about eighteen"* in Chapter 45.
 4. **The infirmary lobby clerk.** Chapters 42 and 43 describe *"a stoat in a gray cardigan."* The gray cardigan is Hedley's handle at the Office (`Bible/Cast_Handles.md`, rule 2). Give the clerk another detail. There are also three stoats close together (the clerk, the physiotherapist and the girl at the drain); consider a different species for the clerk.
 
-**One line still outstanding from an applied patch:** in Chapter Twenty, Naomi's *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"* (calendar patch). Dialogue, so the author edits it by hand.
+**One line still outstanding from an applied patch:** in Chapter Twenty, Naomi's *"the end of my ability to make a decision like Friday's without three signatures"* should read *"…like yesterday's…"* (calendar patch). Dialogue; changed in the rewrite.
 
 **Everything still open at the end of V8** (these four slips, the later ones, every pending patch and the naming and setting rulings) is gathered in **Section 14**, with a suggested fix for each.
 
@@ -379,7 +384,7 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 ## 8. Natural speech, recaps and names
 
-From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialogue is the author's to edit by hand; the bank lists where to look.
+From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The bank lists where to look; the dialogue is fixed in the rewrite (Section 1).
 
 - **Talk that announces itself or predicts the listener.** Clusters where findings are delivered: Ost, Naomi, Hana, and Kevin through Hana.
 - **Bare replies** that are filler rather than decisions.
@@ -488,7 +493,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 - **Cinematic Rules (Bible VII-c):** the actor test; cut the second explanation; one sharp image over three; *does the scene get weaker without it?*; name emotions less; long speeches need a reason nobody interrupts; let characters misunderstand and push back; vary chapter endings; recurring beats change state; species physicality sparingly; one simple emotional question under every lore-heavy scene.
 - **Voice Privileges (Bible VII-d):** each POV keeps its own habits; under pressure voices diverge further.
-- **Contrast-correction template, now banned (Bible v30, VII-b):** *"It's not X. It's Y."* and its variants. Sweep every earlier chapter with the pattern in `CLAUDE.md` and rewrite each hit; dialogue hits are the author's to edit by hand.
+- **Contrast-correction template, now banned (Bible v30, VII-b):** *"It's not X. It's Y."* and its variants. Sweep every earlier chapter with the pattern in `CLAUDE.md` and rewrite each hit; dialogue hits included (Section 1).
 - **Cut pets and ordinary animals (author, November 2026).** Everybody in this world is an animal, so **cats, dogs and other pets or household animals make no sense** and are cleared in V9: the laundry cat and *"cats will not go"* there (Ch30, and the Bible's Delia and Fell Street entries), similes such as *"like a dog that runs ahead of its owner"* (Ch32) or *"stepping over a sleeping dog"* (Ch36), and the rest. **Birds** (crows and the like) **stay.** A word sweep (`cat`, `dog`, `kitten`, `puppy`, `pet`) finds about 28 hits across Chapters 1 to 36, the most in Chapter 30 (13). Check each by hand: a character's species (a hare, a badger, a goat) is not a pet. Chapter 36's Beta copy is left as written for the V9 clear.
 - **Vary the everyday magic (author, December 2026).** Too many everyday spells are somebody heating something (a warmed cup, a heat-coax, a hand-flame under a kettle). Keep some, but give V9 more range: lifting, drawing water or dust, light, small repairs, folding, stilling, sorting, carrying.
 - **Shared tics to thin:** *"the way X does Y,"* corrective *"not X, but Y,"* placeholder *"something,"* stacked em-dash refinements. Chapter One's benchmarks: *the way* 23 → 12; *something* 35 → 18.
@@ -523,11 +528,11 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 *Gathered at the author's request once V8 was finished, so every open continuity slip, pending patch and naming or setting ruling sits in one place with a suggested fix. Every item was checked against the chapters on `main` at commit `f3a3add` (December 18, 2026). Nothing here changes a chapter, and nothing is applied until the author picks it. The full quotes for each slip are in `Bible/Continuity_Log.md` (numbers in the first column); each patch file has its own options.*
 
-**Edit column.** **N** is narration, which V9 can change. **D** is dialogue, which the author edits by hand. **B** is the Bible or the setting file only.
+**Edit column.** **N** is narration, which V9 can change. **D** is dialogue, which Claude changes in the rewrite (Section 1). **B** is the Bible or the setting file only.
 
 ### 14a. Continuity slips still in the text (24)
 
-**ALL RULED (author, December 26, 2026).** The suggested fixes below are approved, with these four choices and these changes for the V9 calendar. Lines marked **D** are the author's to write.
+**ALL RULED (author, December 26, 2026).** The suggested fixes below are approved, with these four choices and these changes for the V9 calendar. Lines marked **D** are dialogue; Claude writes them too (Section 1).
 
 - **1.1, Kevin's chair:** it stood at the **shared table** in the common room. Silas made it so Kevin had a place with everyone else. Kevin knew it was taller, but not that it was made that way for him. Ch42 and Ch43 change (part of Ch42 is dialogue).
 - **1.12, warming by hand:** Silas **can** do it; **nobody has seen him do it since he woke.** Ch47's *"He never has"* changes to say so. It sets up Ch48, where he admits he warmed his hands in the infirmary *"where nobody could see."*
@@ -578,7 +583,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). Dialo
 
 *Nothing is applied to V8; each ruling is applied when its chapter is rewritten.*
 
-| Patch | Ruling for V9 (author, December 26, 2026) | Yours to write (dialogue) |
+| Patch | Ruling for V9 (author, December 26, 2026) | Dialogue to change in the rewrite |
 |---|---|---|
 | `patch_spell_colors_and_void_look_v1.md` | **All the wording changes approved** (Ch10, 11, 36, 37, 40, 48). **Ch35's warming is red-gold,** not white: warming is a finished spell, so it takes its own color. **A caster is safe from their own Void as long as they are in control of it.** So Silas can wrap his fist for the breach punch and his body to turn invisible (Ch8). | Ch10 line 31; Ch11 line 115. |
 | `patch_wren_cut_v1.md` | Always **the shear**; Ch42 and Ch46 change (log 1.5). | Ch42; Ch46. |
@@ -623,7 +628,7 @@ For completeness, these wait on the author and are written up where they stand: 
 
 *Ten things the plan did not yet capture, found when every V9 idea was checked against the V8 chapters on `main` (December 18, 2026). Added at the author's request. Nothing here changes a chapter. Items 2 to 5 need the author's ruling before the pass starts.*
 
-1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check started December 27, 2026 and is filed in Section 17.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue (the author's to edit by hand), and it does not check house style.
+1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check started December 27, 2026 and is filed in Section 17.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue, and it does not check house style.
 2. **Length policy.** The revision protocol (Section 1; Bible, *Novel Revision Protocol*) says every scene grows **+50–90%**. V8 is already about **490,000 words**, so that would give roughly 735,000 to 930,000. The author has also ruled that length is **a guide, not a quota** (November 2026). **RULED (author, December 19, 2026): A3 + B3 + C1 + D2.**
    - **A3, growth.** Growth only for the pre-tear chapters (1–7) and the other chapters under 8,000 words (in V8: 2, 4, 5, 6, 7, 9, 10, 11, 15, 18, 19, 23, 27, 39). Every other chapter gets the cinematic line pass with no growth target. Chapter 7 grows by replacing its montage with full scenes, not by expanding the montage.
    - **B3, floor and soft ceiling.** 8,000–10,000 words for ordinary chapters, 12,000+ for major ones, as in `CLAUDE.md`. Any chapter over about **15,000** gets a *does each scene earn its place?* check (in V8: 24, 29). A check, not a cut target.
@@ -671,7 +676,7 @@ For completeness, these wait on the author and are written up where they stand: 
 - **The tear arrives later.** Each new chapter pushes the inciting event further back (in V8 it lands about 47,000 words in). Each new chapter needs its own small question (Section 6, item 6), and *View Into the Future* has to carry the hook.
 - **POV alternation.** After the tear, Barren and Home chapters alternate. Condensing on one side alone breaks the rhythm, so condense in pairs or re-pace deliberately.
 - **What lives in a chapter that goes.** Plants (2d), banked beats (the fox-surname beat is planned for Ch27; Aiden's name reaches Theo in Ch27; Rook leaves and returns to the collar in Ch23 and Ch25), motifs and continuity facts must move to a surviving chapter.
-- **Dialogue.** Cutting dialogue with a scene is fine. Any bridging dialogue needed to join two chapters is new dialogue: the author writes or approves it.
+- **Dialogue.** Cutting dialogue with a scene is fine. Any bridging dialogue needed to join two chapters is new dialogue: Claude writes it, and the author approves it in Beta.
 - **The romance rule.** New pre-tear chapters fall under the original seeding rules: subtle, deniable, Silas observing and misattributing.
 - **Numbering.** Every chapter number after the insertions changes. Renumber once, at the end of the structural decisions, and update the Bible's chapter map in the same pass.
 
@@ -679,22 +684,22 @@ For completeness, these wait on the author and are written up where they stand: 
 
 ## 17. The ChatGPT review, checked item by item (started December 27, 2026)
 
-*The review lives in `ChatGPT/`. Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
+*The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README's six priorities, its calendar section and its five scene ideas are checked (17a, 17b). The six part files (`01` to `06`) are still to be checked line by line, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and waiting for rulings (17c). Files `02` to `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
 | # | The claim | Checked | Status |
 |---|---|---|---|
-| 1 | **The way home could open onto the wrong room.** Fell Street cycles five rooms and only Hana can pick one; she goes through, and Ione opens it alone | **True.** Ch36 (*"nobody else can find the room he's in"*; Hana holds *"one room out of five"*). Hana warns Aiden about the wrong *hour* and never the wrong *room*. Ch40 shows Ione's openings did reach the right corner, at other moments, so only the worry is missing. **On the page already:** the third room is the one that *pushed back* (Ch30, Ch34, Ch36) | **Waiting** |
-| 2 | **The pocket brass could be reading its own old sample.** | **True, small.** Ch36: Hana holds *"a piece of the two seconds"* into its channel on the Friday. Ch38: she takes a faint trace as proof he is alive now. Everything it reads later (the Tree, the door, his decline) is plainly live | **Waiting** |
-| 3 | **Silas says Theo's name in front of Vance.** Ch35: *"And tell Theo,"* then *"I did not say his name."* In Ch37 Voidheart does not know it | **True**, a flat contradiction | **Waiting** |
-| 4 | **Aiden dreads the tier drop he was working for.** Ch24, Ch36 and Ch47 (Naomi): dropping a tier is the goal. Ch47 (Aiden): it means *"a Standard collar"* | **True, and worse than the review says.** There are only two collars, Standard and Deluxe (Prologue; Bible, *The Director Collar*), and Aiden is not Elected, so he already wears a Standard one. The review's option of making collar demotion a separate penalty **is against canon** | **Waiting** |
-| 5a | **Thornfield cannot rank second by number of events.** | **True.** Nine doors hold 27 events. Fell Street has 4 and Thornfield 2, so the other seven share 21, and at least one has 3 or more (Ch22, Ch24) | **Waiting** |
-| 5b | **The watch's sale is not the date or place of its return.** | **True, half answered on the page:** Ost distrusts it himself in Ch47 (*"it fits too neatly"*). The watch stays a mystery (2f) | **Waiting** |
+| 1 | **The way home could open onto the wrong room.** Fell Street cycles five rooms and only Hana can pick one; she goes through, and Ione opens it alone | **True.** Ch36 (*"nobody else can find the room he's in"*; Hana holds *"one room out of five"*). Hana warns Aiden about the wrong *hour* and never the wrong *room*. Ch40 shows Ione's openings did reach the right corner, at other moments, so only the worry is missing. **On the page already:** the third room is the one that *pushed back* (Ch30, Ch34, Ch36) | **RULED:** in Ch36 Ione learns the push while Hana holds the room, and says she could find it again. Hana believes her and cannot prove it |
+| 2 | **The pocket brass could be reading its own old sample.** | **True, small.** Ch36: Hana holds *"a piece of the two seconds"* into its channel on the Friday. Ch38: she takes a faint trace as proof he is alive now. Everything it reads later (the Tree, the door, his decline) is plainly live | **RULED:** Hana empties the instrument before they cross and Aiden sees the needle go flat (Ch36), so the trace in Ch38 can only be Silas |
+| 3 | **Silas says Theo's name in front of Vance.** Ch35: *"And tell Theo,"* then *"I did not say his name."* In Ch37 Voidheart does not know it | **True**, a flat contradiction | **RULED:** Silas stops before the name (Ch35) |
+| 4 | **Aiden dreads the tier drop he was working for.** Ch24, Ch36 and Ch47 (Naomi): dropping a tier is the goal. Ch47 (Aiden): it means *"a Standard collar"* | **True, and worse than the review says.** There are only two collars, Standard and Deluxe (Prologue; Bible, *The Director Collar*), and Aiden is not Elected, so he already wears a Standard one. The review's option of making collar demotion a separate penalty **is against canon** | **RULED:** in Ch47 Aiden fears what Hana warned him about in Ch24: a case number, and strangers stepping in. The *"Standard collar"* lines go; *"They didn't drop me"* becomes mixed or bad news |
+| 5a | **Thornfield cannot rank second by number of events.** | **True.** Nine doors hold 27 events. Fell Street has 4 and Thornfield 2, so the other seven share 21, and at least one has 3 or more (Ch22, Ch24) | **RULED:** Thornfield makes the shortlist because Theo's disappearance is fresh and has a witness, not by count (Ch24) |
+| 5b | **The watch's sale is not the date or place of its return.** | **True, half answered on the page:** Ost distrusts it himself in Ch47 (*"it fits too neatly"*). The watch stays a mystery (2f) | **RULED:** Ost raises the doubt once, early, in Ch24: a sale dates the sale. The watch stays a mystery |
 | 6 | **Nobody chooses the sealing** | **Already settled:** Section 15, item 3, E1 (the price of Naomi's desk) | Settled |
-| 7 | **How Scarlett reaches Coldwater Row before the others** (from file `05`) | **True, small.** She is at the pane in the hotel when she sends them up Rope Lane (Ch38), and at the Row, out of breath, when they come down (Ch40). She is a cheetah, and the Epilogue has the hotel empty when the pane dies, so the run is possible; nobody says she left | **Waiting** |
+| 7 | **How Scarlett reaches Coldwater Row before the others** (from file `05`) | **True, small.** She is at the pane in the hotel when she sends them up Rope Lane (Ch38), and at the Row, out of breath, when they come down (Ch40). She is a cheetah, and the Epilogue has the hotel empty when the pane dies, so the run is possible; nobody says she left | **RULED:** one radio line in Ch38: Scarlett says she is coming, and so chooses to stop watching Silas to reach him |
 
 **Out of date in the review:** its calendar options (2e has the ruled dates), the letter that counts days after its own delivery (2e, item 2), the household's rule seen *"every day for a week"* (14a), and the question of why the weapon is used (2d).
 
@@ -702,8 +707,56 @@ For completeness, these wait on the author and are written up where they stand: 
 
 | Idea | Against our rulings | Status |
 |---|---|---|
-| The hotel loses sight of Silas by choice | Fits; the same gap as row 7 | **Waiting** |
-| Theo has a say in the photographs | Fits 2g; no scene needed | **Waiting** |
-| Hana told Naomi about the clinic without asking Aiden (Ch47) | **True on the page.** She keeps it out of her notes in Ch46 and tells Naomi in Ch47 | **Waiting** |
-| A small disagreement at Christmas | The Christmas scene is ruled (2e: the gelato, Hana's POV); this could only be a moment inside it | **Waiting** |
+| The hotel loses sight of Silas by choice | Fits; the same gap as row 7 | **RULED:** covered by row 7; no new scene |
+| Theo has a say in the photographs | Fits 2g; no scene needed | **RULED:** yes, as small moments inside existing scenes: Theo insists Lucas be in one picture, and later chooses which one Silas may show his family |
+| Hana told Naomi about the clinic without asking Aiden (Ch47) | **True on the page.** She keeps it out of her notes in Ch46 and tells Naomi in Ch47 | **RULED:** keep the slip; Aiden asks her exactly what she said (Ch47), before he speaks up at the review |
+| A small disagreement at Christmas | The Christmas scene is ruled (2e: the gelato, Hana's POV); this could only be a moment inside it | **RULED:** yes, one short moment in the gelato scene: Aiden hovers, Silas wants company and not a nurse. Pays off at the roof door (Ch48) |
 | Theo challenges *"for one"* on Lucas's behalf (Ch48) | **Against the ruling** in Section 15, item 3, F1 | Rejected |
+
+### 17c. Chapters 1 to 10 (`01-Opening.md`), checked December 28, 2026
+
+**Needs a choice (waiting):**
+
+| # | The claim | Checked |
+|---|---|---|
+| 1 | Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2) | **True.** She died when he was eight. Ch2 also says Earth broke *"before your grandparents were born."* Later chapters have her on a dock at nineteen, crossing an ocean (Ch15, 24, 26, 36), which reads as a crossing on Areth |
+| 2 | When the Tree died | **True.** *"In the Scorch"* (Ch10), a year after the doors opened (Ch8), a year after the Scorch (Bible) |
+| 3 | Whether mages died out | **True.** Scarlett says they *"haven't existed since before the Scorch"* and then that anyone who had magic kept it (Ch8) |
+| 4 | Silas asks for the Specialist shield after a warning (Ch6) | **Half true.** The review leaves out that he does stop and ask what it will cost; he goes ahead on *"momentum."* What is missing is something he wants |
+| 5 | Kevin's deleted photos come back with the upgrade (Ch3) | **True.** Extra storage does not restore deleted files |
+| 6 | Scene idea: Kevin objects to a kindness (the lift asks for Silas) | Fits Section 3, items 3 and 4, and the new pre-tear chapters (Section 16) |
+| 7 | Scene idea: Silas and Aiden try to make a dessert | Possible (Silas cannot cook), but the gelato already does this job (Section 3, item 2) |
+
+**True and small (fix list, waiting for one yes):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 1, 3 | The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 | *"Four weeks out"*; submissions close in about two weeks |
+| 1, 8 | Kevin's cup is plastic, then paper | Plastic |
+| 2 | *"The first one all day"* of Silas's laughs; he laughed in class in Ch1 | The first real one |
+| 2 | He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) | What he hides is that he has already done it |
+| 2, 3 | Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day | *"This morning"*; *"a day after"* |
+| 2, 8 | The street guitarist is *she*, then *he* | *She* |
+| 3 | The court goes to *"maximum,"* then rises again | Near maximum the first time |
+| 3, 5 | Hana finds a signal that is **not** Void, then one that matches Silas's Void, both called the same | She separates the two and says which one came back |
+| 4 | Hana states that someone senior watched live; she only has traffic | She says the traffic fits it; Silas makes the leap |
+| 4 | *"Only I knew"* about the bruise; Hana and Aiden know | Only he can feel it |
+| 5 | Hana messages *"I heard about Building C"*; she stood beside him watching it | Open on *"How's Kevin?"* |
+| 6 | *"Two days"* of strain on the first day; Creative Arts *"tomorrow morning"* (it was that morning); Hana wins *"on the same day"* (the day after) | Rehearsals and the morning's work; Practical Innovation; the day after |
+| 6 | Aiden jokes about the hole in reality before Silas tells them | Joke after the terrace talk |
+| 8 | Silas thinks *"five hundred years"* before Scarlett tells him the year | Cut the number from the shampoo beat |
+| 8 | He remembers arguing about pineapple; Aiden and Hana did. Dinner with both was *"less than twelve hours ago"* and *"last week"* | They argued, he listened; one date |
+| 8 | Gino's (Luca's) and the hotel have the same description, on the same spot, and later are *"four streets"* apart | Gino's is the ruin beside the hotel (14b, S16); new wording for one of them |
+| 8 | They return *"in the same order reversed"*; they do not | Cut the claim |
+| 8, 10 | Luna takes the bowl in front of him, then he guesses she took it | Cut the guess |
+| 8, 10 | Rule one covers magic **outside** the courtyard; he asks inside it | He asks anyway, and Scarlett says he need not have |
+| 9 | Hana has five results, reports four twice, then runs the fifth | Stop at four the first time |
+| 9 | The practice court *"fractured reality"*; that was the Exhibition | The court bruised; the Exhibition cracked |
+| 9 | She remembers telling Kevin about the upgrade, and Kevin in the *"bleachers"* at the court | He worked it out himself; he was waiting outside the court |
+| 9 | Ebon *"pulled Silas aside after Building C"*; that is never on the page | Fixed by item 4 if Ebon speaks to him after the Exhibition; otherwise cut |
+| 9 | The tear is at 18:47, then it is about 17:30, then *"Tuesday at six"* | After dark; Sunday evening |
+| 9 | **Found in this check, not in the review:** two students *"sharing earbuds,"* a second device | Cut (sole-device rule) |
+
+**Already settled:** the three-category magic speech (Ch10) and the shield's grade go with the base-magic rules and 2b; surnames on collars (2h); the Barren compass (S16); *"November 2809"* (Ch8) is right under the V9 calendar.
+
+**Kept from its praise and trims:** the order of objects (the cup, Kevin's door, Lucas's weapon given back whole); the bookstore's first voice as Chapter Eight's turning point; *"The bench was warm"* (Ch9). It suggests trimming the repeated suspicion of the Network before the Ch4 meeting and the repeated rooftop lists in Ch8.
