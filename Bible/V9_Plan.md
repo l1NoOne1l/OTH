@@ -794,7 +794,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). Files `05` and `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and ruled (17f). `05-Ch34-41.md` is checked and **waiting for the author** (17g). File `06` is still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -1053,3 +1053,53 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 - **A pupil who tried to report Miss Brooke.** It would undo *"Nobody noticed her. Somebody noticed a harp,"* which the mug scene is built on.
 
 **Kept from its praise:** the potato rounds, and that **Silas never hears Marisa's side of them**; Theo saving the burnt one; his joke for Merrin; Luna's *"I am telling you where I will be"*; the survey tools of Ch29 turning up as plain work gear in Ch30, with nobody pointing it out.
+
+### 17g. Chapters 34 to 41 (`05-Ch34-41.md`), checked December 28, 2026
+
+**Needs the author's choice (all waiting):**
+
+| # | The claim | Checked | Claude's pick |
+|---|---|---|---|
+| 1 | One needle draws two lines at once (Ch34). **Found in this check:** the second line, *"the line nobody can read"* (Ch36), is never mentioned again, and no list of open threads has it | **True.** Ost asks that nobody name it, and the book then drops it | Aiden says one needle cannot draw two lines, and it has. In Ch38, when the light comes up at the foot of the Tree, the second line jumps and Silas's own does not, so Hana learns it is **not him**. The reader can guess the leaf; nobody says it. Needs the author's word, since the leaf is theirs |
+| 2 | Hana picks brass because her collar writes to the Network, while the same collar compares both sites all night (Ch34) | **True** | Aiden catches it. The site readings are already the Office's. What must not be written down is Silas's own trace beside them, and she has just put it on the pane. She closes it |
+| 3 | Voidheart can fold streets, so why fire a weapon past a boy? (Ch40) | **Half settled.** 2d explains the weapon and the order to close the doorway. Nothing explains why she does not simply fold the wall | She tries. This close to a waking tear the stone will not answer her, for the first time. Then she turns to the case |
+| 4 | Silas floats down a tower and over a street, then nearly kills himself mending a bridge (Ch37) | **True** | He tries to float across first, sinks a meter out, and scrambles back. The cut is too wide to cross on what he has left |
+| 5 | Who eats the plain pastry in secret? (Ch32, Ch38, Ch41) | **True, and three ways wrong.** Theo saw **Aiden** eat it on the step; Aiden remembers **Silas** doing it; in Ch32 Aiden saves it for the walk home. **Found in this check:** Theo also says Silas bought the order, when Aiden went in and Silas waited (Ch27) | Aiden bought them and ate the plain one on the step, sure that nobody saw. Theo did. In Ch41 it becomes Aiden's memory of getting away with it |
+| 6 | The storage specialist promises to look at one thing only, then talks about Rook (Ch41) | **True** | Rook puts itself at the top of the list: it came back by itself, and the collar wants that cleared before anything else opens. He stays careful, and Rook's return stays strange |
+| 7 | Scene idea: Kevin meets Ione after begging for one more opening (Ch39) | **Fits.** Nobody ever returns to it | Yes, one short moment in Ch45, his chapter. He tells her what he asked for. She heard him at the time |
+| 8 | The broadcast retells the rescue (Ch41) | **True.** About thirty lines repeat what Ch39 showed | Trim the hour-by-hour part. Keep the Network's claim about his status, the families, and the sealing |
+
+**True and small (fix list, waiting for one approval):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 34 | Three minutes at a fifth of the speed is *"forty-four times over"* | Seventeen |
+| 34 | Hana runs four strips on the old cam while Aiden is filing that same cam | Cut the four. The rest then add up to the nineteen on the page: eleven, two, two slow ones, three and one. *(The review counted seventeen and wanted two more)* |
+| 34 | Several heartbeats are watched in a stretch that holds about one | One beat and one curve each time round, and the same beat again on the next pass |
+| 36 | Hana has tried to read the strip *"for three days"*; it was made the night before | All night |
+| 36, 39 | Silas is known alive *"on Tuesday"*; Tuesday is when they read it | The hold was the Wednesday before |
+| 35 | The first hour ends with the hotel already two hours behind | Cut the distance |
+| 35, 37 | Voidheart's glass is full to two fingers from the rim, then holds two fingers of water | Full |
+| 35, 37 | Silas says she mentioned *"two people"*; she never did | She says *we* before the chapter break |
+| 37 | A dozen collars are shown, and she says there are more; both then say *"a dozen people"* | *At least* a dozen. Goes with 2l |
+| 36, 40 | Junie's nine words are eleven | *"Two almond and a plain. Mum came. She promised."* |
+| 36, 38, 40 | Hana hangs up her coat, and the instrument was in it; later it comes out of a jacket | She puts the coat back on before they go |
+| 37, 38, 40 | The cold blade is in his **right** hand; the frostbite is in his left | The blade is in his left hand |
+| 40, Epilogue | Scarlett hurts her **left** arm; the sling is on her right | Left |
+| 38 | Hana walks up to the notice, then arrives again behind him | Once |
+| 40 | Luna goes to Theo twice | Once |
+| 40 | Theo's hands are in Aiden's, then in his own pockets | He takes them back first |
+| 38, 41 | Aiden has seen the violet thread *"once in my life"*, on a roof; he also remembers it in the greenhouse | The only time he saw it **against the sky** |
+| 39 | Delia keeps lost things a year; the coat has hung there three winters | She never could give that one away |
+| 40 | *"He did not tell us whose it was"*; he told Luna on the roof (Ch15) | He did not say so **that night** |
+| 41 | A pasted line cuts a sentence in half as Theo leaves (*"past his father, At the door he stopped"*) | He looks back first, then passes his father. The hand on the neck comes last |
+| 41 | Aiden remembers standing by the mangle while Hana ran; that was Kevin | He remembers her hand in his, and her foot slipping |
+| 41 | *"Four letters"* for three weeks | Five |
+
+**Already settled:** how Ione finds the same room, the old sample in the brass, Theo's name in front of Vance, and how Scarlett reaches the Row (17a, items 1, 2, 3 and 7); no new hotel scene (17b).
+
+**Wrong or not needed:**
+- **Luna, Theo and Lucas meet with no explanation.** Theo gives it in Ch40: Scarlett told him to fetch Lucas.
+- **Two extra evening runs in Ch34.** The count works once the four are cut.
+
+**Kept from its praise:** Aiden warming Theo's hands and Theo later breathing on Silas's; Kevin's message he never sends, and his begging for six o'clock; *"Nobody else in the world would mend a bridge to run away on."*
