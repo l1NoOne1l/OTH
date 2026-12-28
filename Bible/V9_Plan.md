@@ -10,7 +10,7 @@
 3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
 4. *Hospital Visit and Awakening, recollected summary* (Section 9-b). Saved in `Bible/Dev Notes/Hospital_Awakening_Recollected.md`. Rebuilt from memory, not a transcript.
 
-Those notes are **not canon until the author asks for a Bible update.** **The endgame rulings below were recorded in Bible v29, Section VI-b.** Where they collide with the Bible, the collision is flagged in **Section 10**.
+**The V9 rulings became canon in Bible v36, Section 0-c (December 28, 2026).** Later rulings wait for the next Bible update. **The endgame rulings below were recorded in Bible v29, Section VI-b.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
 **Author rulings (November 2026):**
 - **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he is resuscitated**: Aiden's healing after the collar went dark is enough for the hospital's healing team to restart his heart, and he later wakes there (Sections 9-b and 9-c).
@@ -641,7 +641,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
 8. **The fox-surname beat** (2j) had five invented details, A to E. **All five ruled December 22, 2026** (2j).
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
-10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also Voidheart's entry and *New mages* (2l), and the date the Tree died (17c). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
+10. **DONE in Bible v36 (December 28, 2026); V9 canon now lives in Bible Section 0-c.** The list as it stood: Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also Voidheart's entry and *New mages* (2l), and the date the Tree died (17c). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
 
 ### 14d. Decisions already listed elsewhere in this plan
 
@@ -1011,7 +1011,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 **Kept from its praise:** the passenger count that leaves Samuel out of his own van; Hollis's truthful entry that misses the point; Aiden refusing to try healing on Junie; Ost's *"you do not test a new instrument on the one site you cannot afford to break"*; both false alarms in Ch25 and the dish-washing tune.
 
-**For the next Bible update** (only when asked): the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
+**Done in Bible v36:** the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
 
 ### 17f. Chapters 27 to 33 (`04-Ch27-33.md`), checked December 28, 2026
 

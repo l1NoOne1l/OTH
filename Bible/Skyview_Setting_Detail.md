@@ -124,7 +124,7 @@ The chapters do not always agree on directions (**[Flag S12, S13, S16]**). This 
 | Seaward tiers | **Wick lamps**, lit by a lamplighter on a ladder with a flame from his palm (Ch30), coming on down Fell Street to the water (Ch45 Beta). |
 | East gatehouse | A lamp that makes a yellow circle on the stones; the gate log "sees you better in the light" (Ch32). |
 
-**How the campus lamps work [New]:** each lamp reads the collars passing it, which is why they wake ahead of a walker and sleep behind. After dusk they stay full on; between midnight and six they go back to waking only for a walker. This is a building system, not a Director feature, so it works for anyone, collared or not.
+**How the campus lamps work [New]:** each lamp wakes ahead of anyone walking and sleeps behind them. **They record nothing;** the tag plates by the doors do that (author, December 27, 2026). After dusk they stay full on; between midnight and six they go back to waking only for a walker. This is a building system, not a Director feature, so it works for anyone, collared or not.
 
 ---
 

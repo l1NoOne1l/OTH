@@ -18,7 +18,8 @@ motifs. This file summarizes the *rules*. Where this file and the Bible disagree
 on canon, the Bible wins. At the start of every session read the Bible's
 **Quick Start** section (where the story stands, what comes next, standing
 author requests), its chapter map (Section 0) and **the runway to *The Center
-Holds* (Section 0-b)**, the author's plan for the coming chapters. Before
+Holds* (Section 0-b)**, the author's plan for the coming chapters. **For V9 work, read
+Section 0-c first: it is the V9 canon and wins over older entries.** Before
 brainstorming a chapter, follow the steps in `Bible/Thinking_Phase.md`, and open
 every brainstorm with: *"Based on the runway table in the Bible (Section 0-b),
 Chapter NN is up next, which tackles [its job]."*
@@ -29,7 +30,7 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v35)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v36)
 │   ├── Skyview_Setting_Detail.md # Every interior and exterior; how campus life works
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
