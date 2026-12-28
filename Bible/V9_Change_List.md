@@ -18,9 +18,12 @@
 - [ ] The `CLAUDE.md` delivery check, and the Beta note listing changed dialogue
 
 **Not tied to one chapter yet**
-- [ ] The rain scene, on the page before the tear (2a)
+- [ ] **New chapter: the house war** over the dish rack, in the first week with four people (16)
+- [ ] **New chapter: the rain,** the whole Saturday from bakery to suite (2a, 16)
+- [ ] **New chapter: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
+- [ ] **New chapter or two: Silas's guilt,** before Building C *(not yet designed; 16)*
+- [ ] **After the tear:** Kevin finds the dish rack loaded wrong, with nobody to argue with (16)
 - [ ] The bed motif and the pre-tear routines (4)
-- [ ] Almsgate Gardens alive, seen once before the tear (15, item 7)
 - [ ] The tag plates, the campus lamps and the no-casting rule on the Spine, before the tear (15, item 7)
 - [ ] The night porter at Northcourt, who notices Silas has not come back (15, item 7)
 - [ ] Landing Day, mentioned once before the tear (2e)
@@ -147,7 +150,7 @@
 ## Chapter 7
 
 **What this chapter owes**
-- [ ] **Replace the montage with one or two full scenes,** and reach the greenhouse sooner. (6, 15)
+- [ ] **Replace the montage with two full scenes:** the third turned-down drill, with a promise of Monday; and Saturday's dinner with all six at the table. Reach the greenhouse sooner. (16)
 - [ ] **Joy before the greenhouse:** the suite starts to feel like home, and he has a plan. (3, item 8)
 - [ ] **He thinks of messaging Hana,** who is on campus, and decides not to. He never tells anyone. (3, item 7)
 - [ ] *Short leash* images are pet comparisons; thin them. (11)

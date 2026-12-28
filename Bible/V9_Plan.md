@@ -11,12 +11,12 @@
 - **`Patches/v9_natural_speech_bank_v1.md`**: announced speech, bare replies and recaps, now for the whole book.
 
 **STILL OPEN BEFORE THE REWRITE STARTS (December 28, 2026):**
-1. **How many chapters to add before the tear, and what each is for** (Section 16). The author has confirmed they want more.
+1. **The one or two guilt chapters** before Building C (Section 16). The other three new chapters are ruled.
 2. **Which middle chapters are joined or cut** (Section 16), which decides the new chapter numbers.
 3. **The V9 Google Doc** (Section 15, item 10).
 4. **The order of the pass,** after 1 and 2.
 5. ~~Chapter Four's weekday~~ **RULED (December 28, 2026): Monday, October 2nd** (`V9_Calendar.md`, Section 2).
-6. **Who visits Almsgate Gardens before the tear, and when** (Section 15, item 7); settled with 1.
+6. ~~Who visits Almsgate Gardens before the tear, and when~~ **RULED (December 28, 2026): Silas, on the gelato hunt, Sat Oct 28** (Section 16).
 7. **New chapter titles,** chosen as each chapter is rewritten (14c).
 
 **Sources folded in (v2, November 2026).** Three sets of the author's development notes, worked out with another assistant and supplied in this session:
@@ -317,7 +317,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
    - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
    - **RULED (author, December 28, 2026):** people say *"Happy Landing Day,"* and there is a lamp in the window for the first ships (14e, item 1).
    - **The Christmas scene with Silas home is now the only Christmas in the book.**
-7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
+7. **The new pre-tear chapters (Section 16)** have three open stretches: **Sep 29–Oct 3** (around Ch4), **Oct 5–17** and **Oct 24–Nov 4**. What goes in each: Section 16.
 
 **What the shift touches (the older list; check every one in V9):**
 - **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays do not change** (the shift is exactly four weeks), so the calendar patch does not need redoing.
@@ -812,9 +812,18 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 **Open (author to decide, in order):**
 *(December 28, 2026: the author confirmed that they want more chapters before the tear. These three questions are next, before the order of the pass is set.)*
 
+**RULED (author, December 28, 2026): the new chapters before the tear.** All of them are in **Silas's point of view**, so the change to Hana after he vanishes keeps its force. Chapter numbers wait until the middle chapters are settled.
+
+- **The house war** (between Oct 5 and Oct 10; after V8's Ch5). The first week with four people in the suite. Silas and Kevin compete far too seriously over **how to load the dish rack**, and Marcus and Dex end up as judges. It takes over the week that V8's Ch6 opens by summarizing. **Payoff after the tear:** Kevin finds the rack loaded wrong, with nobody left to argue with. The chair stays unseen, so that Ch28 can discover it.
+- **The rain** (Sat Oct 14; before V8's Ch6). The whole Saturday: the walk down, the bakery, the guitarist, the downpour, then the suite (2a). Samuel is behind the counter, and there is a boy on a stool nobody mentions.
+- **The gelato hunt** (Sat Oct 28; after V8's Ch6). Silas follows Hana's half-remembered clues across the city alone, gets it wrong twice, and finds the shop beside **Almsgate Gardens**, which the reader sees alive. He tells nobody and asks Aiden and Hana to keep Landing Day free (3, item 2; 14e, item 4).
+- **V8's Ch7** trades its summary for two full scenes: Silas turns down Aiden's drill for the third time that week and promises him **Monday**; and **Saturday dinner on November 4th**, all six at the table, loud, with nothing wrong. The tear comes on Sunday.
+- **The lamps, the door plates and the no-casting rule** go into these chapters and the early ones; there is no separate school-day chapter.
+- **Also commissioned, not yet designed:** one or two chapters **between Kevin's confrontation (Sep 27) and the evacuation of Building C (Oct 4)**, showing how heavily guilt sits on Silas. Open days: Fri Sep 29 to Sun Oct 1, and Tue Oct 3.
+
 1. **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
-2. **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
-3. **What fills them.** Candidates already in this plan: the rain scene (2a), Silas's ordinary future and the thing he never tells anyone (3), the bed motif and routines (4), joy before the greenhouse (3, item 8), and the Home-side plants (2d: a collar dimming in sleep, a collar going dark at death, resuscitation, the dome). **Check the manuscript and banks before inventing anything new.**
+2. *(Mostly ruled; see above.)* **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
+3. *(Mostly ruled; see above.)* **What fills them.** Candidates already in this plan: the rain scene (2a), Silas's ordinary future and the thing he never tells anyone (3), the bed motif and routines (4), joy before the greenhouse (3, item 8), and the Home-side plants (2d: a collar dimming in sleep, a collar going dark at death, resuscitation, the dome). **Check the manuscript and banks before inventing anything new.**
 
 **Structural risks to keep in view:**
 - **Reveal discipline.** The reader learns Silas is Elected only at the gold-collar moment in Chapter One, so new chapters go **after** Chapter One.

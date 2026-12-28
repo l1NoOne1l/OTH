@@ -58,7 +58,7 @@
 
 **2810:** Monday January 15 (Ch45), Thursday January 25 and Monday January 29 (Ch46), Wednesday January 31 (Ch47), Saturday February 17 and Wednesday February 21 (Ch48).
 
-**Open stretches for new chapters before the tear:** October 5 to 17, and October 24 to November 4.
+**New chapters before the tear (Plan, Section 16):** the guilt chapters between September 29 and October 3 *(not yet designed)*; the house war between October 5 and 10; the rain on Saturday, October 14; the gelato hunt on Saturday, October 28; the last dinner on Saturday, November 4.
 
 ## 4. Lengths of time that change
 
