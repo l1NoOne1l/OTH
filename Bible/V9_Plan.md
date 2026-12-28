@@ -675,7 +675,22 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 17 | Scarlett: they have seen the gold, and do not know it works | 17d, fix list |
 | 18 | Marcus: *"since first year"*; Kevin: *"this afternoon,"* and a shorter version of Hana's reasons | 17d, fix list |
 | 19 | Lucas and Silas carry the files home | 17d, 7 |
+| 20 | Naomi: the numbers run on with no gap, and there should be one; the wall clock in 2791; the review opened Saturday night | 17e, 2 and fix list |
+| 21 | Silas asks Vance what their instruments picked up, and never says *leaf* | 17e, 5 |
+| 22 | Ost and Naomi: Saturday, not Friday or Tuesday; dead ten years; eight for eight; noon, not nine | 17e, fix list |
+| 22 | Hana's message to Aiden: two conditions won, a way round the third, a fight in February | 17e, fix list |
+| 23 | Luna names the three people the Order asks after; *"They didn't ask about you"* goes | 17e, 6 |
+| 23 | New scene: Theo's two names for one place, while Scarlett watches the clock | 17e, 7 |
+| 23 | Scarlett: the eleventh and the twelfth; Lucas: generations of clerks | 17e, fix list |
 | 24 | The flag has run *"since the first week"* | 17d, fix list |
+| 24 | Ost doubts the place as well as the time, and asks how far Hana's collar has traveled | 17e, 1 |
+| 24 | Ost: every object leaves one small slip; nine for nine; back to 2652; the return's running total | 17e, 2 and fix list |
+| 24 | Naomi and Hana: the second half of the address rule | 17e, 4 |
+| 24 | Kevin saw Emery at about half past six; Aiden told him at half past six in the morning; Hana only suspects | 17e, 3 and fix list |
+| 24 | Kevin calls about his lab time and chooses the suite | 17e, 8 |
+| 24 | Hedley: *"Eight. I've got six squares."* | 17e, fix list |
+| 24, 32 | *"Seventy-five years,"* not *"a hundred and seventy-five"* | 17e, fix list |
+| Near the end | Naomi: the guard duty cancels itself when a collar goes silent (chapter settled with file `06`) | 17e, 3 |
 | 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
 | 36 | Hana: cut *"Silas went five hundred years. So did the boy."* | 14b, home-side knowledge |
 | 37 | Voidheart: she can hold a tear still for a few breaths, never open one | 2d |
@@ -768,7 +783,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and **waiting for the author** (17e). Files `04` to `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). Files `04` to `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -907,9 +922,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17e. Chapters 20 to 26 (`03-Ch20-26.md`), checked December 28, 2026
 
-**Needs the author's choice (all waiting):**
+**Needed the author's choice: all nine RULED December 28, 2026 ("go with your picks and your small fixes").**
 
-| # | The claim | Checked | Claude's pick |
+| # | The claim | Checked | Ruled |
 |---|---|---|---|
 | 1 | The watch proves too much (Ch22, Ch24, Ch47) | **True.** A pawnbroker's entry shows where the watch was in 2771. It does not show where or when it came back. 17a item 5 already covers the **time**; the **place** (four kilometers, three districts west) has the same hole, and Ch24 and Ch47 both build on it | Extend the same doubt to the place, in the same early Ch24 exchange: Ost asks Hana how far her own collar has traveled that day. *"At most thirty-seven years,"* and possibly back in the bakery itself. The review's other idea, a found-property report from Wick Street, would settle it, and the watch is meant to stay a mystery (2f) |
 | 2 | How the world erases an object (Ch20, Ch22, Ch24) | **True, two clashes.** Naomi says there is a gap in the registry (Ch20); Ost shows there is none (Ch22). Then Ost finds a one-unit slip for ordinary objects (Ch22) and later says ordinary objects close perfectly (Ch24) | One rule: **every object leaves one small slip.** For a common thing it looks like a clerk's mistake. For a rare thing six separate books disagree about the same unit, and that can be searched for. Ch20: Naomi says the numbers run on with no gap, and there should be one |
@@ -921,7 +936,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 8 | Scene idea: Kevin asks for his lab time (Ch24) | **Fits.** Hana told him *"any time after eleven"* and then was across the city. Ch24 is about 16,800 words, over the soft ceiling | Yes, a short call. He chooses the suite, so walking past Silas's door is his decision. **Paid for by trimming** the second commute, which repeats Ch22's shuttle, lobby and lift |
 | 9 | The ruins are far too old (Ch21) | **True, about a dozen places.** Ivy, dust, bark and rubble get four or five hundred years. The Scorch was six years ago and the Tree has been dead about three | Six years, looking like four hundred: the heat did it in one day, and ivy bred to climb towers did the rest once nobody cut it. The five centuries stay only for the bench memory. The leaf then has lived beside five hundred years of life and about three years alone |
 
-**True and small (fix list, waiting for one approval):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
