@@ -12,9 +12,9 @@
 
 **STILL OPEN BEFORE THE REWRITE STARTS (December 28, 2026):**
 1. ~~How many chapters to add before the tear, and what each is for~~ **RULED (December 28, 2026): five new chapters** (Section 16). The tear becomes the twelfth chapter.
-2. **Which middle chapters are joined or cut** (Section 16), which decides the new chapter numbers.
+2. ~~Which middle chapters are joined or cut~~ **RULED (December 28, 2026): one join, 53 chapters, numbers locked** (Section 16).
 3. **The V9 Google Doc** (Section 15, item 10).
-4. **The order of the pass,** after 1 and 2.
+4. **The order of the pass.**
 5. ~~Chapter Four's weekday~~ **RULED (December 28, 2026): Monday, October 2nd** (`V9_Calendar.md`, Section 2).
 6. ~~Who visits Almsgate Gardens before the tear, and when~~ **RULED (December 28, 2026): Silas, on the gelato hunt, Sat Oct 28** (Section 16).
 7. **New chapter titles,** chosen as each chapter is rewritten (14c).
@@ -826,7 +826,44 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
   - **Kevin is only seen from a distance;** Silas leaves so as not to be in his way. Their next talk is in the lobby on Wednesday.
   - **Keep both funny.** Each one shows Silas doing something about the guilt, and the mentions of it in Ch1 to Ch5 are thinned to make room.
 
-1. **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
+**RULED (author, December 28, 2026): the middle chapters.** One join; everywhere else the repetition is trimmed inside the chapter.
+
+- **V8's Ch10 and Ch11 become one chapter,** with **one approved overnight time skip** (`***`) between the second and third days. Scarlett's *"How much more"* leads into the answer. Every ruling for either chapter comes along.
+- **V8's Ch23 stays,** with a shorter map session. Theo proving that two addresses are the same place (17e, 7) becomes its center. The four sites stay.
+- **V8's Ch24 is trimmed:** the second trip to the Office and the repeated explanations go. The opening of Silas's door stays whole.
+- **V8's Ch27, 29, 31 and 33 all stay;** repeats such as the cistern routine are trimmed.
+- **V8's Ch42 to 47 all stay.** A mug warmed, or a person shown to be better, stays only if something has changed since the last time.
+- **V8's Ch15 to 19 all stay** as five chapters.
+
+**THE V9 CHAPTER NUMBERS (locked December 28, 2026): 53 chapters,** plus *View Into the Future*, the Prologue and the Epilogue. The tear is Chapter 12.
+
+| V9 | What it is |
+|---|---|
+| 1 | V8 Chapter 1 |
+| 2 | V8 Chapter 2 |
+| 3 | V8 Chapter 3 |
+| 4 | **New:** the list |
+| 5 | V8 Chapter 4 |
+| 6 | **New:** the Standard day |
+| 7 | V8 Chapter 5 |
+| 8 | **New:** the house war |
+| 9 | **New:** the rain |
+| 10 | V8 Chapter 6 |
+| 11 | **New:** the gelato hunt |
+| 12 | V8 Chapter 7 |
+| 13 | V8 Chapter 8 |
+| 14 | V8 Chapter 9 |
+| 15 | V8 Chapters 10 and 11, joined |
+| 16 to 48 | V8 Chapters 12 to 44, each four higher |
+| 49 | **New:** Christmas (Hana) |
+| 50 | V8 Chapter 45 |
+| 51 | V8 Chapter 46 |
+| 52 | V8 Chapter 47 |
+| 53 | V8 Chapter 48 |
+
+**Until a chapter is rewritten, the plan, the calendar and the lists keep using V8's numbers.** The change list shows both. **Watch out:** from Chapter 5 on, a V9 number and the same V8 number are different chapters.
+
+1. *(Ruled; see above.)* **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
 2. *(Mostly ruled; see above.)* **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
 3. *(Mostly ruled; see above.)* **What fills them.** Candidates already in this plan: the rain scene (2a), Silas's ordinary future and the thing he never tells anyone (3), the bed motif and routines (4), joy before the greenhouse (3, item 8), and the Home-side plants (2d: a collar dimming in sleep, a collar going dark at death, resuscitation, the dome). **Check the manuscript and banks before inventing anything new.**
 

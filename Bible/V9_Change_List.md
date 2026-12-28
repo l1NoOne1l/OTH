@@ -6,7 +6,7 @@
 - Open the chapter's section first. **Everything here is Claude's to write, dialogue included.**
 - The code in brackets says where the full ruling is: a number like 2d or 17e is a section of `V9_Plan.md`; an S number is `Patches/patch_setting_collisions_v1.md`.
 - A box is ticked only when the change is on the page in Beta. Anything skipped gets a reason beside it.
-- **Chapter numbers are V8's.** When chapters are added, joined or cut, their items move with the scene.
+- **Headings use V8's number first and V9's in brackets.** The numbers are locked (Plan, Section 16).
 - A new ruling is added here as soon as it is made. If this file and the plan disagree, the plan wins.
 
 **Every chapter also gets these**
@@ -18,11 +18,11 @@
 - [ ] The `CLAUDE.md` delivery check, and the Beta note listing changed dialogue
 
 **Not tied to one chapter yet**
-- [ ] **New chapter: the house war** over the dish rack, in the first week with four people (16)
-- [ ] **New chapter: the rain,** the whole Saturday from bakery to suite (2a, 16)
-- [ ] **New chapter: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
-- [ ] **New chapter: the list,** Silas buying upgrades for strangers; Hana calls him on it (16)
-- [ ] **New chapter: the Standard day,** Aiden joins in; Silas deletes the photo for good (16)
+- [ ] **New Chapter 8: the house war** over the dish rack, in the first week with four people (16)
+- [ ] **New Chapter 9: the rain,** the whole Saturday from bakery to suite (2a, 16)
+- [ ] **New Chapter 11: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
+- [ ] **New Chapter 4: the list,** Silas buying upgrades for strangers; Hana calls him on it (16)
+- [ ] **New Chapter 6: the Standard day,** Aiden joins in; Silas deletes the photo for good (16)
 - [ ] **After the tear:** Aiden has his own copy of that photo; place it with the author (16)
 - [ ] **Thin the guilt** in V8's Chapters 1 to 5, so these two chapters carry it (16)
 - [ ] **After the tear:** Kevin finds the dish rack loaded wrong, with nobody to argue with (16)
@@ -30,7 +30,7 @@
 - [ ] The tag plates, the campus lamps and the no-casting rule on the Spine, before the tear (15, item 7)
 - [ ] The night porter at Northcourt, who notices Silas has not come back (15, item 7)
 - [ ] Landing Day, mentioned once before the tear (2e)
-- [ ] The Christmas scene: Hana's point of view, the gelato, the eleven minutes (2e)
+- [ ] **New Chapter 49: Christmas.** Hana's point of view, the gelato, the eleven minutes (2e)
 - [ ] The linen-draper's lease line, if anybody says it aloud (14b)
 - [ ] Household photographs, one every few chapters (2g)
 
@@ -52,7 +52,7 @@
 - [ ] *Authorized keycards* become authorized Director tags. (S9)
 - [ ] Decide with *View Into the Future* which one is the real opening of the book. (2c, 6)
 
-## Chapter 1
+## Chapter 1 (V9: Chapter 1)
 
 **What this chapter owes**
 - [ ] **Heading:** `# Chapter One — Face Down`. (14c)
@@ -72,7 +72,7 @@
 - [ ] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
 - [ ] Kevin's cup is plastic, then paper → Plastic *(17c)*
 
-## Chapter 2
+## Chapter 2 (V9: Chapter 2)
 
 **What this chapter owes**
 - [ ] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
@@ -91,7 +91,7 @@
 
 **Keep:** Hana winning the argument about the gelato.
 
-## Chapter 3
+## Chapter 3 (V9: Chapter 3)
 
 **What this chapter owes**
 - [ ] *Mr. Vossworth* in the Network letter. (2h)
@@ -109,7 +109,7 @@
 - [ ] The court goes to *"maximum,"* then rises again → Near maximum the first time *(17c)*
 - [ ] Hana finds a signal that is **not** Void, then one that matches Silas's Void, both called the same → She separates the two and says which one came back *(17c)*
 
-## Chapter 4
+## Chapter 4 (V9: Chapter 5)
 
 **What this chapter owes**
 - [ ] **It is now Monday, October 2nd.** Silas waits four days to answer the Network, not two. (Calendar, Section 2)
@@ -121,7 +121,7 @@
 - [ ] Hana states that someone senior watched live; she only has traffic → She says the traffic fits it; Silas makes the leap *(17c)*
 - [ ] *"Only I knew"* about the bruise; Hana and Aiden know → Only he can feel it *(17c)*
 
-## Chapter 5
+## Chapter 5 (V9: Chapter 7)
 
 **What this chapter owes**
 - [ ] *Three days* since the Network meeting becomes **two.** (Calendar, Section 2)
@@ -135,7 +135,7 @@
 - [ ] Hana finds a signal that is **not** Void, then one that matches Silas's Void, both called the same → She separates the two and says which one came back *(17c)*
 - [ ] Hana messages *"I heard about Building C"*; she stood beside him watching it → Open on *"How's Kevin?"* *(17c)*
 
-## Chapter 6
+## Chapter 6 (V9: Chapter 10)
 
 **What this chapter owes**
 - [ ] **Plant:** a student faints at the Exhibition after pushing too far; the name fades to a glow, and the healers stay calm because it is dim, not dark. Unnamed. (2d)
@@ -150,7 +150,7 @@
 - [ ] *"Two days"* of strain on the first day; Creative Arts *"tomorrow morning"* (it was that morning); Hana wins *"on the same day"* (the day after) → Rehearsals and the morning's work; Practical Innovation; the day after *(17c)*
 - [ ] Aiden jokes about the hole in reality before Silas tells them → Joke after the terrace talk *(17c)*
 
-## Chapter 7
+## Chapter 7 (V9: Chapter 12)
 
 **What this chapter owes**
 - [ ] **Replace the montage with two full scenes:** the third turned-down drill, with a promise of Monday; and Saturday's dinner with all six at the table. Reach the greenhouse sooner. (16)
@@ -162,7 +162,7 @@
 **Story fixes**
 - [ ] **Silas remembers a crack he never saw (Ch7, Ch17, Ch19).** He looks up in Ch7 and sees it. His hands reach for the tear by themselves (already in Ch7), which is what he tells Theo in Ch17 instead of the arms over his head. The review's version is a reflection in the glass wall *(17d, 1)*
 
-## Chapter 8
+## Chapter 8 (V9: Chapter 13)
 
 **What this chapter owes**
 - [ ] **The compass:** the center is east and a little south of the hotel; two places change. (S16)
@@ -193,7 +193,7 @@
 
 **Keep:** Kevin's cup and door, and Lucas getting his weapon back whole; the bookstore's first voice as the turning point.
 
-## Chapter 9
+## Chapter 9 (V9: Chapter 14)
 
 **What this chapter owes**
 - [ ] Hana wonders whether he has only taken the collar off. Keep.
@@ -212,12 +212,12 @@
 
 **Keep:** *The bench was warm.*
 
-## Chapter 10
+## Chapter 10 (V9: Chapter 15)
 
 **What this chapter owes**
+- [ ] **Joined with V8's Chapter 11** into one chapter, with one approved overnight time skip. (16)
 - [ ] **Lucas names base magic,** seeing the white gather in Silas's hands before it is shaped. *Everything you will ever cast begins as this.* His "fringe theory" was a real course. (2b, 2d)
 - [ ] The center's direction. (S16)
-- [ ] Grows. (15, item 2)
 
 **Story fixes**
 - [ ] **When the Tree died.** It burned in the Scorch and took until about a year after the doors opened to die. Scarlett and Lucas are both right. The Bible line is corrected on the next update *(17c, 2)*
@@ -229,14 +229,14 @@
 - [ ] Luna takes the bowl in front of him, then he guesses she took it → Cut the guess *(17c)*
 - [ ] Rule one covers magic **outside** the courtyard; he asks inside it → He asks anyway, and Scarlett says he need not have *(17c)*
 
-## Chapter 11
+## Chapter 11 (V9: Chapter 15)
 
 **What this chapter owes**
+- [ ] **Joined with V8's Chapter 10;** see there. (16)
 - [ ] The center's direction, twice. (S16)
 - [ ] **The *Building A* here is a different building,** in the ruins. Do not change it to Northcourt.
 - [ ] The evening demonstration: a pale yellow shield, then lift, light and repair. (14b)
 - [ ] The patrols cast nothing: Voidheart keeps her hired mages close. (2l)
-- [ ] Grows. (15, item 2)
 
 **Dialogue to write or change**
 - [ ] The spell-color line *(14b, spell colors (line 115))*
@@ -247,7 +247,7 @@
 - [ ] Scarlett whispers to Luna across two buildings → The shortwave Luna has carried for years (Ch15) *(17d)*
 - [ ] The coyote drops the pipe, then is pictured holding it → He shows the missing length with empty hands *(17d)*
 
-## Chapter 12
+## Chapter 12 (V9: Chapter 16)
 
 **What this chapter owes**
 - [ ] **Keep Kevin's one-handed heat-coax** under the kettle: it plants his magic. (7, item 2)
@@ -260,7 +260,7 @@
 
 **Keep:** The borrowed book carried past Marcus.
 
-## Chapter 13
+## Chapter 13 (V9: Chapter 17)
 
 **What this chapter owes**
 - [ ] **Rook is called a construct** at the naming, and is seen fading back into the collar that evening. (2d)
@@ -277,7 +277,7 @@
 - [ ] The files cover *"the years right before the Scorch"*, then *"five hundred years"*; Ch23 has a hundred and forty → A hundred and forty years *(17d)*
 - [ ] Lucas read the files long ago, then never opened them. Silas looks at the stack in the hotel before it has been carried there → Never opened; Lucas knows them from the register. The register is what Silas looks at *(17d)*
 
-## Chapter 14
+## Chapter 14 (V9: Chapter 18)
 
 **What this chapter owes**
 - [ ] Hana's lab is in the Arcane Theory basement; one clause can give it a light well. (S8)
@@ -296,7 +296,7 @@
 - [ ] A pane goes from a millimeter to a centimeter and is called *thinner* → The other way round *(17d)*
 - [ ] The *Key* window is blank with a sentence in it; Hana closes it, then Naomi reads it → One sentence, one word on top; Hana means to close it and does not *(17d)*
 
-## Chapter 15
+## Chapter 15 (V9: Chapter 19)
 
 **What this chapter owes**
 - [ ] The center's direction. (S16)
@@ -316,7 +316,7 @@
 - [ ] *"The four of us, letting you in"* → The three of us *(17d)*
 - [ ] The reserve is 63 before and after a part costs one point, and taking out food lowers it → 64 at the start of Ch15, so 63 after Lucas's part and 63, 61, 52 stand. Food lowers the count of stored bars *(17d)*
 
-## Chapter 16
+## Chapter 16 (V9: Chapter 20)
 
 **What this chapter owes**
 - [ ] Gino's, twice. (2h)
@@ -338,7 +338,7 @@
 - [ ] *Samuel* and *Theo* are not on the shop sign → An officer says *Samuel*; Silas remembers a sister calling *Theo* off his stool *(17d)*
 - [ ] Aiden is back *"from workshop"* on December 9; in Ch26 he has not been in for thirteen days → Ch26 is right. In Ch16 he had been due there and walked past it *(17e)*
 
-## Chapter 17
+## Chapter 17 (V9: Chapter 21)
 
 **What this chapter owes**
 - [ ] Leave the promise that *the storage opens*: he believes it, and he is wrong. (10, item 8)
@@ -365,7 +365,7 @@
 - [ ] *"How do you feel"*: Scarlett asked once before, on a roof → Luna was on the roof. Scarlett has never asked *(17d)*
 - [ ] *"Scarlett knows how"* to open the storage, though he has told nobody → He will show her; he half remembers the rule from a safety lesson. He is still wrong (Section 10, item 8) *(17d)*
 
-## Chapter 18
+## Chapter 18 (V9: Chapter 22)
 
 **What this chapter owes**
 - [ ] **Rebuild the suite scenes in the mezzanine layout.** The shut door, the lavender shelf and the mugs stay. (2k)
@@ -387,7 +387,7 @@
 
 **Keep:** The badly refilled lavender.
 
-## Chapter 19
+## Chapter 19 (V9: Chapter 23)
 
 **What this chapter owes**
 - [ ] *East-northeast* becomes *east-southeast*, three times. (S16)
@@ -411,7 +411,7 @@
 
 **Keep:** Theo sitting down to prove Lucas wrong.
 
-## Chapter 20
+## Chapter 20 (V9: Chapter 24)
 
 **What this chapter owes**
 - [ ] **Plant:** Aiden's grandmother's dark collar beside her photograph on his shelf. He looks at it every morning. (2d)
@@ -433,7 +433,7 @@
 
 **Keep:** The passenger count that leaves Samuel out of his own van.
 
-## Chapter 21
+## Chapter 21 (V9: Chapter 25)
 
 **What this chapter owes**
 - [ ] *East-northeast*, three times. (S16)
@@ -451,7 +451,7 @@
 - [ ] *"Salvage for five years"* → Four *(17e)*
 - [ ] Vance dates the leaf's spike to *"twenty minutes ago"* → Match it to the moment Silas touches the leaf *(17e)*
 
-## Chapter 22
+## Chapter 22 (V9: Chapter 26)
 
 **What this chapter owes**
 - [ ] The tiers step down *toward the water*, with no direction. (S13)
@@ -474,9 +474,10 @@
 - [ ] *"Three of my four conditions"* → Two won, a way round the third, and a fight in February *(17e)*
 - [ ] Ost at nine, Kevin after eleven and Aiden in the morning cannot all happen → Ost sends a message: noon, not nine *(17e)*
 
-## Chapter 23
+## Chapter 23 (V9: Chapter 27)
 
 **What this chapter owes**
+- [ ] **Shorten the map session;** Theo and the two addresses become the center of the chapter. (16)
 - [ ] *East and a little north*, twice. (S16)
 - [ ] **Keep** Rook coming out of storage into his palm. (2d)
 - [ ] Grows. (15, item 2)
@@ -498,9 +499,10 @@
 - [ ] Theo went upstairs *"without an answer"*; Silas gave him one → He got half an answer *(17e)*
 - [ ] *"Four different centuries of clerks"* in 140 years of files → Generations of clerks *(17e)*
 
-## Chapter 24
+## Chapter 24 (V9: Chapter 28)
 
 **What this chapter owes**
+- [ ] **Trim** the second trip to the Office and the repeated explanations. The opening of Silas's door stays whole. (16)
 - [ ] **Over 15,000 words:** does each scene earn its place? (15, item 2)
 - [ ] Hana's first sight of the suite is the big hall. The line about the building's standard rooms and the third door change. (2k)
 - [ ] The grandmother's collar wherever the photograph is seen. (2d)
@@ -543,7 +545,7 @@
 
 **Keep:** Ost: *you do not test a new instrument on the one site you cannot afford to break.*
 
-## Chapter 25
+## Chapter 25 (V9: Chapter 29)
 
 **What this chapter owes**
 - [ ] *A fox*, in his V9 colors. (17e, item 6)
@@ -552,7 +554,7 @@
 
 **Keep:** Both false alarms, and the dish-washing tune.
 
-## Chapter 26
+## Chapter 26 (V9: Chapter 30)
 
 **What this chapter owes**
 - [ ] **The rain memory opens it:** Aiden's body gets up for the walk where the rain caught them. (14e, item 5)
@@ -568,9 +570,10 @@
 
 **Keep:** Hollis's truthful entry that misses the point; Aiden refusing to try healing on Junie.
 
-## Chapter 27
+## Chapter 27 (V9: Chapter 31)
 
 **What this chapter owes**
+- [ ] Trim routines the reader has already seen, such as the cistern. (16)
 - [ ] **The fox surnames:** Theo asks for the rest of Silas's name. Samuel's saying; Latin and German; *"So we're both fox twice."* Before he asks what Theo remembers of his father. (2j)
 - [ ] **Keep word for word** the lines where Theo hears about Aiden. (2d)
 - [ ] Theo insists Lucas be in one photograph. (17b)
@@ -586,7 +589,7 @@
 
 **Keep:** The potato rounds, and that Silas never hears Marisa's side of them; Theo saving the burnt one. Luna: *I am telling you where I will be.*
 
-## Chapter 28
+## Chapter 28 (V9: Chapter 32)
 
 **What this chapter owes**
 - [ ] Kevin a Highland bull, twice. (2k)
@@ -603,9 +606,10 @@
 - [ ] Kevin thinks the mug is *"like a report,"* then Hana says it is a report → Hana says it first; Kevin's version is trimmed *(17f)*
 - [ ] the guards wear dark coats (Ch28, Ch43), then gray (Ch45) → Dark coats *(17f)*
 
-## Chapter 29
+## Chapter 29 (V9: Chapter 33)
 
 **What this chapter owes**
+- [ ] Trim routines the reader has already seen, such as the cistern. (16)
 - [ ] **Over 15,000 words:** does each scene earn its place? It is also the benchmark, so go gently. (15, item 2)
 - [ ] **The weapon:** through Rook, Silas sees them load something dark into the case and step back. (2d)
 - [ ] *Fox*, not *white fox*, and Luna's *white length of me* line. (2i)
@@ -626,7 +630,7 @@
 
 **Keep:** Theo's joke for Merrin; the survey tools.
 
-## Chapter 30
+## Chapter 30 (V9: Chapter 34)
 
 **What this chapter owes**
 - [ ] **The laundry cat goes** (13 lines). Find another reason nobody uses that corner. (11)
@@ -648,9 +652,10 @@
 
 **Keep:** The same tools as plain work gear, with nobody pointing it out.
 
-## Chapter 31
+## Chapter 31 (V9: Chapter 35)
 
 **What this chapter owes**
+- [ ] Trim routines the reader has already seen, such as the cistern. (16)
 - [ ] *White fur* in Pell's eyes. (2i)
 
 **Small slips**
@@ -658,7 +663,7 @@
 - [ ] Red past the charcoal means danger, yet the red is already past the line when Lucas draws it, and still is when he is relieved → He draws the line at the front edge of the red, and it stops there *(17f)*
 - [ ] Lucas sits by Pell all night, and also draws the map all night → He draws between the hourly checks, at the end of the same bench *(17f)*
 
-## Chapter 32
+## Chapter 32 (V9: Chapter 36)
 
 **What this chapter owes**
 - [ ] Landing Day break, not Christmas. (2e)
@@ -689,9 +694,10 @@
 - [ ] A ride through Thornfield after weeks of avoiding it for his file → One line: it goes down under Adelia's name, and passing is not stopping *(17f)*
 - [ ] Samuel is up at three *"tomorrow,"* on the one night nobody is → At three on Tuesday *(17f)*
 
-## Chapter 33
+## Chapter 33 (V9: Chapter 37)
 
 **What this chapter owes**
+- [ ] Trim routines the reader has already seen, such as the cistern. (16)
 - [ ] **The fig is alive,** grown up through the roof. (S21)
 - [ ] **The mark:** a small round hole in the paving with frost round it. (2d)
 - [ ] *They are alive, out past the edge of that city.* (14a, 1.18)
@@ -715,7 +721,7 @@
 - [ ] Silas sees both feet pointing east under the table, then says he never noticed → He feels it only in his chest, so Theo's *"You're facing it"* is the first anyone sees it *(17f)*
 - [ ] The cistern routine is described twice in the same order → Shorten the second; keep Luna taking the heavier carrier *(17f)*
 
-## Chapter 34
+## Chapter 34 (V9: Chapter 38)
 
 **What this chapter owes**
 - [ ] **Landing Day morning.** The goose, the clerk and the porter's joke stay. A lamp in the window. (2e)
@@ -735,7 +741,7 @@
 - [ ] Hana runs four strips on the old cam while Aiden is filing that same cam → Cut the four. The rest then add up to the nineteen on the page: eleven, two, two slow ones, three and one. *(The review counted seventeen and wanted two more)* *(17g)*
 - [ ] Several heartbeats are watched in a stretch that holds about one → One beat and one curve each time round, and the same beat again on the next pass *(17g)*
 
-## Chapter 35
+## Chapter 35 (V9: Chapter 39)
 
 **What this chapter owes**
 - [ ] **The warming is red-gold.** (14b)
@@ -755,7 +761,7 @@
 - [ ] Voidheart's glass is full to two fingers from the rim, then holds two fingers of water → Full *(17g)*
 - [ ] Silas says she mentioned *"two people"*; she never did → She says *we* before the chapter break *(17g)*
 
-## Chapter 36
+## Chapter 36 (V9: Chapter 40)
 
 **What this chapter owes**
 - [ ] The bank is shut and the day is two days after Landing Day. (2e)
@@ -778,7 +784,7 @@
 - [ ] Junie's nine words are eleven → *"Two almond and a plain. Mum came. She promised."* *(17g)*
 - [ ] Hana hangs up her coat, and the instrument was in it; later it comes out of a jacket → She puts the coat back on before they go *(17g)*
 
-## Chapter 37
+## Chapter 37 (V9: Chapter 41)
 
 **What this chapter owes**
 - [ ] **The last mages explained,** calm and polite; at least forty people. (2l)
@@ -801,7 +807,7 @@
 - [ ] A dozen collars are shown, and she says there are more; both then say *"a dozen people"* → *At least* a dozen. Goes with 2l *(17g)*
 - [ ] The cold blade is in his **right** hand; the frostbite is in his left → The blade is in his left hand *(17g)*
 
-## Chapter 38
+## Chapter 38 (V9: Chapter 42)
 
 **What this chapter owes**
 - [ ] One radio line: Scarlett says she is coming. (17a, 7)
@@ -825,7 +831,7 @@
 
 **Keep:** Aiden warming Theo's hands. *Nobody else in the world would mend a bridge to run away on.*
 
-## Chapter 39
+## Chapter 39 (V9: Chapter 43)
 
 **What this chapter owes**
 - [ ] Grows: under 8,000 words. (15, item 2)
@@ -840,7 +846,7 @@
 
 **Keep:** Kevin's message he never sends, and his begging for six o'clock. The little dress with the blue boats.
 
-## Chapter 40
+## Chapter 40 (V9: Chapter 44)
 
 **What this chapter owes**
 - [ ] **The shield is pale yellow** in all four places. The frost stays white. (14b)
@@ -863,7 +869,7 @@
 - [ ] Theo's hands are in Aiden's, then in his own pockets → He takes them back first *(17g)*
 - [ ] *"He did not tell us whose it was"*; he told Luna on the roof (Ch15) → He did not say so **that night** *(17g)*
 
-## Chapter 41
+## Chapter 41 (V9: Chapter 45)
 
 **What this chapter owes**
 - [ ] **Seven days unconscious,** not twenty-one. (2e)
@@ -888,9 +894,10 @@
 - [ ] Aiden remembers standing by the mangle while Hana ran; that was Kevin → He remembers her hand in his, and her foot slipping *(17g)*
 - [ ] *"Four letters"* for three weeks → Five *(17g)*
 
-## Chapter 42
+## Chapter 42 (V9: Chapter 46)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] Promised *about a week*, not ten days. (2e)
 - [ ] **The packing in the mezzanine suite;** Kevin's room is on the ground level. (2k)
 - [ ] The clerk is a **dormouse in fingerless gloves.** (14a, 1.4)
@@ -909,9 +916,10 @@
 - [ ] Hana says nobody has been in Silas's room since the third; she read it herself in December (Ch24) → Nobody but her *(17h)*
 - [ ] The docker's coat reaches Kevin's wrists and *"fits"*; it is a hand short (Ch39, Ch45) → Silas says it looks warm; Kevin says it does not fit *(17h)*
 
-## Chapter 43
+## Chapter 43 (V9: Chapter 47)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] **Ten days awake;** *near the end of term*. (2e, 14a 1.10)
 - [ ] **The top floor,** and he comes home to the big hall. The four doors and *third floor* go. (2k)
 - [ ] Kevin's empty place is at the **shared table.** (14a, 1.1)
@@ -932,9 +940,10 @@
 - [ ] *"Four dim letters"* → *"Your name"* *(17h)*
 - [ ] Speeches about how carefully somebody is about to speak → Trim, by the natural-speech rule *(17h)*
 
-## Chapter 44
+## Chapter 44 (V9: Chapter 48)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] The day after he comes home, four days before Christmas. (2e)
 - [ ] The suite in the new layout. (2k)
 
@@ -949,9 +958,10 @@
 - [ ] In the passage Aiden takes a hand that is holding a plate → Aiden takes the plate first *(17h)*
 - [ ] Theo's parents think he was in a basement, though the news said a tear → They think the tear dropped him in a basement *(17h)*
 
-## Chapter 45
+## Chapter 45 (V9: Chapter 50)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] **Mid-January, before winter term starts.** (2e)
 - [ ] The laundry boy is about eighteen. (14a, 1.3)
 - [ ] *About five weeks in Building C.* (14a, Log 3.1)
@@ -974,9 +984,10 @@
 
 **Keep:** The little dress gone from the line.
 
-## Chapter 46
+## Chapter 46 (V9: Chapter 51)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] Kevin stood outside the laundry *the Monday before last*. (14a, 1.8)
 - [ ] The *Since when* memory is in the tea alcove. (14a, 1.6)
 - [ ] *Six weeks* is right in V9. (14a, 1.7)
@@ -996,9 +1007,10 @@
 - [ ] She drank too fast at twenty past twelve; Aiden says about eight → Cut the hour *(17h)*
 - [ ] Speeches about how carefully somebody is about to speak → Trim, by the natural-speech rule *(17h)*
 
-## Chapter 47
+## Chapter 47 (V9: Chapter 52)
 
 **What this chapter owes**
+- [ ] A mug warmed, or a person shown to be better, stays only if something has changed since the last time. (16)
 - [ ] **Ost's rule:** time matches until somebody forces a door. The watch stays open. (2f)
 - [ ] *Nobody has seen him warm a cup since he woke.* (14a, 1.12)
 - [ ] Aiden cold in the chair on Saturday evening and Sunday. (14a, 1.14)
@@ -1029,7 +1041,7 @@
 - [ ] Naomi says the finding was written *"this morning"*; the letter is seven weeks old → *"Seven weeks ago"* *(17h)*
 - [ ] Speeches about how carefully somebody is about to speak → Trim, by the natural-speech rule *(17h)*
 
-## Chapter 48
+## Chapter 48 (V9: Chapter 53)
 
 **What this chapter owes**
 - [ ] **The sealing is the price of Naomi's desk;** Silas works it out from the digest. (15, item 3; 14e, item 2)
