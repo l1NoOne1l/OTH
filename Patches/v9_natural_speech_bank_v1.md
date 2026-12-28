@@ -1,6 +1,6 @@
 # V9 Bank: Natural Speech, Recaps and Names (v1)
 
-*Banked at the author's request after Chapter Thirty, for the V9 full-manuscript pass. Nothing here is applied. The rules that prevent these in new chapters are in `CLAUDE.md` and Bible Section VII-e.*
+*Banked at the author's request after Chapter Thirty, for the V9 full-manuscript pass; extended to the whole book on December 28, 2026 (Section 4). Nothing here is applied. The rules that prevent these in new chapters are in `CLAUDE.md` and Bible Section VII-e.*
 
 **Claude makes these changes in V9, dialogue included** (author, December 28, 2026; V9 Plan, Section 1). This file lists where to look; the suggested fixes are options, not replacements.
 
@@ -161,3 +161,146 @@ At the author's request these were fixed in `Beta Chapters/Chapter 30.md` before
 - **Bare replies:** two after long speeches.
 - **Recap:** Ost re-explaining the two harp lists.
 - **Names:** six new names, Hedley untagged, the cardigan collision.
+
+---
+
+## 4. The chapters the first pass did not cover: 1 to 14 and 31 to 48 (December 28, 2026)
+
+*Found with the same two searches and checked by hand. Line numbers are V8's. **These are places to look, not errors:** a bare reply between two people who are frightened, or saying goodbye, may be exactly right. Chapters not listed came up clean, the Epilogue included. The count for the other rules (contrast-corrections, pets) is in `Bible/V9_Replacement_Lists.md`.*
+
+### Chapter 1
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 98 | announces | …"First of all," I said, and my voice came out level and flat and entire… | Silas being icy, which suits him; probably stays |
+
+### Chapter 4
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 52 | announces | …"I understand. And I want to be transparent with you — the storage increase can proceed i… | Elara would say this; keep it once as her professional habit |
+
+### Chapter 8
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 197 | bare reply | "Okay." (after a 65-word speech) | read it aloud in place |
+
+### Chapter 9
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 105 | bare reply | "I know." (after a 38-word speech) | read it aloud in place |
+| 131 | bare reply | "I know." (after a 127-word speech) | read it aloud in place |
+| 164 | bare reply | "Okay." (after a 38-word speech) | read it aloud in place |
+
+### Chapter 10
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 16 | bare reply | "Okay." (after a 70-word speech) | read it aloud in place |
+| 90 | bare reply | "Yeah." (after a 50-word speech) | read it aloud in place |
+
+### Chapter 11
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 14 | bare reply | "Yeah." (after a 55-word speech) | read it aloud in place |
+| 64 | bare reply | "Okay." (after a 37-word speech) | read it aloud in place |
+| 125 | bare reply | "Okay." (after a 57-word speech) | read it aloud in place |
+
+### Chapter 12
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 185 | bare reply | "Okay." (after a 50-word speech) | read it aloud in place |
+
+### Chapter 13
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 30 | bare reply | "Okay." (after a 33-word speech) | read it aloud in place |
+| 31 | announces | …different one, and I want to be clear about how different." She did not sit. She leaned a… | start at the real conversation |
+| 37 | announces | …at me straight on. "I want to be honest about the second one, because it is the one I am l… | say what option two is |
+| 47 | announces | …carlett said. "Then here is the plan, and the plan starts with an inventory, because I hav… | ask for the inventory |
+| 52 | announces | …"Four things." I held up my hand. "You've seen the first one. Rook — th… | show the first one; let them count |
+
+### Chapter 14
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 101 | bare reply | "Okay." (after a 38-word speech) | read it aloud in place |
+| 195 | announces | …a long time. I am — I need you to know that I am not going anywhere. I am not going to sto… | mild; she is breaking down, so it may stay |
+
+### Chapter 32
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 98 | announces | …old me on Thursday. I said it should be sooner, and she said she would tell them when she… | mild; reported speech |
+| 234 | announces | …nd were never told. I'm going to tell them what I've told you." She turned the cup on the… | deliberate, a decision; probably stays |
+| 277 | announces | …"So I'm going to tell her," Naomi said. "Tuesday. What I told the Vulpes t… | deliberate, a decision; probably stays |
+
+### Chapter 33
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 39 | announces | …tonight," I said. "There's something I need to tell you, and I want to tell you there fir… | ask him up to the roof and leave the reason out |
+
+### Chapter 34
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 53 | announces | …"Two reasons." I heard the numbering start and let it. "One: my collar… | give the reasons |
+
+### Chapter 35
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 36 | bare reply | "Yes." (after a 77-word speech) | read it aloud in place |
+| 271 | announces | …Silas," she said. "I'm going to tell you the truth, which is a thing I almost never get t… | her line has a point; keep the second half |
+
+### Chapter 36
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 212 | bare reply | "I know." (after a 81-word speech) | read it aloud in place |
+
+### Chapter 37
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 11 | announces | …did to the collar. To tell you that, I have to tell you what Ascension is, because what t… | start with what Ascension is |
+| 28 | announces | …"Because I'm going to ask you to believe me about something," she said, "and a… | she is persuading him; keep if it is the only one |
+
+### Chapter 38
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 31 | announces | …"Then I will tell you," she said, and went to the doorway.… | let her walk to the doorway and begin |
+| 198 | bare reply | "Yes." (after a 78-word speech) | read it aloud in place |
+
+### Chapter 40
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 193 | bare reply | "I know." (after a 41-word speech) | read it aloud in place |
+
+### Chapter 48
+
+| Line | Problem | Text | Suggestion |
+|---|---|---|---|
+| 149 | bare reply | "I know." (after a 55-word speech) | read it aloud in place |
+| 187 | bare reply | "I know." (after a 64-word speech) | read it aloud in place |
+
+### Recaps in the same chapters
+
+| Chapter | Line | What is re-explained | Suggested fix |
+|---|---|---|---|
+| 4 | 3 to 9 | The Network's message, which the reader has just read | One clause, then the walk to the meeting |
+| 5 | 4 to 7 | The meeting in Chapter Four | Open on the evacuation |
+| 6, 7 | openings | Weeks of summary | The full scenes the plan asks for replace them (Plan, Sections 6 and 15) |
+| 11 | 5 | The room and who is in it | Open on the first new thing that happens |
+| 12 | 4 to 8 | The night before | One line, then the first new thing that happens |
+| 14 | opening | The two days since the tear | One line, then the first new thing that happens |
+
+Chapters 31 to 34 all open on new action and need nothing.
