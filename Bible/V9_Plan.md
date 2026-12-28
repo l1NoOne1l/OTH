@@ -660,11 +660,22 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 10 | The white-light line in the magic talk: shields are pale yellow | 14b, spell colors (line 31) |
 | 8 | Scarlett on mages: a few kept their magic, and she has never met one | 2l |
 | 37 | Voidheart: the last mages work for her or are dead; both *"a dozen people"* lines; *"a few months"* | 2l |
-| 34 | *"Happy Christmas"* becomes *"Happy Landing Day"* (three times), and *"It's still Christmas"* | 14e, item 1 |
+| 34 | *"Happy Christmas"* becomes *"Happy Landing Day"* (three times), and *"It's still Christmas"*; the toast, *"We made it"* | 14e, item 1 |
 | 46 | Hana tells Silas what the slug did | 14e, item 3 |
 | 11 | The spell-color line | 14b, spell colors (line 115) |
 | 19 | *East-southeast* where the direction is spoken | S16 (line 165) |
 | 20 | Naomi: *"like yesterday's,"* not *"like Friday's"* | Calendar patch |
+| 14 | Aiden asks whether her instrument is wrong | 17d, 3 |
+| 15 | Luna asked to run the first half without Rook, and Scarlett agreed a check-in time | 17d, 4 |
+| 15 | *"The three of us, letting you in"* | 17d, fix list |
+| 16 | Aiden asks why Hana did not take Kevin | 17d, 5 |
+| 16 | Naomi: the file has been open since October; the flag is set | 17d, fix list |
+| 17 | Theo's own collar was upstairs by his bed | 17d, 6 |
+| 17 | *"Four hundred and ninety-eight,"* *"about six years ago,"* the guitar with a bird in it, the fourth day, last night's roof | 17d, fix list |
+| 17 | Scarlett: they have seen the gold, and do not know it works | 17d, fix list |
+| 18 | Marcus: *"since first year"*; Kevin: *"this afternoon,"* and a shorter version of Hana's reasons | 17d, fix list |
+| 19 | Lucas and Silas carry the files home | 17d, 7 |
+| 24 | The flag has run *"since the first week"* | 17d, fix list |
 | 27 | Samuel's saying about *Vulpes*, and Theo's *"So we're both fox twice"* | 2j |
 | 36 | Hana: cut *"Silas went five hundred years. So did the boy."* | 14b, home-side knowledge |
 | 37 | Voidheart: she can hold a tear still for a few breaths, never open one | 2d |
@@ -687,7 +698,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 **The five that needed the author's choice: all RULED December 28, 2026.**
 
-1. **Landing Day (Ch34):** people say *"Happy Landing Day."* The custom is **a lamp in the window**, for the first ships. It mirrors the hotel, which has to hide its light; nobody points that out. *(Claude has offered one extra, a toast at the goose lunch; waiting.)*
+1. **Landing Day (Ch34):** people say *"Happy Landing Day."* The custom is **a lamp in the window**, for the first ships. It mirrors the hotel, which has to hide its light; nobody points that out. **The toast (ruled December 28, 2026):** at the goose lunch everyone says *"We made it,"* once, the words the first colonists said on landing. Silas has not made it, so Aiden or Hana cannot quite say it back. Nobody explains why.
 2. **The sealing and Naomi's desk (Ch48):** Silas works it out at the counter from the morning digest: one item says Naomi keeps her post, another that sealing began six days later (panel Tue Feb 13, work Mon Feb 19, digest Wed Feb 21). When Theo flies Rook over Fell Street they see her watching the work, and nobody says it aloud. It becomes one more reason he does not ask her for another opening; *"for one"* stays (Section 15, F1).
 3. **The slug (Ch46):** Hana tells Silas during his half-hour visit after her surgery. Her eyes are bandaged, so she tells him without seeing his face. It is why he keeps away from his Void until Ch48.
 4. **The gelato shop:** Silas finds it in a **new chapter between the Exhibition and the tear** (Oct 24 to Nov 4). He asks Aiden and Hana to **keep Landing Day free** and will not say why. Ch34 falls on that day, with both of them at the bench. They know he had a plan; only the reader knows what it was. This is also the early mention of the holiday that 2e asks for.
@@ -757,7 +768,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and **waiting for the author** (17d). Files `03` to `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and **waiting for the author** (17e). Files `04` to `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -834,9 +845,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ### 17d. Chapters 11 to 19 (`02-Ch11-19.md`), checked December 28, 2026
 
-**Needs the author's choice (all waiting):**
+**Needed the author's choice: all eight RULED December 28, 2026 ("go with your picks for all of them").**
 
-| # | The claim | Checked | Claude's pick |
+| # | The claim | Checked | Ruled |
 |---|---|---|---|
 | 1 | Silas remembers a crack he never saw (Ch7, Ch17, Ch19) | **True.** In Ch7 he is on the bench, unable to move, and only *hears* the ceiling go. In Ch17 he *"stood under that ceiling and looked up at it for about a second and a half,"* with both arms over his head. He and Theo compare the two cracks, so the reader needs to have seen his | He looks up in Ch7 and sees it. His hands reach for the tear by themselves (already in Ch7), which is what he tells Theo in Ch17 instead of the arms over his head. The review's version is a reflection in the glass wall |
 | 2 | The greenhouse never shows the same result twice in a row (Ch14) | **True.** 61 passes with no repeat is about 1 in 650,000 if each pass is a free pick from five, and Hana compares it to a card that goes back in the deck | Make it her discovery: the room has to let go of one version before it shows another. The *Key* then has to stop it letting go, and Ch30 is the first time anyone does |
@@ -847,7 +858,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 7 | Scene idea: Lucas and Silas carry the files home (Ch19) | Fits. Ch19 only mentions Lucas losing *"the argument to the door"* with the rebar in one hand, and is under 8,000 words, so it may grow | Yes, short, inside Ch19. It sets up the strap |
 | 8 | Five people, four plates (Ch19, twice) | **True** | Silas's plate goes cold while he stands at the east window. Theo puts a second plate over it, as Luna did for Silas in Ch13 |
 
-**True and small (fix list, waiting for one approval):**
+**True and small (fix list, all approved December 28, 2026):**
 
 | Ch | Slip | Fix |
 |---|---|---|
@@ -893,3 +904,67 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 - **The fifth version's date in Ch14** is right; the slip is in Ch9.
 
 **Kept from its praise:** the borrowed book carried past Marcus (Ch12), the badly refilled lavender (Ch18), Luna and Hana choosing opposite ways to handle Aiden's and Silas's feelings, and Theo sitting down to prove Lucas wrong (Ch19).
+
+### 17e. Chapters 20 to 26 (`03-Ch20-26.md`), checked December 28, 2026
+
+**Needs the author's choice (all waiting):**
+
+| # | The claim | Checked | Claude's pick |
+|---|---|---|---|
+| 1 | The watch proves too much (Ch22, Ch24, Ch47) | **True.** A pawnbroker's entry shows where the watch was in 2771. It does not show where or when it came back. 17a item 5 already covers the **time**; the **place** (four kilometers, three districts west) has the same hole, and Ch24 and Ch47 both build on it | Extend the same doubt to the place, in the same early Ch24 exchange: Ost asks Hana how far her own collar has traveled that day. *"At most thirty-seven years,"* and possibly back in the bakery itself. The review's other idea, a found-property report from Wick Street, would settle it, and the watch is meant to stay a mystery (2f) |
+| 2 | How the world erases an object (Ch20, Ch22, Ch24) | **True, two clashes.** Naomi says there is a gap in the registry (Ch20); Ost shows there is none (Ch22). Then Ost finds a one-unit slip for ordinary objects (Ch22) and later says ordinary objects close perfectly (Ch24) | One rule: **every object leaves one small slip.** For a common thing it looks like a clerk's mistake. For a rare thing six separate books disagree about the same unit, and that can be searched for. Ch20: Naomi says the numbers run on with no gap, and there should be one |
+| 3 | The guards in the empty lobby (Ch24) | **True.** Kevin only knows they were gone by nine or half past, so Hana cannot say *"under two hours"* or that it has happened six times. **Found in this check:** nothing after Ch24 ever answers it, and the Bible states it as fact | Kevin passed Emery on his way out to the library, about half past six. Hana writes it down as a suspicion. **The answer comes near the end, from Naomi:** a detail is tied to the collar, and when the collar goes silent the duty cancels itself. Nobody decided anything. It echoes Aiden, minutes earlier in the same scene and about the address: *"It'd be easier if it was a rule."* This one was a rule, and it is no easier. Exact chapter settled with file `06` |
+| 4 | Naomi explains the address rule twice (Ch22, Ch24) | **True.** She tells Hana it protects Aiden from himself, and the next day both say she never explained it | Keep both, as two halves. Thursday: what he would do. Friday: what a kind interviewer could get out of him while he sits at home. Hana had only seen the first half |
+| 5 | Silas gives the leaf away (Ch21) | **True.** He decides to hide it, then asks Vance *"And the leaf?"* Nothing later depends on Vance having heard it | He asks what their instruments picked up, and never says *leaf*. Afterward he directs and **Lucas's hands** lay the stones back, since he has just collapsed and could not lift them alone before |
+| 6 | Who is the *"white fox"*? (Ch23, Ch25) | **Half true, and the review has the wrong answer.** It reads the white fox as Luna's old description and warns the redesign would erase her clue. **Luna is a hyena.** But Ch23 is muddled: the question fits Silas, while Luna says they did not ask about him and calls it her own four-year-old list. Ch25, Ch29 and Ch35 all treat the fox as Silas | The Order asks after **three** people: a fox (Silas, in his V9 colors), a boy, and a hyena with a scar, from a list four years out of date with the scar on the wrong side. *"They didn't ask about you"* goes. Luna's depot clue survives, and Theo's *"you're more famous than me"* works as written. 2i is right as it stands |
+| 7 | Scene idea: Theo and the wrong address, while Luna is late (Ch23) | **Fits, and it repairs a real gap.** Luna is due at two and arrives at twenty to four, and nobody reacts until she is through the door. Ch23 is under 8,000 words, so it may grow | Yes, one scene. Theo insists two addresses are the same place under two names, from what he remembers walking downhill, and he is right. All through it Scarlett watches the clock: she sends Rook to the last turn she can see, forbids a search, and goes on marking crosses |
+| 8 | Scene idea: Kevin asks for his lab time (Ch24) | **Fits.** Hana told him *"any time after eleven"* and then was across the city. Ch24 is about 16,800 words, over the soft ceiling | Yes, a short call. He chooses the suite, so walking past Silas's door is his decision. **Paid for by trimming** the second commute, which repeats Ch22's shuttle, lobby and lift |
+| 9 | The ruins are far too old (Ch21) | **True, about a dozen places.** Ivy, dust, bark and rubble get four or five hundred years. The Scorch was six years ago and the Tree has been dead about three | Six years, looking like four hundred: the heat did it in one day, and ivy bred to climb towers did the rest once nobody cut it. The five centuries stay only for the bench memory. The leaf then has lived beside five hundred years of life and about three years alone |
+
+**True and small (fix list, waiting for one approval):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 20, 22 | Theo vanished on Saturday; Ost got the request on *"Friday"* | Saturday |
+| 20 | Sunday is called *"the second day after"* | The day after. *"Two days of not baking"* is right |
+| 20 | The review opened *"Saturday morning"* for something Naomi did on Saturday afternoon | Saturday night |
+| 20 | The glass flies out to the street and Theo is dragged toward the same window | One clause: the tear hung just inside the pane, so it pushed the glass out and pulled him in |
+| 20 | A **watch** in 2791 | The wall clock |
+| 20 | *"Yesterday afternoon"* and later times | Recheck with the weekday calendar |
+| 21 | *"Salvage for five years"* | Four |
+| 21 | Vance dates the leaf's spike to *"twenty minutes ago"* | Match it to the moment Silas touches the leaf |
+| 22 | Naomi was in the basement on *"Tuesday"* | Saturday. (Her pin *"from Tuesday"* is right) |
+| 22 | A note from 2787 by a man *"dead eighty years"* | Dead ten years |
+| 22 | Twenty-six cases, but forty-one events on the map | The young man brings the older box as well, which is also where Ada Fenn comes from |
+| 22, 24 | **Found in this check:** Samuel's collar, six old cases, Ada's watch and Silas's collar are all *"seven for seven"* | Eight for Ada, nine for Silas, and *"the ninth instance"* |
+| 22, 24 | **Found in this check:** the records go back to **1652**, yet Ost says 157 years. 2809 less 157 is 2652, and Naomi says the registry has run about a hundred and sixty years | **2652** everywhere. Hana's imagined gardener *"in 2650"* moves to 2655. *(The review would have changed 157 to 1,157)* |
+| 22 | *"Three of my four conditions"* | Two won, a way round the third, and a fight in February |
+| 22, 24 | Ost at nine, Kevin after eleven and Aiden in the morning cannot all happen | Ost sends a message: noon, not nine |
+| 23 | Vance *"took a step back"* | Two of his enforcers did |
+| 23 | *"A dead leaf under my palm"* | The leaf is alive |
+| 23 | The loan was *"the thirteenth"* | The twelfth; the day before is the eleventh |
+| 23 | Lucas has not taken the rebar off since they got home; he did (Ch21) | He put it back on |
+| 23 | Theo went upstairs *"without an answer"*; Silas gave him one | He got half an answer |
+| 23 | *"Four different centuries of clerks"* in 140 years of files | Generations of clerks |
+| 24 | Tests ran *"Thursday night and again yesterday"*, said on Friday | Thursday night, and twice this morning |
+| 24 | *"Withheld"* has eight letters; Hedley wants six, then nine | *"Eight. I've got six squares."* |
+| 24 | Two events *"a hundred and seventy-five years apart"* (also Ch32) | Seventy-five |
+| 24 | *"Careful for six weeks"*, twelve days after the tear | Twelve days |
+| 24 | **417** collars *"in forty years"* against a return for one year | The return prints the running total up to 2805 |
+| 24 | **Found in this check:** Aiden told Kevin *"at lunchtime"*; it was half past six in the morning (Ch12) | Half past six |
+| 24, 26 | Thornfield is ranked second by count | It is on the list because it is fresh and witnessed (17a, item 5) |
+| 16, 26 | Aiden is back *"from workshop"* on December 9; in Ch26 he has not been in for thirteen days | Ch26 is right. In Ch16 he had been due there and walked past it |
+| 26 | Naomi's note is the first thing anyone has said to him directly; she spoke to him in Ch20 | The first thing anyone has **written** to him |
+| 26 | The bakers eat out on Sunday because nobody is up at three on Monday, then leave because the ovens start at three on Monday | They leave because bakers cannot stay awake past ten, even on the night they are allowed to |
+
+**Already settled:** the lease dates (14b), *"like Friday's"* (calendar patch), Thornfield's place on the shortlist and Ost's early doubt (17a, item 5).
+
+**Wrong or not needed:**
+- **The white fox is Luna's clue.** She is a hyena (item 6).
+- **A hundred and fifty-seven years should be 1,157.** The start year is the typo.
+- **The Tree has been dead about five years.** About three (17c).
+- **Naomi's basement visit and her pin are both misdated.** Only the visit is.
+
+**Kept from its praise:** the passenger count that leaves Samuel out of his own van; Hollis's truthful entry that misses the point; Aiden refusing to try healing on Junie; Ost's *"you do not test a new instrument on the one site you cannot afford to break"*; both false alarms in Ch25 and the dish-washing tune.
+
+**For the next Bible update** (only when asked): the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
