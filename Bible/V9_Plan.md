@@ -783,7 +783,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 *The review lives in `ChatGPT/`. **All of 17a and 17b were ruled on December 28, 2026.** Every claim is checked against the chapters, the Bible and the V9 rulings before it is filed here. Marks: **true**, **already settled**, **wrong or out of date**. "Waiting" means the author has not ruled. A suggestion here is not a ruling.*
 
-**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). Files `04` to `06` are still to be checked, one batch at a time.
+**Progress:** the README is checked and ruled (17a, 17b). `01-Opening.md` (Chapters 1 to 10) is checked and ruled (17c). `02-Ch11-19.md` is checked and ruled (17d). `03-Ch20-26.md` is checked and ruled (17e). `04-Ch27-33.md` is checked and **waiting for the author** (17f). Files `05` and `06` are still to be checked, one batch at a time.
 
 ### 17a. The big story questions
 
@@ -983,3 +983,62 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 **Kept from its praise:** the passenger count that leaves Samuel out of his own van; Hollis's truthful entry that misses the point; Aiden refusing to try healing on Junie; Ost's *"you do not test a new instrument on the one site you cannot afford to break"*; both false alarms in Ch25 and the dish-washing tune.
 
 **For the next Bible update** (only when asked): the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
+
+### 17f. Chapters 27 to 33 (`04-Ch27-33.md`), checked December 28, 2026
+
+**Needs the author's choice (all waiting):**
+
+| # | The claim | Checked | Claude's pick |
+|---|---|---|---|
+| 1 | Silas betrays a roof secret that was never told on the roof (Ch29, Ch31, Ch33) | **True.** Scarlett gives him the count (*"about six"* days of food) downstairs, with Theo in the room. On the roof she only says how much she wants to know what Voidheart is doing with the time. The argument, her hurt and their whole reconciliation say the count came off the roof | Move the count to the roof, after Merrin's trade, so the beans and flour are already in it. The beans joke stays downstairs |
+| 2 | Aiden forgets what he remembered (Ch26, Ch32) | **True.** In Ch26 he gives the family the ankles round the stool and the blue book with the ship. A week later he cannot remember a stool and has only one glance. Marisa agrees he has none | He has pictures and **no sound**. He could draw the book, and never heard Theo say a word. Marisa offers him one with a voice in it |
+| 3 | Hana ranks the doors by counting, although the Office owns instruments (Ch24, Ch30) | **True, and it goes back further.** She says there is *"no other measure."* Naomi told her about thirty years of instruments in Ch16, and about *"my instruments"* in Ch22 | One line in Ch24: the needles have not been opened since their maker died in 2801, and no two of them agree, so counting is the honest measure. In Ch30 the old needle is right, and she has to admit it |
+| 4 | Lucas's best objection is never answered (Ch29, Ch33) | **Half true.** Scarlett does set conditions in Ch35 (Rook overhead, the radio every quarter of an hour, back by dark). Nobody answers the point that Silas makes thin places worse and would be walking up to the thing that measures it | One line in Ch33: nowhere near the four places on the wall, and if he feels the ground lean he turns round. Luna still refuses to agree |
+| 5 | Silas hides the pin, and Luna speaks for him (Ch33) | **True, both small.** He remembers the lesson as being about *his* things, when what he misused was **Scarlett's**. Luna then says a private thing before he agrees, which looks like the mistake he made with Theo | He keeps quiet because he knows he would use the pin to win. He looks at Luna first, and she takes that as a yes |
+| 6 | Aiden stops being hurt too quickly (Ch32) | **Half true.** The sting goes *"like a match,"* but he does ask Kevin why he said nothing on Monday | Make that question a little unfair. He hears himself when Kevin asks to keep Marisa's story, and backs off. Marcus leaving the room stays |
+| 7 | The harp proof has a hole (Ch28, Ch30, Ch34) | **True, small.** The programme shows she played that harp in October. It does not show the harp was still hers in January; she could have sold it | Ost adds one more slip of paper: the **music shop** under her flat (already canon, Ch34) tuned that harp upstairs the week before her rent stopped. *Nobody noticed her* stays true |
+| 8 | Ten people pass the hotel, twelve are in the garden (Ch29) | **True, and never remarked on** | Lucas wonders whether two were already there before the light. Nobody answers. It fits Voidheart's grid (Ch37) |
+
+**True and small (fix list, waiting for one approval):**
+
+| Ch | Slip | Fix |
+|---|---|---|
+| 27 | Theo fries three rounds and Silas two; the broken *"third"* is suddenly Silas's, and the plate then holds one too many | The broken one is Silas's first; one more round goes in |
+| 27 | *"No bedroll on his floor"*; later it is on the floor, rolled and tied | No bedroll laid out |
+| 28 | Kevin fears Marcus would taste it *"in the morning,"* but Marcus empties the pot every evening | Marcus would see the skin when he tips it out |
+| 28 | Kevin leaves at about five for a twenty-five-minute walk and arrives at twenty to seven | He leaves at a quarter past six |
+| 28 | **Found in this check:** the guards were pulled *"inside two hours"* | Follows 17e, item 3: gone by nine |
+| 28 | Kevin thinks the mug is *"like a report,"* then Hana says it is a report | Hana says it first; Kevin's version is trimmed |
+| 28, 43, 45 | **Found in this check:** the guards wear dark coats (Ch28, Ch43), then gray (Ch45) | Dark coats |
+| 29 | *"She got there forty minutes after"*; forty minutes is when they passed the hotel, over a mile short | She was past this door in forty minutes |
+| 29 | Theo has *"never once"* brought the collar downstairs; he carried it down in the alarm that night | Never once by choice |
+| 29, 31 | They argue at dawn after a quarter of an hour of watching; the scream comes, and it is afternoon | They watch all morning, and the argument starts after midday |
+| 30 | *"Three times this morning"*; Naomi had already heard the name at seven, when Marguerite called her | Three times in this room |
+| 30 | Two doors *"thirty years apart,"* but the last one at Fell Street came before Delia, about fifty, was born | More than fifty years |
+| 30 | *"An hour ago"* for something said near five; it is past eight | Earlier |
+| 31 | Red past the charcoal means danger, yet the red is already past the line when Lucas draws it, and still is when he is relieved | He draws the line at the front edge of the red, and it stops there |
+| 31, 33 | Lucas sits by Pell all night, and also draws the map all night | He draws between the hourly checks, at the end of the same bench |
+| 32 | The van reads three aboard and misses Marisa because **Samuel** has no collar; Samuel is not in it, and Marisa has her own | Two on the lease, one guest. That is Marisa, Junie and Aiden |
+| 32 | Junie has *"the only one of the four"* collars that works on the van; Ch26 has three | Hers is one of three |
+| 32 | Clara gets out of the driver's side after sitting in a passenger seat | The far door |
+| 32 | This is the first Saturday delivery, yet Aiden remembers *"the first Saturday"* and a fortnight of them | It is the first. His habits come from the shop |
+| 32 | A *"fortnight"* since Hana said *not the bakery* | Eight days |
+| 32 | Junie's first message is counted as seven words; it is nine | Nine. All three are nine |
+| 32 | Aiden knows Kevin drank milky coffee alone with Marcus | Marcus told him |
+| 32 | Aiden credits Kevin with the worn rung; Kevin never mentions it | Kevin mentions it |
+| 32 | A ride through Thornfield after weeks of avoiding it for his file | One line: it goes down under Adelia's name, and passing is not stopping |
+| 32 | Samuel is up at three *"tomorrow,"* on the one night nobody is | At three on Tuesday |
+| 33 | *"It has not rained here once since I came"*; it rained on Theo at Ferrow Halt | Not once on this roof |
+| 33 | Luna is asleep on the bench as Silas climbs to the roof, and is then at the top oiling the hinges | The stair wakes her |
+| 33 | Luna says Lucas's voice is back before he has spoken | He grunts or swears first |
+| 33 | Silas sees both feet pointing east under the table, then says he never noticed | He feels it only in his chest, so Theo's *"You're facing it"* is the first anyone sees it |
+| 27, 33 | The cistern routine is described twice in the same order | Shorten the second; keep Luna taking the heavier carrier |
+
+**Already settled:** the seventy-five years (17e); the laundry cat and Marguerite's cat (Section 11); the bakers' Sunday (17e).
+
+**Wrong or not needed:**
+- **Scarlett sends Silas with no conditions.** She sets three in Ch35.
+- **Hana should be surprised by the kit.** She has known about the instruments since Ch16 (item 3).
+- **A pupil who tried to report Miss Brooke.** It would undo *"Nobody noticed her. Somebody noticed a harp,"* which the mug scene is built on.
+
+**Kept from its praise:** the potato rounds, and that **Silas never hears Marisa's side of them**; Theo saving the burnt one; his joke for Merrin; Luna's *"I am telling you where I will be"*; the survey tools of Ch29 turning up as plain work gear in Ch30, with nobody pointing it out.
