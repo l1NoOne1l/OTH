@@ -36,6 +36,7 @@ OTH/
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
 │   ├── V9_Change_List.md # Per chapter: every change V9 owes it; open before rewriting
+│   ├── V9_Character_Sheet.md # Who each home character is; read before writing any V9 chapter
 │   ├── V9_Calendar.md    # V9 weekday calendar and every date that changes
 │   ├── V9_Replacement_Lists.md # Old names, looks and colors by line, and what to leave
 │   ├── Continuity_Log.md  # Every slip the nightly continuity checks caught, with status

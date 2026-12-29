@@ -60,6 +60,8 @@
 
 **What this chapter owes**
 - [ ] **Heading:** `# Chapter One — Face Down`. (14c)
+- [ ] **Author's picks (December 29, 2026):** the lonely morning trimmed to about 1,900 words, collar moments whole; a silly french toast argument with Aiden, settled by Hana; Kevin's speech keeps its argument and loses only the banned pattern; his sister's photos are from her **tenth birthday, the day she got her Director**; the leaf memory stays in place at about 550 words; one line about the blue collar they took; **the pixies are cut.**
+- [ ] **People match `Bible/V9_Character_Sheet.md`** from their first line.
 - [ ] **Silas's new design,** and nothing about the glow in the mirror scene, which comes before the gold-collar reveal. (2i)
 - [ ] **The Vossworth paragraph** after Ebon says the name: a rich ancestor who chose it, a fortune lost, nobody agrees how, strangers hear old money. (2i)
 - [ ] Aiden's butler voice lands on Silas **very slightly.** (2i)
