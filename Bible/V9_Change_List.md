@@ -47,10 +47,14 @@
 ## The Prologue
 
 **What this chapter owes**
-- [ ] **Compress it** into a short in-world Network document. Approved, not yet drafted. (2c)
-- [ ] The Academy sits on the **north side, on the high ground above the river** (line 12 area). (S12)
-- [ ] *Authorized keycards* become authorized Director tags. (S9)
-- [ ] Decide with *View Into the Future* which one is the real opening of the book. (2c, 6)
+- [x] **Compress it** into a short in-world Network document: the Director's welcome guide. (2c)
+- [x] The Academy sits on the **north side, on the high ground above the river**. (S12)
+- [x] *Authorized keycards* become authorized Director tags. (S9)
+- [x] Decide which one opens the book: **the Prologue**, then *View Into the Future*. (2c)
+
+**What the old Prologue explained that now needs another home**
+- [ ] *(Suggested, for the author to approve)* **V9 Chapter 3:** the greenhouse talk says plainly that too much magic wears reality thin until it tears. Silas or Hana remembers the welcome guide's *tired air*, and sees what it left out. (2c)
+- [ ] *(Suggested)* **V9 Chapter 1, Ebon's lecture:** the levels of magic, and the Near-Impossible names on the Arcane Theory wall. (2c)
 
 ## Chapter 1 (V9: Chapter 1)
 

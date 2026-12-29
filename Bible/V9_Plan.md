@@ -85,7 +85,11 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 ### 2c. The Prologue, compressed
 
-**Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document. The V8 notes add the reason: **the book currently opens three times** (*View Into the Future*, the Prologue, Chapter One), and each one resets momentum. Decide which is the unquestioned opening; the notes lean toward Silas and the collar, with the lore learned through the world around him. See also Section 9 for the *View Into the Future* rewrite.
+**RULED (author, December 29, 2026).** The Prologue is **the welcome guide that opens the first time anybody puts on a Director:** cheerful, evasive, about 1,000 words or less. It says *our ancestors* and never mentions humans. It must explain **the cars, the Season of Choosing, and that overusing magic is what wears the air thin;** V8's Prologue was the only place in the book that gave that cause. The guide calls it tired air and never says that it tears. It ends on the priority line and its real person, which pays off in V9's Chapters 2 and 5.
+
+**The book opens in this order:** the Prologue, then the renamed *View Into the Future*, then Chapter One.
+
+*Earlier note:* **Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document. The V8 notes add the reason: **the book currently opens three times** (*View Into the Future*, the Prologue, Chapter One), and each one resets momentum. Decide which is the unquestioned opening; the notes lean toward Silas and the collar, with the lore learned through the world around him. See also Section 9 for the *View Into the Future* rewrite.
 
 ### 2d. The plants for the climax (see Section 9)
 
@@ -872,7 +876,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 | Doc | Chapters | About |
 |---|---|---|
-| Part One | *View Into the Future*, the Prologue, 1 to 12 (ends with the tear) | 660,000 |
+| Part One | The Prologue, *View Into the Future*, 1 to 12 (ends with the tear) | 660,000 |
 | Part Two | 13 to 27 (ends with the Barren map) | 780,000 |
 | Part Three | 28 to 40 (ends as Aiden and Hana cross) | 790,000 |
 | Part Four | 41 to 53, the Epilogue | 790,000 |
