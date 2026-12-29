@@ -18,7 +18,8 @@ motifs. This file summarizes the *rules*. Where this file and the Bible disagree
 on canon, the Bible wins. At the start of every session read the Bible's
 **Quick Start** section (where the story stands, what comes next, standing
 author requests), its chapter map (Section 0) and **the runway to *The Center
-Holds* (Section 0-b)**, the author's plan for the coming chapters. Before
+Holds* (Section 0-b)**, the author's plan for the coming chapters. **For V9 work, read
+Section 0-c first: it is the V9 canon and wins over older entries.** Before
 brainstorming a chapter, follow the steps in `Bible/Thinking_Phase.md`, and open
 every brainstorm with: *"Based on the runway table in the Bible (Section 0-b),
 Chapter NN is up next, which tackles [its job]."*
@@ -29,15 +30,19 @@ Chapter NN is up next, which tackles [its job]."*
 OTH/
 ├── CLAUDE.md              # This file: guidance for Claude
 ├── Bible/
-│   ├── OTH_Story_Bible.md # Full canon reference (currently v35)
+│   ├── OTH_Story_Bible.md # Full canon reference (currently v36)
 │   ├── Skyview_Setting_Detail.md # Every interior and exterior; how campus life works
 │   ├── Thinking_Phase.md  # How a chapter is brainstormed, step by step
 │   ├── Cast_Handles.md    # How the reader recognizes each minor character
 │   ├── V9_Plan.md         # Everything the V9 full-manuscript pass will include
+│   ├── V9_Change_List.md # Per chapter: every change V9 owes it; open before rewriting
+│   ├── V9_Calendar.md    # V9 weekday calendar and every date that changes
+│   ├── V9_Replacement_Lists.md # Old names, looks and colors by line, and what to leave
 │   ├── Continuity_Log.md  # Every slip the nightly continuity checks caught, with status
 │   └── Dev Notes/         # Author's development notes (reunion, climax, hospital)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
-├── Chapters/              # Approved story chapters, one file per chapter
+├── Chapters/              # Approved V8 chapters, one file per chapter (left untouched during V9)
+├── Chapters V9/           # Approved V9 chapters (V9 numbers; table in V9_Plan.md, Section 16)
 └── Patches/               # Continuity patches, kept separate from chapters
 ```
 
@@ -90,6 +95,11 @@ the copy-paste copy replaces it.
   file over `Chapters/Chapter ##.md` (it is already in the paste-ready format:
   no blank lines, two trailing spaces on each paragraph line), and confirm the
   word count matches the reading copy.
+- **V9 rewrite (author, December 29, 2026):** approved V9 chapters go into
+  **`Chapters V9/`**, never over a V8 file in `Chapters/`. Beta files use the V9
+  number. From Chapter 5 on, a V9 number and the same V8 number are different
+  chapters; the table, the order of the pass and the Google Docs are in
+  `Bible/V9_Plan.md`, Section 16.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 

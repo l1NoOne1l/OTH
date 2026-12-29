@@ -1,6 +1,6 @@
 # Patch — Home-timeline calendar: weekday collisions (v1)
 
-**Status:** proposed, awaiting author decision. Not applied to any chapter file.
+**Status:** **REPLACED (December 28, 2026) by `Bible/V9_Calendar.md`,** which covers the V9 dates. Kept for the record; do not apply.
 **Supersedes:** `patch_ch24_tuesday_weekday_v1.md`, which treated this as a Chapter 24
 problem. It is not. Chapter 24's "Tuesday afternoon" agrees with Chapter 7; the real
 collision runs across Chapters 7, 16, 18, 20 and 24.

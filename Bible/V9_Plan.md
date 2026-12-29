@@ -4,13 +4,28 @@
 
 **How to use this file.** Add to it whenever the author banks a moment, rules on a patch, or names something for V9. Mark items **DONE** when they are in the manuscript, and leave them in place so the record stays complete.
 
+**WORKING FILES FOR THE REWRITE (December 28, 2026).** This plan says what was decided and why. These say what to do:
+- **`Bible/V9_Change_List.md`**: every change, chapter by chapter, with boxes to tick. **Open it before rewriting a chapter.**
+- **`Bible/V9_Calendar.md`**: the weekday calendar, every date, and every length of time that changes.
+- **`Bible/V9_Replacement_Lists.md`**: every old name, look and color by line, and what to leave alone.
+- **`Patches/v9_natural_speech_bank_v1.md`**: announced speech, bare replies and recaps, now for the whole book.
+
+**STILL OPEN BEFORE THE REWRITE STARTS (December 28, 2026):**
+1. ~~How many chapters to add before the tear, and what each is for~~ **RULED (December 28, 2026): five new chapters** (Section 16). The tear becomes the twelfth chapter.
+2. ~~Which middle chapters are joined or cut~~ **RULED (December 28, 2026): one join, 53 chapters, numbers locked** (Section 16).
+3. ~~The V9 Google Doc~~ **RULED (December 29, 2026)** (Section 16, *How the pass runs*).
+4. ~~The order of the pass~~ **RULED (December 29, 2026)** (Section 16, *How the pass runs*).
+5. ~~Chapter Four's weekday~~ **RULED (December 28, 2026): Monday, October 2nd** (`V9_Calendar.md`, Section 2).
+6. ~~Who visits Almsgate Gardens before the tear, and when~~ **RULED (December 28, 2026): Silas, on the gelato hunt, Sat Oct 28** (Section 16).
+7. **New chapter titles,** chosen as each chapter is rewritten (14c).
+
 **Sources folded in (v2, November 2026).** Three sets of the author's development notes, worked out with another assistant and supplied in this session:
 1. *Building Reader Attachment to Silas* (Sections 3, 4 and 5 below).
 2. *Additional V8 Development Notes* (Section 6 below).
-3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). This is mostly a plan for **chapters not yet written**, kept here because it decides what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
+3. *Barren City Reunion, Injury and Future-Scene Notes* (Section 9 below). **V8 wrote these chapters (37 to 41);** the notes stay because they decide what V9 has to plant early. **Saved word for word in `Bible/Dev Notes/Reunion_and_Climax_Notes.md`; the author has ruled that the climax follows that file (November 2026).**
 4. *Hospital Visit and Awakening, recollected summary* (Section 9-b). Saved in `Bible/Dev Notes/Hospital_Awakening_Recollected.md`. Rebuilt from memory, not a transcript.
 
-Those notes are **not canon until the author asks for a Bible update.** **The endgame rulings below were recorded in Bible v29, Section VI-b.** Where they collide with the Bible, the collision is flagged in **Section 10**.
+**The V9 rulings became canon in Bible v36, Section 0-c (December 28, 2026).** Later rulings wait for the next Bible update. **The endgame rulings below were recorded in Bible v29, Section VI-b.** Where they collide with the Bible, the collision is flagged in **Section 10**.
 
 **Author rulings (November 2026):**
 - **The climax plan is final:** Silas's collar goes dark at the climax, following `Bible/Dev Notes/Reunion_and_Climax_Notes.md`, and **he is resuscitated**: Aiden's healing after the collar went dark is enough for the hospital's healing team to restart his heart, and he later wakes there (Sections 9-b and 9-c).
@@ -22,7 +37,7 @@ Those notes are **not canon until the author asks for a Bible update.** **The en
 ## 1. What V9 is
 
 - **The hybrid plan (Bible v19).** Chapter One was rewritten first as the cinematic test case. Sections VII-c (Cinematic Rules) and VII-d (Voice Privileges) apply to every new chapter from then on. **The full V9 cinematic pass across the manuscript is deferred until the draft is complete.**
-- **Chapter One V9: DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. Its heading reads `# **CHAPTER ONE**` rather than the house form; decide during V9 whether to bring it into line. **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
+- **Chapter One V9: DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. **RULED:** its heading becomes `# Chapter One — Face Down` (14c). **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
 - **Standing protocol for the pass** (Bible, *Novel Revision Protocol*): every scene gets the expansion treatment, **growth only where the V9 length policy allows it (Section 15, item 2; the old +50–90% benchmark is retired)**, ~~dialogue preserved verbatim~~ (replaced for V9, next bullet), one chapter per step, Beta first, author approval before promotion.
 - **RULED (author, December 28, 2026): Claude makes every change in the V9 rewrite, dialogue included.** Some V8 slips happened because a suggested line was left for the author to add by hand and was forgotten. From now on nothing is left that way.
   - **This replaces every older note in this plan, the patches and the banks** that says a line is *"the author's to write"* or *"to edit by hand,"* or marks an edit **D**. Claude writes those lines into the chapter.
@@ -262,7 +277,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
 |---|---|---|---|
 | 1 | Chapter One | Wed Oct 25 | **Wed Sep 27** |
 | 3 | The practice court | Thu Oct 26 | **Thu Sep 28** |
-| 4 | Outreach (Elara) | Sat Oct 28 | **Sat Sep 30** |
+| 4 | Outreach (Elara) | Sat Oct 28 | **Mon Oct 2** (moved to match the text; ruled December 28, 2026) |
 | 5 | Building C; the suitemates move in | Wed Nov 1 | **Wed Oct 4** |
 | 6 | Opens; the Exhibition follows | Nov 15; Nov 19–20 | **Oct 18; Oct 22–23** |
 | 7 | Opens; the tear | Nov 22; Sun Dec 3 | **Oct 25; Sun Nov 5** |
@@ -302,7 +317,7 @@ The author wants the main characters to have **proper surnames** in V9. Recorded
    - **Never explain the irony** (a holiday for people who crossed over and arrived, spent trying to bring one person back).
    - **RULED (author, December 28, 2026):** people say *"Happy Landing Day,"* and there is a lamp in the window for the first ships (14e, item 1).
    - **The Christmas scene with Silas home is now the only Christmas in the book.**
-7. **The new pre-tear chapters (Section 16)** have two open stretches: **Oct 5–17** and **Oct 24–Nov 4**.
+7. **The new pre-tear chapters (Section 16)** have three open stretches: **Sep 29–Oct 3** (around Ch4), **Oct 5–17** and **Oct 24–Nov 4**. What goes in each: Section 16.
 
 **What the shift touches (the older list; check every one in V9):**
 - **Every dated subtitle and in-text date** on the Home side: the tear on December 3rd, Naomi's December 9th visit, Thornfield on the 10th, the Office on the 14th and 15th, the Sheds on the 16th and 17th, the reopening on Tuesday the 19th, Fell Street on the 20th and 21st, the Marigold on the 24th, Fell Street again on the 30th. **Weekdays do not change** (the shift is exactly four weeks), so the calendar patch does not need redoing.
@@ -378,9 +393,9 @@ The climax notes (Section 9) depend on the reader having watched **Aiden look at
 
 ---
 
-## 7. Continuity patches awaiting the author's decision
+## 7. Continuity patches (all ruled)
 
-*Each has its own file in `Patches/` with the options. **All ruled December 26, 2026; the rulings are in 14b.** Nothing in these has been applied.*
+*Each has its own file in `Patches/` with the options. **All ruled December 26, 2026; the rulings are in 14b, and each one is on its chapter's list in `V9_Change_List.md`.** No decision is waiting here.*
 
 | Patch | The problem | Recommended |
 |---|---|---|
@@ -415,13 +430,13 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 - **Bare replies** that are filler rather than decisions.
 - **Recaps** at the tops of chapters.
 - **Names that need anchoring** at first appearance in each chapter (see `Bible/Cast_Handles.md`).
-- **Flagged chapters:** 15, 16, 17, 18, 19, 20, 21, 22, 24, 25 and 28.
+- **Coverage: DONE for the whole book (December 28, 2026).** The bank now runs from Chapter 1 to the Epilogue.
 
 ---
 
 ## 9. The reunion and the climax, and the rewrite of *View Into the Future*
 
-*From the reunion notes. These chapters are not written yet; Section 0-b of the Bible governs the order. Recorded here because V9 has to plant for them (2d) and because **View Into the Future is itself a V9 item**.*
+*From the reunion notes. **V8 wrote these chapters.** What V9 still owes here is the plants (2d) and the rewrite of **View Into the Future**, both on `V9_Change_List.md`.*
 
 **MOSTLY DONE IN V8 (checked December 18, 2026).** V8 wrote these chapters (Ch37 to Ch41), following the reunion notes. On the page: the jailbreak and convergence (Ch37, Ch38); *"You need to watch where you're going"* (Ch38); the suppression weapon going wrong (Ch40, Hana: *"it is a suppression thing, it is suppressing him"*); Theo as lookout (Ch40); *"Aiden. Let Lucas take him"* (Ch40); *"I just got you back"* before the collar fades (Ch40); Rook vanishing, the resuscitation, the dim collar relighting letter by letter, and the specialist forcing the storage (Ch40, Ch41). **Still V9 work:** (1) the *View Into the Future* rewrite below, which still has the old title, generic voices and blocking that does not match Ch40; (2) **every plant the climax depends on** (2d): Rook as a construct, a collar dimming, a collar going dark at death, resuscitation existing and costing a fortune, and the suppression weapon. In V8 each of these first appears at the climax or after it. **V9 reminder (author): think about these plants actively in every chapter before the climax, so they are not forgotten a second time.** When Ch37 to Ch41 are themselves revised, keep the beats listed above.
 
@@ -479,7 +494,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 3. In the city, **one of its best hospitals**: its **healing team**, stronger and more reliable than any field healer, **restart his heart**. He stays unconscious; his collar is **dim**, and **Rook is back in its storage** as if it had never left. (The awakening then follows 9-b.)
 4. **Price.** The procedure carries a **very heavy price**, which is why ordinary people **cannot afford it**, and why the city is not full of people being brought back. **Silas's bill is waived because he is both Elected and Empowered.**
 
-**Canon checks (author to rule):**
+**Canon checks (ruled; in Bible v36):**
 - **Tree-choosing and Network Election never cross** (hard rule). Blessed or Empowered status never appears on a collar or affects Network standing. If a **Network-run** hospital waives the bill *because he is Empowered*, the two cross. Two ways to keep the rule:
   - **A. RULED (author, November 2026).** The hospital is a **city** institution, not the Network's. The city honors its **Empowered** (they are in the city's directory, as Ione Carrick is), and the **Elected** status is covered through the Network's side (his Deluxe package). Each reason comes from its own system, and they never meet.
   - *B (not chosen): the waiver for one reason only.*
@@ -489,7 +504,9 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 
 ---
 
-## 10. Collisions between the notes and the Bible (author to rule)
+## 10. Collisions between the notes and the Bible
+
+**CLOSED (December 28, 2026).** Every item is ruled, answered or moot, and the rulings are in Bible v36. *"On the next Bible update"* in this section means that update, and it is done.
 
 1. **"Twelve days."** The reunion notes say Silas *"has spent twelve days trying to return home."* The Barren count is already past **Day Twenty-Four** (Ch33), and *The Center Holds* comes after. Use the real count, or drop the number. **Moot in V8 (December 18, 2026):** the chapters as written use the real day count.
 2. **Rook "shimmers into nothing." RULED: Rook is a construct** held in Silas's collar. It shimmers away when Silas dies and is **back in his Director's storage, as if it never left,** when he is resuscitated; it never reappears in the air on its own. The Bible still describes Rook as a **drone** (plate-sized, four near-silent rotors, half-mile radius). **On the next Bible update**, record Rook as a construct of the collar and check that its look and sound (rotors, landing, being handled) still fit. **In V9**, plant it once (2d) and sweep the Barren chapters for anything that makes Rook read as a separate machine (being carried, set down on a table, put in a bag).
@@ -641,7 +658,7 @@ From `Patches/v9_natural_speech_bank_v1.md` (banked after Chapter Thirty). The b
 7. **The fourth V surname** (Vega, Vulpes, Vale, Vossworth, with Vance and Voidheart nearby): noted in 2i; no answer needed unless the author wants to change one.
 8. **The fox-surname beat** (2j) had five invented details, A to E. **All five ruled December 22, 2026** (2j).
 9. **The pets and ordinary animals clear** (Section 11): 33 word hits in 15 chapters (Chapters 1 to 36) still need the hand check, 13 of them in Chapter 30. Some will be species words, which stay.
-10. **Bible lines to correct on the next Bible update** (only when asked): Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also Voidheart's entry and *New mages* (2l), and the date the Tree died (17c). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
+10. **DONE in Bible v36 (December 28, 2026); V9 canon now lives in Bible Section 0-c.** The list as it stood: Theo's *"Father's collar"* entry (*"If Silas dies the storage opens"*), and, for V9, the Surnames note calling Vulpes *"the only species-based surname."* Also the Quick Start's *"standalone or series (undecided)"*: ruled a series (Section 15, item 3). Also Voidheart's entry and *New mages* (2l), and the date the Tree died (17c). Also the two lines that say the author edits dialogue by hand (*Revision passes preserve dialogue verbatim*, and the note on the natural-speech bank): add the V9 exception (Section 1).
 
 ### 14d. Decisions already listed elsewhere in this plan
 
@@ -752,7 +769,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 ## 15. Gaps found in the V9 review (December 18, 2026)
 
-*Ten things the plan did not yet capture, found when every V9 idea was checked against the V8 chapters on `main` (December 18, 2026). Added at the author's request. Nothing here changes a chapter. Items 2 to 5 need the author's ruling before the pass starts.*
+*Ten things the plan did not yet capture, found when every V9 idea was checked against the V8 chapters on `main` (December 18, 2026). Added at the author's request. Nothing here changes a chapter. **Where they stand (December 28, 2026): items 1 to 8 are ruled or done. Item 9 only matters if V9 brings a Network person back. Item 10 is still open.***
 
 1. **The ChatGPT editorial review.** `ChatGPT/` holds a six-part review of V8 (README plus one file per section of the book, merged as PR #67). **The item-by-item check ran December 27 to 28, 2026, is filed in Section 17, and is DONE.** A spot check of seven claims found all seven correct (among them Theo's name spoken aloud in Ch35 against *"I did not say his name"*, the tier contradiction between Ch24 and Ch47, and *"one hundred and seventy-five years"* between 2734 and 2809, which is seventy-five). **Banked:** verify every item and file it here, in `Bible/Continuity_Log.md` or in a patch. Many of its fixes touch dialogue, and it does not check house style.
 2. **Length policy.** The revision protocol (Section 1; Bible, *Novel Revision Protocol*) says every scene grows **+50–90%**. V8 is already about **490,000 words**, so that would give roughly 735,000 to 930,000. The author has also ruled that length is **a guide, not a quota** (November 2026). **RULED (author, December 19, 2026): A3 + B3 + C1 + D2.**
@@ -778,7 +795,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
    - **The no-casting rule on the Spine.**
    - **The night porter at Northcourt,** who notices when Silas does not come back.
    - **Left out:** the arboretum (Tree lore) and the memorial bench (Ch24 says the Academy has had no anomalies in 157 years).
-8. **Gaps in the sweep banks.** `Patches/v9_natural_speech_bank_v1.md` covers only **Chapters 15 to 30**. Chapters 1 to 14 and 31 to 34 were never banked (Chapter 12 alone has two announced-speech hits on the `CLAUDE.md` pattern). Extend the bank, or run the sweep chapter by chapter during the pass. (The pets sweep needs no extension: Chapters 37 to 48, the Epilogue and the front matter have no hits.)
+8. **Gaps in the sweep banks. DONE (December 28, 2026): the bank covers the whole book.** The original note: `Patches/v9_natural_speech_bank_v1.md` covers only **Chapters 15 to 30**. Chapters 1 to 14 and 31 to 34 were never banked (Chapter 12 alone has two announced-speech hits on the `CLAUDE.md` pattern). Extend the bank, or run the sweep chapter by chapter during the pass. (The pets sweep needs no extension: Chapters 37 to 48, the Epilogue and the front matter have no hits.)
 9. **The Network has no face after the tear (extends Section 6, item 7).** Elara Voss (Holt in V9) appears only through Chapter 9. After that, the institutions on the page are the Office, the city, the infirmary and a Network branch company (the storage specialist, Ch41). If V9 brings Elara or another Network person back, **name where**, and brainstorm with the author first (major lore).
 10. **A V9 Google Doc.** The revision protocol still points to the two V8 docs (Part One and Part Two). **Decide where V9 lives:** new docs, how they split, and whether the V8 docs are kept frozen as the reference copy.
 
@@ -793,9 +810,76 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 **How the cuts work.** Either **condense** two same-theme chapters into one (2 → 1), or **cut** a chapter entirely, keeping anything it carries that the story needs.
 
 **Open (author to decide, in order):**
-1. **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
-2. **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
-3. **What fills them.** Candidates already in this plan: the rain scene (2a), Silas's ordinary future and the thing he never tells anyone (3), the bed motif and routines (4), joy before the greenhouse (3, item 8), and the Home-side plants (2d: a collar dimming in sleep, a collar going dark at death, resuscitation, the dome). **Check the manuscript and banks before inventing anything new.**
+*(December 28, 2026: the author confirmed that they want more chapters before the tear. These three questions are next, before the order of the pass is set.)*
+
+**RULED (author, December 28, 2026): the new chapters before the tear.** All of them are in **Silas's point of view**, so the change to Hana after he vanishes keeps its force. Chapter numbers wait until the middle chapters are settled.
+
+- **The house war** (between Oct 5 and Oct 10; after V8's Ch5). The first week with four people in the suite. Silas and Kevin compete far too seriously over **how to load the dish rack**, and Marcus and Dex end up as judges. It takes over the week that V8's Ch6 opens by summarizing. **Payoff after the tear:** Kevin finds the rack loaded wrong, with nobody left to argue with. The chair stays unseen, so that Ch28 can discover it.
+- **The rain** (Sat Oct 14; before V8's Ch6). The whole Saturday: the walk down, the bakery, the guitarist, the downpour, then the suite (2a). Samuel is behind the counter, and there is a boy on a stool nobody mentions.
+- **The gelato hunt** (Sat Oct 28; after V8's Ch6). Silas follows Hana's half-remembered clues across the city alone, gets it wrong twice, and finds the shop beside **Almsgate Gardens**, which the reader sees alive. He tells nobody and asks Aiden and Hana to keep Landing Day free (3, item 2; 14e, item 4).
+- **V8's Ch7** trades its summary for two full scenes: Silas turns down Aiden's drill for the third time that week and promises him **Monday**; and **Saturday dinner on November 4th**, all six at the table, loud, with nothing wrong. The tear comes on Sunday.
+- **The lamps, the door plates and the no-casting rule** go into these chapters and the early ones; there is no separate school-day chapter.
+- **The two guilt chapters** (between Kevin's confrontation and the evacuation of Building C). Kevin said *"Guilt's free,"* so Silas tries to pay for it twice, and both ways fail. When he opens the suite in V8's Ch5 it works, because he is **sharing**. Nobody says this pattern aloud.
+  - **The list** (Sat Sep 30; before V8's Ch4). He promised to help Kevin *"and anybody else I can find"* (Ch1). He buys storage upgrades for strangers and cannot stop. **One student, a role with no name,** works out that it was him and wants to give it back. **Hana** has counted the upgrades and calls him on it. In Ch4, on Monday, Elara tells him the limit was only ever a setting.
+  - **The Standard day** (Tue Oct 3; after V8's Ch4). He gives up the private lift, the drone breakfast and the unlimited storage for a day. People still step aside for the collar, and he knows he can switch it all back on at midnight. **Aiden** joins in and makes it fun, which bothers him more than a lecture would. The lamps and the door plates fit here.
+  - **The photo.** To fit 64 gigabytes he deletes pictures, as Kevin had to. One he deletes for good and never tells anyone: a photo **Aiden took of him laughing. Aiden still has his copy.** After the tear Aiden can be looking at a picture Silas believes is gone; where that lands is chosen in the rewrite, with the author.
+  - **Kevin is only seen from a distance;** Silas leaves so as not to be in his way. Their next talk is in the lobby on Wednesday.
+  - **Keep both funny.** Each one shows Silas doing something about the guilt, and the mentions of it in Ch1 to Ch5 are thinned to make room.
+
+**RULED (author, December 28, 2026): the middle chapters.** One join; everywhere else the repetition is trimmed inside the chapter.
+
+- **V8's Ch10 and Ch11 become one chapter,** with **one approved overnight time skip** (`***`) between the second and third days. Scarlett's *"How much more"* leads into the answer. Every ruling for either chapter comes along.
+- **V8's Ch23 stays,** with a shorter map session. Theo proving that two addresses are the same place (17e, 7) becomes its center. The four sites stay.
+- **V8's Ch24 is trimmed:** the second trip to the Office and the repeated explanations go. The opening of Silas's door stays whole.
+- **V8's Ch27, 29, 31 and 33 all stay;** repeats such as the cistern routine are trimmed.
+- **V8's Ch42 to 47 all stay.** A mug warmed, or a person shown to be better, stays only if something has changed since the last time.
+- **V8's Ch15 to 19 all stay** as five chapters.
+
+**THE V9 CHAPTER NUMBERS (locked December 28, 2026): 53 chapters,** plus *View Into the Future*, the Prologue and the Epilogue. The tear is Chapter 12.
+
+| V9 | What it is |
+|---|---|
+| 1 | V8 Chapter 1 |
+| 2 | V8 Chapter 2 |
+| 3 | V8 Chapter 3 |
+| 4 | **New:** the list |
+| 5 | V8 Chapter 4 |
+| 6 | **New:** the Standard day |
+| 7 | V8 Chapter 5 |
+| 8 | **New:** the house war |
+| 9 | **New:** the rain |
+| 10 | V8 Chapter 6 |
+| 11 | **New:** the gelato hunt |
+| 12 | V8 Chapter 7 |
+| 13 | V8 Chapter 8 |
+| 14 | V8 Chapter 9 |
+| 15 | V8 Chapters 10 and 11, joined |
+| 16 to 48 | V8 Chapters 12 to 44, each four higher |
+| 49 | **New:** Christmas (Hana) |
+| 50 | V8 Chapter 45 |
+| 51 | V8 Chapter 46 |
+| 52 | V8 Chapter 47 |
+| 53 | V8 Chapter 48 |
+
+**Until a chapter is rewritten, the plan, the calendar and the lists keep using V8's numbers.** The change list shows both. **Watch out:** from Chapter 5 on, a V9 number and the same V8 number are different chapters.
+
+**HOW THE PASS RUNS (ruled December 29, 2026).**
+
+- **Files.** Approved V9 chapters go in **`Chapters V9/`**. V8 stays untouched in `Chapters/` as the original to check against. Drafts still go to `Beta Chapters/` first, named with V9 numbers.
+- **Order.** The Prologue, then Chapters 1 to 53 in reading order, then the Epilogue, then ***View Into the Future* last,** matched to the finished Chapter 44. New chapters are written when they are reached.
+- **Checkpoints.** The author reads everything up to the tear after Chapter 12, then again at the end of each Google Doc.
+- **Google Docs: four new ones.** The author creates them and pastes in each approved chapter. Both V8 docs stay unchanged. The author approved three docs; a count showed that Part One would pass Google's limit of 1.02 million characters, so it became four. Sizes are estimates for V9.
+
+| Doc | Chapters | About |
+|---|---|---|
+| Part One | *View Into the Future*, the Prologue, 1 to 12 (ends with the tear) | 660,000 |
+| Part Two | 13 to 27 (ends with the Barren map) | 780,000 |
+| Part Three | 28 to 40 (ends as Aiden and Hana cross) | 790,000 |
+| Part Four | 41 to 53, the Epilogue | 790,000 |
+
+1. *(Ruled; see above.)* **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
+2. *(Mostly ruled; see above.)* **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
+3. *(Mostly ruled; see above.)* **What fills them.** Candidates already in this plan: the rain scene (2a), Silas's ordinary future and the thing he never tells anyone (3), the bed motif and routines (4), joy before the greenhouse (3, item 8), and the Home-side plants (2d: a collar dimming in sleep, a collar going dark at death, resuscitation, the dome). **Check the manuscript and banks before inventing anything new.**
 
 **Structural risks to keep in view:**
 - **Reveal discipline.** The reader learns Silas is Elected only at the gold-collar moment in Chapter One, so new chapters go **after** Chapter One.
@@ -1011,7 +1095,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 **Kept from its praise:** the passenger count that leaves Samuel out of his own van; Hollis's truthful entry that misses the point; Aiden refusing to try healing on Junie; Ost's *"you do not test a new instrument on the one site you cannot afford to break"*; both false alarms in Ch25 and the dish-washing tune.
 
-**For the next Bible update** (only when asked): the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
+**Done in Bible v36:** the records' start year (2652), the withdrawn detail, *seven for seven*, and the common-object rule (*"perfect for common objects"*).
 
 ### 17f. Chapters 27 to 33 (`04-Ch27-33.md`), checked December 28, 2026
 
