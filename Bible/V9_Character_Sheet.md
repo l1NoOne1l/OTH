@@ -1,6 +1,6 @@
 # V9 Character Sheet: the home group
 
-*Who each person is on the first page and the last. Read it before writing any V9 chapter. Compiled December 29, 2026, at the author's request, from V8 as written. **PROPOSED: waiting for the author's word.***
+*Who each person is on the first page and the last. Read it before writing any V9 chapter. Compiled December 29, 2026, at the author's request, from V8 as written. **LOCKED (author, December 29, 2026).***
 
 **The rule.** Each person has traits that **never change** and changes that **something on the page causes**. If a person behaves differently and nothing caused it, it is a slip. Chapter numbers below are V8's.
 

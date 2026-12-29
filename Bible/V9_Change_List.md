@@ -59,26 +59,30 @@
 ## Chapter 1 (V9: Chapter 1)
 
 **What this chapter owes**
-- [ ] **Heading:** `# Chapter One — Face Down`. (14c)
-- [ ] **Author's picks (December 29, 2026):** the lonely morning trimmed to about 1,900 words, collar moments whole; a silly french toast argument with Aiden, settled by Hana; Kevin's speech keeps its argument and loses only the banned pattern; his sister's photos are from her **tenth birthday, the day she got her Director**; the leaf memory stays in place at about 550 words; one line about the blue collar they took; **the pixies are cut.**
-- [ ] **People match `Bible/V9_Character_Sheet.md`** from their first line.
-- [ ] **Silas's new design,** and nothing about the glow in the mirror scene, which comes before the gold-collar reveal. (2i)
-- [ ] **The Vossworth paragraph** after Ebon says the name: a rich ancestor who chose it, a fortune lost, nobody agrees how, strangers hear old money. (2i)
-- [ ] Aiden's butler voice lands on Silas **very slightly.** (2i)
-- [ ] **Plant:** a headline in the morning feed about a family in debt after paying for a resuscitation. One mention. (2d)
-- [ ] Kevin a Highland bull, Marcus an otter, Dex a hedgehog. (2k)
-- [ ] Building A becomes Northcourt; the campus on the north side; the crest a small one on the left breast; *through the double doors into the Common Lobby*. (S1, S4, S11, S12)
-- [ ] Move some of the room spent on explaining the Director to Silas with Aiden, Hana or Kevin. (1, 3)
+- [x] **Heading:** `# Chapter One — Face Down`. (14c)
+- [x] **Author's picks (December 29, 2026):** the lonely morning trimmed to about 1,900 words, collar moments whole; a silly french toast argument with Aiden, settled by Hana; Kevin's speech keeps its argument and loses only the banned pattern; his sister's photos are from her **tenth birthday, the day she got her Director**; the leaf memory stays in place at about 550 words; one line about the blue collar they took; **the pixies are cut.**
+- [x] **People match `Bible/V9_Character_Sheet.md`** from their first line.
+- [x] **Silas's new design,** and nothing about the glow in the mirror scene, which comes before the gold-collar reveal. (2i)
+- [x] **The Vossworth paragraph** after Ebon says the name: a rich ancestor who chose it, a fortune lost, nobody agrees how, strangers hear old money. (2i)
+- [x] Aiden's butler voice lands on Silas **very slightly.** (2i)
+- [x] **Plant:** a headline in the morning feed about a family in debt after paying for a resuscitation. One mention. (2d)
+- [x] Kevin a Highland bull, Marcus an otter, Dex a hedgehog. (2k)
+- [x] Building A becomes Northcourt; the campus on the north side; the crest a small one on the left breast; *through the double doors into the Common Lobby*. (S1, S4, S11, S12)
+- [x] Move some of the room spent on explaining the Director to Silas with Aiden, Hana or Kevin. (1, 3)
 
 **Dialogue to write or change**
-- [ ] Aiden: *"a term's worth"* *(14a, 1.9)*
-- [ ] The new name paragraph for Vossworth *(2i)*
+- [x] Aiden: *"a term's worth"* *(14a, 1.9)*
+- [x] The new name paragraph for Vossworth *(2i)*
 
 **Small slips**
-- [ ] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
-- [ ] Kevin's cup is plastic, then paper → Plastic *(17c)*
+- [x] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
+- [x] Kevin's cup is plastic, then paper → Plastic *(17c)*
+
+*Beta written December 29, 2026: `Beta Chapters/Chapter 01.md`, waiting for the author.*
 
 ## Chapter 2 (V9: Chapter 2)
+
+*From V9 Chapter 1:* the friends have already had a food argument that morning (french toast), and **Aiden owes a month of garlic knots at Gino's**. The knots get one nod, and the pineapple argument starts as round two.
 
 **What this chapter owes**
 - [ ] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
@@ -1078,6 +1082,8 @@
 - [ ] The table is laid for three, though his mother was not told the day → He wrote to say which day, and left out that he was bringing Aiden. Goes with 14b *(17h)*
 
 **Keep:** The fourth mug in the kitchen.
+- [ ] The Network *"moved me into Northcourt"* the year the collar came (he was sixteen), but Chapter 1 says two years ago → suggested: *the year I started at the Academy*. **Ask the author.** *(found writing V9 Chapter 1)*
+
 
 ## The Epilogue
 
