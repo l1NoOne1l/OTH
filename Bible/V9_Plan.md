@@ -85,7 +85,12 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 ### 2c. The Prologue, compressed
 
-**RULED (author, December 29, 2026).** The Prologue is **the welcome guide that opens the first time anybody puts on a Director:** cheerful, evasive, about 1,000 words or less. It says *our ancestors* and never mentions humans. It must explain **the cars, the Season of Choosing, and that overusing magic is what wears the air thin;** V8's Prologue was the only place in the book that gave that cause. The guide calls it tired air and never says that it tears. It ends on the priority line and its real person, which pays off in V9's Chapters 2 and 5.
+**DONE (approved by the author, December 29, 2026):** `Chapters V9/00a-prologue.md`. The Prologue is **the message a Director shows a child who puts it on for the first time,** in short screens, about 570 words. **The Director itself is speaking.** It replaced a first draft that read like a tourist guide.
+
+- **New canon: a Director is issued on the tenth birthday.** It comes off for a bath and for sleep.
+- **What it explains:** calling a car, the Season of Choosing, and that **overusing magic makes the air tired.** V8's Prologue was the only place in the book that gave that cause. The message never says the air can tear.
+- **Lines to echo later:** *"Magic makes the air tired"* (V9's Chapter 3), the name that goes dim (the climax), *"If they want you to have one, they'll find you"* (gold names), and the last promise, *"I'll always know where you are,"* which stops being true in the Barren City.
+- **Earth** is only where *your family's family* came from; humans are never mentioned.
 
 **The book opens in this order:** the Prologue, then the renamed *View Into the Future*, then Chapter One.
 
