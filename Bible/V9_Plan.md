@@ -85,7 +85,16 @@ From `Patches/v9_banked_moments_v1.md`. Lucas watches Silas cast for the first t
 
 ### 2c. The Prologue, compressed
 
-**Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document. The V8 notes add the reason: **the book currently opens three times** (*View Into the Future*, the Prologue, Chapter One), and each one resets momentum. Decide which is the unquestioned opening; the notes lean toward Silas and the collar, with the lore learned through the world around him. See also Section 9 for the *View Into the Future* rewrite.
+**DONE (approved by the author, December 29, 2026):** `Chapters V9/00a-prologue.md`. The Prologue is **the message a Director shows a child who puts it on for the first time,** in short screens, about 570 words. **The Director itself is speaking.** It replaced a first draft that read like a tourist guide.
+
+- **New canon: a Director is issued on the tenth birthday.** It comes off for a bath and for sleep.
+- **What it explains:** calling a car, the Season of Choosing, and that **overusing magic makes the air tired.** V8's Prologue was the only place in the book that gave that cause. The message never says the air can tear.
+- **Lines to echo later:** *"Magic makes the air tired"* (V9's Chapter 3), the name that goes dim (the climax), *"If they want you to have one, they'll find you"* (gold names), and the last promise, *"I'll always know where you are,"* which stops being true in the Barren City.
+- **Earth** is only where *your family's family* came from; humans are never mentioned.
+
+**The book opens in this order:** the Prologue, then the renamed *View Into the Future*, then Chapter One.
+
+*Earlier note:* **Approved in principle (Fork A3), not yet drafted.** The Prologue becomes a short in-world Network document. The V8 notes add the reason: **the book currently opens three times** (*View Into the Future*, the Prologue, Chapter One), and each one resets momentum. Decide which is the unquestioned opening; the notes lean toward Silas and the collar, with the lore learned through the world around him. See also Section 9 for the *View Into the Future* rewrite.
 
 ### 2d. The plants for the climax (see Section 9)
 
@@ -872,7 +881,7 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 | Doc | Chapters | About |
 |---|---|---|
-| Part One | *View Into the Future*, the Prologue, 1 to 12 (ends with the tear) | 660,000 |
+| Part One | The Prologue, *View Into the Future*, 1 to 12 (ends with the tear) | 660,000 |
 | Part Two | 13 to 27 (ends with the Barren map) | 780,000 |
 | Part Three | 28 to 40 (ends as Aiden and Hana cross) | 790,000 |
 | Part Four | 41 to 53, the Epilogue | 790,000 |
