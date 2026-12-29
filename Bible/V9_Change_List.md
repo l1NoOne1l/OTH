@@ -42,7 +42,7 @@
 - [ ] **Rewrite it** as the broken, Silas-POV version of the climax: pain, voices, shaking hands, healing that stutters, being lifted, fading. It must not repeat Chapter Forty's paragraphs. (9)
 - [ ] **New title** that does not announce the future. (9)
 - [ ] The frantic female voice is Hana, the healer sounds like Aiden, and the younger male voice is Theo. (9)
-- [ ] Best written **after** the V9 Chapter Forty, so the two match. (9)
+- [ ] Written **last**, after everything else, and matched to V9's Chapter 44 (V8's Chapter 40). (9, 16)
 
 ## The Prologue
 

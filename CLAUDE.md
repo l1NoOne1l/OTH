@@ -41,7 +41,8 @@ OTH/
 │   ├── Continuity_Log.md  # Every slip the nightly continuity checks caught, with status
 │   └── Dev Notes/         # Author's development notes (reunion, climax, hospital)
 ├── Beta Chapters/         # Drafts and revisions awaiting author approval
-├── Chapters/              # Approved story chapters, one file per chapter
+├── Chapters/              # Approved V8 chapters, one file per chapter (left untouched during V9)
+├── Chapters V9/           # Approved V9 chapters (V9 numbers; table in V9_Plan.md, Section 16)
 └── Patches/               # Continuity patches, kept separate from chapters
 ```
 
@@ -94,6 +95,11 @@ the copy-paste copy replaces it.
   file over `Chapters/Chapter ##.md` (it is already in the paste-ready format:
   no blank lines, two trailing spaces on each paragraph line), and confirm the
   word count matches the reading copy.
+- **V9 rewrite (author, December 29, 2026):** approved V9 chapters go into
+  **`Chapters V9/`**, never over a V8 file in `Chapters/`. Beta files use the V9
+  number. From Chapter 5 on, a V9 number and the same V8 number are different
+  chapters; the table, the order of the pass and the Google Docs are in
+  `Bible/V9_Plan.md`, Section 16.
 - **If the author has not explicitly said so, ask before overwriting.** Never
   promote on inference.
 

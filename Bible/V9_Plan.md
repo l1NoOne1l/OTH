@@ -13,8 +13,8 @@
 **STILL OPEN BEFORE THE REWRITE STARTS (December 28, 2026):**
 1. ~~How many chapters to add before the tear, and what each is for~~ **RULED (December 28, 2026): five new chapters** (Section 16). The tear becomes the twelfth chapter.
 2. ~~Which middle chapters are joined or cut~~ **RULED (December 28, 2026): one join, 53 chapters, numbers locked** (Section 16).
-3. **The V9 Google Doc** (Section 15, item 10).
-4. **The order of the pass.**
+3. ~~The V9 Google Doc~~ **RULED (December 29, 2026)** (Section 16, *How the pass runs*).
+4. ~~The order of the pass~~ **RULED (December 29, 2026)** (Section 16, *How the pass runs*).
 5. ~~Chapter Four's weekday~~ **RULED (December 28, 2026): Monday, October 2nd** (`V9_Calendar.md`, Section 2).
 6. ~~Who visits Almsgate Gardens before the tear, and when~~ **RULED (December 28, 2026): Silas, on the gelato hunt, Sat Oct 28** (Section 16).
 7. **New chapter titles,** chosen as each chapter is rewritten (14c).
@@ -862,6 +862,20 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 53 | V8 Chapter 48 |
 
 **Until a chapter is rewritten, the plan, the calendar and the lists keep using V8's numbers.** The change list shows both. **Watch out:** from Chapter 5 on, a V9 number and the same V8 number are different chapters.
+
+**HOW THE PASS RUNS (ruled December 29, 2026).**
+
+- **Files.** Approved V9 chapters go in **`Chapters V9/`**. V8 stays untouched in `Chapters/` as the original to check against. Drafts still go to `Beta Chapters/` first, named with V9 numbers.
+- **Order.** The Prologue, then Chapters 1 to 53 in reading order, then the Epilogue, then ***View Into the Future* last,** matched to the finished Chapter 44. New chapters are written when they are reached.
+- **Checkpoints.** The author reads everything up to the tear after Chapter 12, then again at the end of each Google Doc.
+- **Google Docs: four new ones.** The author creates them and pastes in each approved chapter. Both V8 docs stay unchanged. The author approved three docs; a count showed that Part One would pass Google's limit of 1.02 million characters, so it became four. Sizes are estimates for V9.
+
+| Doc | Chapters | About |
+|---|---|---|
+| Part One | *View Into the Future*, the Prologue, 1 to 12 (ends with the tear) | 660,000 |
+| Part Two | 13 to 27 (ends with the Barren map) | 780,000 |
+| Part Three | 28 to 40 (ends as Aiden and Hana cross) | 790,000 |
+| Part Four | 41 to 53, the Epilogue | 790,000 |
 
 1. *(Ruled; see above.)* **The audit.** Which middle chapters repeat a formula. Candidate clusters to check first, not yet decided: the Theo-arrival run (15 to 19); the Barren map and search run (21, 23, 25), where the ChatGPT review notes two consecutive chapters of placing marks on a map; the Home investigation run (20, 22, 24), where the review notes a second commute retracing the first; the household argument run (27, 29, 31, 33); and the recovery stretch (42 to 47), which the review says repeats demonstrations of everybody getting better.
 2. *(Mostly ruled; see above.)* **How many new pre-tear chapters**, where they sit between Chapter 1 and the tear, and what each one's job is.
