@@ -14,6 +14,7 @@
 - [ ] Names, looks and colors, from `V9_Replacement_Lists.md`
 - [ ] Announced speech, bare replies and recaps, from `Patches/v9_natural_speech_bank_v1.md`
 - [ ] Contrast-corrections and pets, hand-checked
+- [ ] **How magic looks (author's two reference photos, December 29, 2026).** *Casting:* light lies over the caster's hands and forearms like a translucent second skin, brightest along the fingers and edges. It starts white with faint shifting colors in it, then takes the spell's color. *Void:* a round black center with a dark violet rim, drinking and bending the light around it, inside a loose bright tangle of white and violet filaments that throws thin rays. V9 Chapter 1 shows both. The rules are in the Bible's Magic System (v35).
 - [ ] The line pass (Plan, Section 11) and the length rule (Section 15, item 2)
 - [ ] The `CLAUDE.md` delivery check, and the Beta note listing changed dialogue
 
@@ -1082,7 +1083,7 @@
 - [ ] The table is laid for three, though his mother was not told the day → He wrote to say which day, and left out that he was bringing Aiden. Goes with 14b *(17h)*
 
 **Keep:** The fourth mug in the kitchen.
-- [ ] The Network *"moved me into Northcourt"* the year the collar came (he was sixteen), but Chapter 1 says two years ago → suggested: *the year I started at the Academy*. **Ask the author.** *(found writing V9 Chapter 1)*
+- [ ] The Network *"moved me into Northcourt"* the year the collar came (he was sixteen), but Chapter 1 says two years ago → **Ruled (author, December 29, 2026):** two years ago, *the year I started at the Academy*. *(found writing V9 Chapter 1)*
 
 
 ## The Epilogue
