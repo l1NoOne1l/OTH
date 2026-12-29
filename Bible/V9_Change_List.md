@@ -53,8 +53,8 @@
 - [x] Decide which one opens the book: **the Prologue**, then *View Into the Future*. (2c)
 
 **What the old Prologue explained that now needs another home**
-- [ ] *(Suggested, for the author to approve)* **V9 Chapter 3:** the greenhouse talk says plainly that too much magic wears reality thin until it tears. Silas or Hana remembers the welcome guide's *tired air*, and sees what it left out. (2c)
-- [ ] *(Suggested)* **V9 Chapter 1, Ebon's lecture:** the levels of magic, and the Near-Impossible names on the Arcane Theory wall. (2c)
+- [ ] **V9 Chapter 3:** the greenhouse talk says plainly that too much magic wears reality thin until it tears. Silas or Hana remembers the welcome guide's *tired air*, and sees what it left out. (2c)
+- [ ] **V9 Chapter 1, Ebon's lecture:** the levels of magic, and the Near-Impossible names on the Arcane Theory wall. (2c)
 
 ## Chapter 1 (V9: Chapter 1)
 
