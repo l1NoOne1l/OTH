@@ -287,7 +287,7 @@ Everything moves back **exactly 28 days, so weekdays do not change.** The full t
 *What later chapters can lean on, or must not contradict.*
 - **Kevin** is not usually loud; the speech was practiced and came apart at **his sister's tenth birthday, the day she got her Director.** Those are the photos he deleted. His mom works two jobs.
 - **Marcus** bought the round. After Silas erased Kevin's cup, he folded the empty drinks carrier into his pocket and nodded to Silas. **Dex** was there, silent.
-- **Silas has not apologized.** Aiden told him he could just say sorry; he said *"I could,"* and left it. He has told Aiden he will file the storage request, and that if it is refused he will pay for Kevin's upgrade anonymously. He has never used his priority line before.
+- **Silas has not apologized.** Aiden told him he could just say sorry; he said *"I could,"* and left it. He has told Aiden he will file the storage request, and that if it is refused he will pay for Kevin's upgrade anonymously. He has used his priority line once before, in the spring of first year, for Hana's eyes (change list, *Hana's eyes*).
 - **The french toast bet:** Hana ruled it a dessert, so **Aiden owes a month of garlic knots at Gino's.** Her evidence came from the kitchen drone's public nutrition log.
 - **Hana** catches the door before it bangs, says *"Just in time!"* six minutes early, and gave Silas a cereal bar.
 - **The name:** Silas's father sold cloth in the fourth-tier market under it for thirty years. **Aiden does not know the butler voice stings**; Silas has not told him, because then he would stop.

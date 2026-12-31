@@ -24,8 +24,8 @@
 **Not tied to one chapter yet**
 - [ ] **New Chapter 8: the house war** over the dish rack, in the first week with four people (16)
 - [ ] **New Chapter 9: the rain,** the whole Saturday from bakery to suite (2a, 16)
-- [ ] **New Chapter 11: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
-- [ ] **New Chapter 4: the list,** Silas buying upgrades for strangers; Hana calls him on it (16)
+- [ ] **New Chapter 11: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16). **He follows the clues Hana gives in Chapter 2:** one true (iron bars under her hand), two that mislead him (running water, something baking). Hana was blind when she ate there
+- [ ] **New Chapter 4: the list,** Silas buying upgrades for strangers; Hana calls him on it (16). **How he asked for her eyes is told here** (see *Hana's eyes* below)
 - [ ] **New Chapter 6: the Standard day,** Aiden joins in; Silas deletes the photo for good (16)
 - [ ] **After the tear:** Aiden has his own copy of that photo; place it with the author (16)
 - [ ] **Thin the guilt** in V8's Chapters 1 to 5, so these two chapters carry it (16)
@@ -37,6 +37,29 @@
 - [ ] **New Chapter 49: Christmas.** Hana's point of view, the gelato, the eleven minutes (2e)
 - [ ] The linen-draper's lease line, if anybody says it aloud (14b)
 - [ ] Household photographs, one every few chapters (2g)
+
+---
+
+## Hana's eyes (author, December 31, 2026)
+
+*New backstory. V8 never says how she lost her sight or why she has implants.*
+
+- **How:** a classmate's spell went wild and was heading for someone else. Hana stepped in and caught it, and it took her sight. This is where *catches things before they land* comes from.
+- **Silas asked the Network.** He did not want her to live blind. He asked Hana first whether she wanted them, then sent a formal letter, far too polite, signed with his whole name. He paid the bill. The Network said yes within a day and asked for nothing, which has bothered him ever since.
+- **Hana knows all of it.** She thanked him once, he went stiff and formal, and they do not mention it. Aiden knows too.
+- **The gelato** was in the weeks she was blind. She went out alone to prove she could, got lost, and somebody put a cup in her hand. She had told nobody she was lost. At Christmas (V9 Chapter 49) she sees the shop for the first time.
+- **Where the reader learns it:** one line in V9 Chapter 1 (done); the blind weeks at Gino's in Chapter 2; the letter in Chapter 4.
+- **What Silas gets wrong with Kevin:** he asked Hana first, and he never asks Kevin.
+
+**When.** All three met in the timetable queue on the first morning of first year (V8 Ch36:230, Ch41:241), and nothing there gives Hana implants. By the autumn of second year she has them (Ch34). **The accident is in the spring of first year** (author, December 31, 2026), and she has the implants by the end of that year.
+
+**Lines this changes (V8 numbers)**
+- [ ] Ch3, Ch4: Silas has never reached out to the Network since the collar → once before, for Hana
+- [ ] Ch9:32: four years training her brain to read the composite → about a year and a half
+- [ ] Ch47:66: Aiden has watched her implants find people for *"four years"* → to match
+- [ ] Ch5:5, Ch24:4, Ch24:123: *"four years"* of knowing each other → they met on the first day of first year
+- [ ] **Open:** the confession (Ch43:264 to 271) says *"three years"* and *"since the beginning"*; V9 Chapter 1 has Silas starting at the Academy two years ago
+- [ ] **Open:** the balcony is the end of first year in Ch13 and *"second year"* in Ch43
 
 ---
 
@@ -86,22 +109,41 @@
 
 ## Chapter 2 (V9: Chapter 2)
 
+*Ticked items are in the Beta draft of December 31, 2026, which waits for the author's approval.*
+
 *From V9 Chapter 1:* the friends have already had a food argument that morning (french toast), and **Aiden owes a month of garlic knots at Gino's**. The knots get one nod, and the pineapple argument starts as round two.
 
 **What this chapter owes**
-- [ ] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
-- [ ] Hana's fig-and-honey gelato stays: it sets up the ordinary future. (3, item 2)
-- [ ] Needs a title and an opening that does not retell Chapter One. (14c, bank)
-- [ ] Hana goes home to a flat, not a dormitory. (S7)
+- [x] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
+- [x] Hana's fig-and-honey gelato stays: it sets up the ordinary future. (3, item 2)
+- [x] Needs a title and an opening that does not retell Chapter One. (14c, bank)
+- [x] Hana goes home to a flat, not a dormitory. (S7)
 
 **Story fixes**
-- [ ] **Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2).** The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays *(17c, 1)*
+- [x] **Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2).** The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays *(17c, 1)*
 
 **Small slips**
-- [ ] *"The first one all day"* of Silas's laughs; in V9's Ch1 he laughs twice in class and smiles most of the way there → cut the count, or make it the first since Kevin that comes easily *(17c)*
-- [ ] He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) → What he hides is that he has already done it *(17c)*
-- [ ] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
-- [ ] The street guitarist is *she*, then *he* → *She* *(17c)*
+- [x] *"The first one all day"* of Silas's laughs; in V9's Ch1 he laughs twice in class and smiles most of the way there → cut the count, or make it the first since Kevin that comes easily *(17c)*
+- [x] He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) → What he hides is that he has already done it *(17c)*
+- [x] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
+- [x] The street guitarist is *she*, then *he* → *She* *(17c)*
+
+**Brainstorm picks (author, December 31, 2026)**
+- [x] **Title: *Double Order*.** Gino's knots, Kevin's doubled storage, and two secrets.
+- [x] **Opens on the purchase, at lunch,** with Aiden two seats away. The question under the evening is whether Silas will tell them.
+- [x] **The observatory at about half its length,** built on why he has avoided Earth for two years. New: a sign-up sheet by the door, booked weeks ahead, without his name on it.
+- [x] **Thin spots:** the tower landing gets the full scene; the rest get a line or two. Every place stays, because Chapter 3 lists them. Hana catches him staring at the lamppost shadow and he lies.
+- [x] **At the table:** Hana keeps count of the knots; the gelato clues; the beach, now thirdhand; Aiden steals off Silas's plate and nobody remarks on it; Hana asks about Kevin and Silas puts her off until Chapter 3.
+- [x] **The gelato clues:** Hana remembers very little of what was around the shop. She was blind that day, so every clue is touch, sound or smell: **iron bars** under her hand (true), **running water** and **something baking** (both mislead Silas in V9's Chapter 11). Aiden says she is describing Gino's. **She tells them at the table that she was blind and lost;** the teasing stops for a moment, and she still wins.
+- [x] **The guitarist:** Silas's fingers find the chord shapes against his leg. This plants that he can play. **Do not mention Aiden's grandmother's song here;** it belongs to the hotel guitar.
+- [x] **All three walk Hana to the north gate shuttle,** with the campus lamps waking ahead of them. This is the lamp plant (15, item 7).
+- [x] **Ends** late that night, when his storage request changes from *pending* to *opened*.
+- [x] **Gino is a slim brown bear,** not tall, in an apron and a hat over his ordinary clothes. He should not take up much room or attention.
+
+**Slips found in the brainstorm**
+- [x] *"Thirty-one hours remaining"* → about thirty-seven at nine in the evening, if he filed mid-morning; recount for the hour of the last scene
+- [x] *"The border is load-bearing"* and *"a load applied to a structure"* → retired word; new jokes
+- [x] *"The keycard system"* at the tower → his tag
 
 **Keep:** Hana winning the argument about the gelato.
 
@@ -141,6 +183,7 @@
 - [ ] *Three days* since the Network meeting becomes **two.** (Calendar, Section 2)
 - [ ] **No forearm devices:** the containment team's modified collars carry the image. (14b)
 - [ ] The mezzanine suite here is the right one for the whole book. (2k)
+- [ ] **One line: this Wednesday was the next Gino's dinner,** promised in Chapter 2 (*"Same time next week"*), and the evacuation takes it. (author, December 31, 2026)
 - [ ] Northcourt for Silas's building; Marcus's friend stays in Building A. (S1)
 - [ ] New species, and check the bodies: Marcus loses his wings and beak, Dex his wings. (2k)
 - [ ] Grows. (15, item 2)

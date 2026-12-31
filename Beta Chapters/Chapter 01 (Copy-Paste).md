@@ -163,7 +163,7 @@ A girl with her collar on the wrong way round. His mother's second job. Sixty gi
 He looked over.  
 "The standard Director. It's sixty-four gigs, and it'll go to one-twenty-eight if you pay. What does the upgrade actually cost?"  
 "I don't know. A few hundred credits?" His brow creased. "It's not cheap. For most people it's, like, a term's worth of whatever they'd spend on anything that isn't food." He looked at me sidelong. "Why?"  
-"Because I have a priority line straight into the Network's resource division, and I've never once used it. I was so busy not using it that it never occurred to me to ask for something for anybody else. Not until Kevin stood in a courtyard and said it to my face."  
+"Because I have a priority line straight into the Network's resource division, and I've used it once in my life. For Hana's eyes. And then I was so busy not using it again that it never occurred to me to ask for anybody I don't eat lunch with. Not until Kevin stood in a courtyard and said it to my face."  
 He didn't answer right away. We passed under another tree, and a few loose leaves came down around us, and he walked through them without looking.  
 "You're going to try to get the caps raised."  
 "I'm going to file a formal request. They can't just send me a form letter and forget about it." I heard how certain I sounded, and kept going anyway. "And if they say no, I'll find Kevin's Director ID and pay for his upgrade myself. Anonymously. Him, and anybody else who's in the same spot."  
