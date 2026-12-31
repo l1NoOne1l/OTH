@@ -24,7 +24,7 @@
 **Not tied to one chapter yet**
 - [ ] **New Chapter 8: the house war** over the dish rack, in the first week with four people (16)
 - [ ] **New Chapter 9: the rain,** the whole Saturday from bakery to suite (2a, 16)
-- [ ] **New Chapter 11: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16)
+- [ ] **New Chapter 11: the gelato hunt,** ending beside Almsgate Gardens; he asks them to keep Landing Day free (16). **He follows the clues Hana gives in Chapter 2:** one true (an iron gate), two that mislead him
 - [ ] **New Chapter 4: the list,** Silas buying upgrades for strangers; Hana calls him on it (16)
 - [ ] **New Chapter 6: the Standard day,** Aiden joins in; Silas deletes the photo for good (16)
 - [ ] **After the tear:** Aiden has his own copy of that photo; place it with the author (16)
@@ -103,6 +103,23 @@
 - [ ] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
 - [ ] The street guitarist is *she*, then *he* → *She* *(17c)*
 
+**Brainstorm picks (author, December 31, 2026)**
+- [ ] **Title: *Double Order*.** Gino's knots, Kevin's doubled storage, and two secrets.
+- [ ] **Opens on the purchase, at lunch,** with Aiden two seats away. The question under the evening is whether Silas will tell them.
+- [ ] **The observatory at about half its length,** built on why he has avoided Earth for two years. New: a sign-up sheet by the door, booked weeks ahead, without his name on it.
+- [ ] **Thin spots:** the tower landing gets the full scene; the rest get a line or two. Every place stays, because Chapter 3 lists them. Hana catches him staring at the lamppost shadow and he lies.
+- [ ] **At the table:** Hana keeps count of the knots; the gelato clues; the beach, now thirdhand; Aiden steals off Silas's plate and nobody remarks on it; Hana asks about Kevin and Silas puts her off until Chapter 3.
+- [ ] **The gelato clues:** Hana remembers very little of what was around the shop. An iron gate is the true one; two more mislead Silas in V9's Chapter 11.
+- [ ] **The guitarist:** Silas's fingers find the chord shapes against his leg. This plants that he can play. **Do not mention Aiden's grandmother's song here;** it belongs to the hotel guitar.
+- [ ] **All three walk Hana to the north gate shuttle,** with the campus lamps waking ahead of them. This is the lamp plant (15, item 7).
+- [ ] **Ends** late that night, when his storage request changes from *pending* to *opened*.
+- [ ] **Gino is a slim brown bear,** not tall, in an apron and a hat over his ordinary clothes. He should not take up much room or attention.
+
+**Slips found in the brainstorm**
+- [ ] *"Thirty-one hours remaining"* → about thirty-seven at nine in the evening, if he filed mid-morning; recount for the hour of the last scene
+- [ ] *"The border is load-bearing"* and *"a load applied to a structure"* → retired word; new jokes
+- [ ] *"The keycard system"* at the tower → his tag
+
 **Keep:** Hana winning the argument about the gelato.
 
 ## Chapter 3 (V9: Chapter 3)
@@ -141,6 +158,7 @@
 - [ ] *Three days* since the Network meeting becomes **two.** (Calendar, Section 2)
 - [ ] **No forearm devices:** the containment team's modified collars carry the image. (14b)
 - [ ] The mezzanine suite here is the right one for the whole book. (2k)
+- [ ] **One line: this Wednesday was the next Gino's dinner,** promised in Chapter 2 (*"Same time next week"*), and the evacuation takes it. (author, December 31, 2026)
 - [ ] Northcourt for Silas's building; Marcus's friend stays in Building A. (S1)
 - [ ] New species, and check the bodies: Marcus loses his wings and beak, Dex his wings. (2k)
 - [ ] Grows. (15, item 2)
