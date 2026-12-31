@@ -51,6 +51,7 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 | **Hollis** | Steward of the Sheds (the workshops) | Writes *first aid by peer* in the log; has seen healing twice. |
 | **Wren** | First-year who cut her palm in the Sheds | The cut, the cold fingers. |
 | **Emery** | One of the two bodyguards who stood at Silas's lifts | The dark coats at the lifts; *the one Kevin never got the name of.* |
+| **Kael** | Student in Silas's Void class | A slender snow leopard, second row, hoping not to be called on; a gentle blue thread. |
 | **Ebon** | Void professor who knows something and has not reappeared | Absence; *on leave, no return date.* |
 
 ## Thornfield and the city (Home)

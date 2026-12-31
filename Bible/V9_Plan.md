@@ -37,7 +37,7 @@
 ## 1. What V9 is
 
 - **The hybrid plan (Bible v19).** Chapter One was rewritten first as the cinematic test case. Sections VII-c (Cinematic Rules) and VII-d (Voice Privileges) apply to every new chapter from then on. **The full V9 cinematic pass across the manuscript is deferred until the draft is complete.**
-- **Chapter One V9: DONE** (~9.0k, in `Chapters/Chapter 01.md`). Ends on a joke and a late laugh. **RULED:** its heading becomes `# Chapter One — Face Down` (14c). **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
+- **Chapter One: APPROVED for V9** (*Face Down*, ~10.2k, `Chapters V9/Chapter 01.md`, December 31, 2026). The rest of this item is about the earlier cinematic version, in `Chapters/Chapter 01.md`. Ends on a joke and a late laugh. **RULED:** its heading becomes `# Chapter One — Face Down` (14c). **Revisit it once more for Section 3** (relationships over biography): the attachment notes suggest that some of the room cut from Director and setting explanation should go to Silas with Aiden, Hana or Kevin.
 - **Standing protocol for the pass** (Bible, *Novel Revision Protocol*): every scene gets the expansion treatment, **growth only where the V9 length policy allows it (Section 15, item 2; the old +50–90% benchmark is retired)**, ~~dialogue preserved verbatim~~ (replaced for V9, next bullet), one chapter per step, Beta first, author approval before promotion.
 - **RULED (author, December 28, 2026): Claude makes every change in the V9 rewrite, dialogue included.** Some V8 slips happened because a suggested line was left for the author to add by hand and was forgotten. From now on nothing is left that way.
   - **This replaces every older note in this plan, the patches and the banks** that says a line is *"the author's to write"* or *"to edit by hand,"* or marks an edit **D**. Claude writes those lines into the chapter.
@@ -871,6 +871,8 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 | 53 | V8 Chapter 48 |
 
 **Until a chapter is rewritten, the plan, the calendar and the lists keep using V8's numbers.** The change list shows both. **Watch out:** from Chapter 5 on, a V9 number and the same V8 number are different chapters.
+
+**WHERE THE PASS STANDS (December 31, 2026):** the Prologue and Chapter 1 are approved. **Chapter 2 is next.** One pull request per chapter.
 
 **HOW THE PASS RUNS (ruled December 29, 2026).**
 
