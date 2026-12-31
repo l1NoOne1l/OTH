@@ -51,7 +51,7 @@
 - **Where the reader learns it:** one line in V9 Chapter 1 (done); the blind weeks at Gino's in Chapter 2; the letter in Chapter 4.
 - **What Silas gets wrong with Kevin:** he asked Hana first, and he never asks Kevin.
 
-**When.** All three met in the timetable queue on the first morning of first year (V8 Ch36:230, Ch41:241), and nothing there gives Hana implants. By the autumn of second year she has them (Ch34). So the accident falls between the two. *Spring of first year is suggested and waits for the author.*
+**When.** All three met in the timetable queue on the first morning of first year (V8 Ch36:230, Ch41:241), and nothing there gives Hana implants. By the autumn of second year she has them (Ch34). **The accident is in the spring of first year** (author, December 31, 2026), and she has the implants by the end of that year.
 
 **Lines this changes (V8 numbers)**
 - [ ] Ch3, Ch4: Silas has never reached out to the Network since the collar → once before, for Hana
