@@ -16,11 +16,11 @@ The carpet was warm. It was heated from beneath, a feature I had never asked for
 
 "Sensitivity detected," the Director said through the room's speakers. "Brightening lights to fifty percent."
 
-It smelled of lavender in there, from the diffuser. I stopped at the sink, and a mirror surfaced out of the tile to meet me, and the face in it was not my best. I was twenty-one, and most days I felt older than that. My fur is cream, ordinarily sleek, and it had come through the night as a disaster: tufts standing on end round the ruff of my neck, a crease down one cheek from the pillow, and the dark purple hair on top of my head flattened on one side and vertical on the other. The purple markings along my muzzle and ears made me look, before breakfast, like somebody who had fallen asleep on wet ink. The eyes were violet, and at present also red. My mother has the same markings and has never once looked like this in her life.
+It smelled of lavender in there, from the diffuser. I stopped at the sink, and a mirror surfaced out of the tile to meet me, and the face in it was not my best. I was twenty-one, and most days I felt older than that. My fur starts out cream, over the cheeks and the throat and all down the front of me, and then it turns. It goes dusky along the muzzle and at the roots of the ears, cream into lilac into violet, with no line anywhere that you could put a finger on, and by the tips of the ears it is a purple so dark that it passes for black in a bad light. My hair is that color all the way through. My tail does the whole thing backward, purple from the base and pale cream at the tip, as though I'd been dipped at both ends. I was born like that, and on a good day it looks as if somebody had taken trouble over it. This morning the ruff of my neck was standing up in tufts, there was a crease down one cheek from the pillow, and my hair was flat on one side and vertical on the other. The eyes were violet, and at present also red. My mother has the same coloring and has never once looked like this in her life.
 
 "Don't," I told it, and splashed cold water on my face.
 
-The shower was already warm. The Director had timed it, as it timed everything, and I stood under it longer than I needed to. It was one of the few places on the planet where nothing was watching me, or at least where I could pretend that nothing was.
+The shower was already warm. The Director had timed it, as it timed everything. I worked a palmful of citrus shampoo into the ruff of my neck, and then down my chest and arms, and then, because there is no quick way to wash a tail, stood there wringing lather through it a handful at a time until the whole stall smelled of oranges. It ran off me in long white ropes and went away down the drain. I stayed under the spray after it had run clear. It was one of the few places on the planet where nothing was watching me, or at least where I could pretend that nothing was.
 
 "Would you like me to prepare your uniform?" the Director asked.
 
@@ -378,7 +378,7 @@ The plaza was filled past its edges, children up on their parents' shoulders, ev
 
 And then a leaf stopped.
 
-High up over the plaza, one of them simply halted and hung there, and a sound went through all those thousands of people at once. It began to rise. Out of the sky, from a source no one has ever traced, the Ray came down to meet it, a beam of blinding gold that struck the leaf and turned every face in the plaza the same color for the space of one held breath. The purple burned off it. What was left was a gold I have never seen since, alive and glittering, with whole galaxies turning over in the grain of it.
+High up over the plaza, one of them simply halted and hung there, and a sound went through all those thousands of people at once. It began to rise. Out of the sky, from a source no one has ever traced, came the Empowering Light Ray. That's its name in the schoolbooks. I had colored it in with a yellow crayon when I was seven. Everybody around me just screamed, "The Ray!" and it came down to meet the leaf, a beam of blinding gold, and struck it, and turned every face in the plaza the same color for the space of one held breath. The purple burned off it. What was left was a gold I have never seen since, alive and glittering, with whole galaxies turning over in the grain of it.
 
 That much, people had at least heard of.
 
@@ -386,7 +386,15 @@ Then the gold went dark. It folded inward and deepened, purple coming up through
 
 They backed away from me. That's the part I still dream about. They were ordinary people, somebody's aunt, a man with a bag of roasted nuts, and they saw where it was going and they pulled in their children and backed away, until I was standing by myself in a small clearing of bare stone with my hand held up in front of me. I did not remember lifting it.
 
-It hurt. The girl by the fountain had laughed, and I stood there while a cold went up my arm and into my chest and kept on going, hollowing out a space in me and moving into it. I remember the Network officials, who arrived faster than the doctors did. I remember the word *Void*, said in a room I wasn't supposed to be able to hear into, and the purple glow on the backs of my own hands, and somebody asking whether it could be switched off. They took my collar that same week, the blue one I'd worn since I was ten, with a chewed place on the strap from exam season. I never found out where it went. The one they fastened on instead lit up with a single line of gold text.
+It hurt. The girl by the fountain had laughed, and I stood there while a cold went up my arm and into my chest and hollowed out a space there, under the sternum, and moved in. It got into my blood. I could feel it go round, a beat behind my own pulse, out to the fingertips and back. I remember the Network officials, who arrived faster than the doctors did, and three days of tests, and a voice on the far side of a door that somebody had forgotten to close.
+
+"It's Void," the voice said. "It's all through him. It's in his blood." And then, after quite a long time, "It ought to be killing him."
+
+It never has. It has been in there ever since, going round.
+
+The glow I found on my own. On the fourth night, when they had finally left me alone in a room, I tried to lift a glass of water off the table, because I had been given magic and nobody had let me use any. The white came up over my hand just as it does in the pictures, and the wall behind me went purple. I thought that I'd set something on fire. It was coming off me, off every hair, the same dark purple the leaf had been, and when I put the glass down in a fright it sank, and went on sinking, until there was only a faint light lying close along my fur, and there it stopped. I waited for it to go out. I held my breath, as if that might help. My parents gave me the purple in my fur, but this was the leaf's, and it has never gone out, and it still jumps whenever I cast.
+
+They took my collar that same week, the blue one I'd worn since I was ten, with a chewed place on the strap from exam season. I never found out where it went. The one they fastened on instead lit up with a single line of gold text.
 
 *You will be the pinnacle of something.*
 
