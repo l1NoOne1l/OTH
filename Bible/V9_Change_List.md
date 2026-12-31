@@ -761,6 +761,8 @@
 - [ ] **The warming is red-gold.** (14b)
 - [ ] Silas sees the soldiers' small magic and wonders. (2l)
 - [ ] *East and a little north*. (S16)
+- [ ] **The hotel is not at the cliff.** Line 226, *"at the place where the city stopped and the cliff began and the sea lay flat and bright behind it"* → *"out at the northwest edge, where the city stopped"*. Line 89 stays. (14b, S16; log 1.26)
+- [ ] **Ask the author:** Voidheart looks *"east, toward the sea"* (line 264), but the sea is in the south. (14b)
 - [ ] *Mr. Vossworth*, twice. (2h)
 - [ ] *Fox*, not *white fox*. (2i)
 
