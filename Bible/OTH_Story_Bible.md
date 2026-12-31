@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v37
+# ON THE HORIZON — Story Bible v38
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v37 (December 31, 2026, at the author's request):** **V9 Chapter One, *Face Down*, is approved** (`Chapters V9/Chapter 01.md`, ~10.2k), and the Prologue now names the **Empowering Light Ray**. Section 0-c has the new canon: Silas's blended coloring, Void in his blood, how he found the glow, **Nature's Blessings**, how casting looks, and what Chapter One put on the page. **`Bible/V9_Character_Sheet.md` is locked.** Chapter Two is next.
 
 **What changed from v36 (December 29, 2026, at the author's request):** **The V9 rewrite has started.** The **V9 Prologue is approved** (`Chapters V9/00a-prologue.md`): the message a Director shows a child who puts it on for the first time. New canon from it: **a Director is issued on the tenth birthday**, and **overusing magic is what wears reality thin**, which V8 said only in its old Prologue. Also recorded: **53 chapters** with five new ones before the tear, the `Chapters V9/` folder, the order of the pass, and **four new Google Docs**.
 
@@ -59,13 +61,13 @@
 
 *Added in v24 so a fresh conversation can pick up without rereading the whole manuscript. **Rewritten after the Epilogue (December 2026): the V8 draft is complete.***
 
-- **V8 is finished.** Every chapter, from the front matter through **Chapter 48** and the **Epilogue**, is written, accepted and in `Chapters/`. `Beta Chapters/` is empty. There is no next chapter on the runway: **Section 0-b is complete**, and **Section VI (threads) now carries every thread's state at the end of V8**, marked CLOSED or OPEN.
+- **V8 is finished.** Every chapter, from the front matter through **Chapter 48** and the **Epilogue**, is written, accepted and in `Chapters/`. `Beta Chapters/` holds only the V9 drafts. There is no next chapter on the runway: **Section 0-b is complete**, and **Section VI (threads) now carries every thread's state at the end of V8**, marked CLOSED or OPEN.
 - **Where the story ends.**
   - **Home timeline:** through **Wednesday March 21st, 2810** (Chapter 48, *Kellow*). Silas is home and recovering (still on a stick; his Void and Rook both back and unchanged). He and Aiden are together, and his mother knows. He visited his parents in **Kellow** with Aiden (*"Coming again in April"*) and kept **Lucas's map**, choosing not to ask for one more opening (*"it'd be for one"*). The Network has begun **sealing the tear sites, starting with Fell Street**. **Naomi** keeps the Office with a supervision requirement to June. **Aiden's** welfare flag stands with Fell Street noted, to be reconsidered in April, and he has asked on the minute to be trained in healing (a retired healer off the medical boats is waiting for his message). **Hana's** left array is reseated; she has plain sight only while the arrays relearn each other (quarter by about the end of March). **Kevin** gave the docker's coat back to Delia to mend, and Marcus knows everything. **Theo** is home on Thornfield with the household's apron and his father's collar. The book proper ends on Theo: *"Do you think Luna knows we got home?"*
   - **Barren timeline:** through **Day Twenty-Six** (the Epilogue, *The Ones Who Wait*, Luna's POV). **Scarlett and Lucas believe Silas died; Luna refuses to decide.** All three are injured. Word that *somebody came for them* has spread through Greave, and about fifty people are waiting at **Ferrow Halt** with things for the people they lost. The book ends on a cliffhanger: *"How many can you take?"*
 - **The contradiction handed to whatever comes next:** the Home side, having done one rescue, has decided the doors are too dangerous to keep open; the Barren side, having watched it, has just learned that someone can come for the missing.
 - **Open, by design:** ~~standalone or series~~ (**ruled: a series; V9 is book one,** Section 0-c); the household's fate; Voidheart after the climax (she watched him go and did nothing); the Ferrow Halt crowd; **how time runs between the sides** (Ost's two measurements disagree, and he asked that it be left a question); whether a door can open onto the same time twice; Lucas's map; the leaf's reserved functions; Ebon; who withdrew the Network detail on December 3rd; the harp woman; Luna's depot and the Order's four-year-old description of her; the informant at Greave.
-- **V9, the full-manuscript rewrite, is under way.** The Prologue is approved; Chapter One is next. Approved V9 chapters go in **`Chapters V9/`**; V8 stays untouched in `Chapters/`. **From Chapter 5 on, a V9 number and the same V8 number are different chapters:** the table, the order and the checkpoints are in `Bible/V9_Plan.md`, Section 16. **Read Section 0-c first: it is the canon for V9.** Everything planned for it lives in **`Bible/V9_Plan.md`**, including the one-month calendar shift, the Christmas confession scene, the photographs of the household, the character redesigns, and the banked continuity slips. Continuity patches waiting for rulings are in **`Patches/`** (for example `patch_wren_cut_v1.md`, the shear against the chisel).
+- **V9, the full-manuscript rewrite, is under way.** **The Prologue and Chapter One (*Face Down*) are approved; V9 Chapter Two is next.** Before drafting, read `Bible/V9_Character_Sheet.md` and the chapter's section of `Bible/V9_Change_List.md`, and read the finished V9 chapters in `Chapters V9/`. Approved V9 chapters go in **`Chapters V9/`**; V8 stays untouched in `Chapters/`. **From Chapter 5 on, a V9 number and the same V8 number are different chapters:** the table, the order and the checkpoints are in `Bible/V9_Plan.md`, Section 16. **Read Section 0-c first: it is the canon for V9.** Everything planned for it lives in **`Bible/V9_Plan.md`**, including the one-month calendar shift, the Christmas confession scene, the photographs of the household, the character redesigns, and the banked continuity slips. Continuity patches waiting for rulings are in **`Patches/`** (for example `patch_wren_cut_v1.md`, the shear against the chisel).
 - **New canon from the last chapters worth knowing:** the city has a **protective dome** (a faint sheen from outside, a soft give at the back of the ears at the edge; it is why the Barren City fared better, and the heatwave weakened it). The **Elect car** has a faint pale yellow shield (v35; Ch48 still says white, see the spell-color patch) and blackout windows. **Silas's parents:** Edwin Northcott (cloth stall in the fourth-tier covered market) and his mother (unnamed), retired to Kellow on the market's fund. Full detail is in the chapter map and runway rows for Chapters 43 to 48 and the Epilogue.
 - **The benchmark chapter is Chapter Twenty-Nine** (`Chapters/Chapter 29.md`) for density, dialogue under pressure, and how the everyday magic and recurring objects are handled.
 - **Read before any new drafting or revision:** Section 0 (chapter map), the runway rows for the chapters involved, the relevant side of Section II, the Section III entries for everyone on the page, and Sections VII through VII-e (rules). For anything set after the end, read `Chapters/Chapter 48.md` and `Chapters/Epilogue.md` in full. **Follow `Bible/Thinking_Phase.md`** for brainstorming.
@@ -234,8 +236,9 @@ The numbering shifted when Theo's arrival was split and a Hana chapter was inser
 **How to use this section.** The chapters in `Chapters/` are still V8, and most of this Bible describes V8. **When writing or checking V9, this section wins** over any entry that disagrees. When checking a V8 chapter as it stands, use the older entries. This section holds the *facts*; scene plans and fix lists are in `Bible/V9_Plan.md` (section numbers in brackets). As each chapter's V9 version is approved, fold its facts into the main entries.
 
 ### People
-- **Silas Vossworth** (V8: Northcott) [2i]. A **cream fox** with dark purple hair, ear and muzzle markings, a purple tail with a cream tip, and violet eyes; a black jacket with glowing purple lines, black trousers, a belt, dark bracers and greaves. **Born with the fur; both parents have it.**
-  - **The glow** is separate and came at sixteen, with the leaf. Purple, faint at rest and casting no light, brighter with harder magic. His parents do not have it. Not mentioned before the gold-collar reveal. Almost gone in the hospital, then slowly back. A spell keeps its own color.
+- **Silas Vossworth** (V8: Northcott) [2i]. A **cream fox** with dark purple hair, ear and muzzle markings, a purple tail with a cream tip, and violet eyes. **The colors blend:** cream on the face, throat and front turns gradually through lilac and violet to a purple that is nearly black at the tips of his ears. He wears a black jacket with glowing purple lines, black trousers, a belt, dark bracers and greaves. **Born with the fur; both parents have it.**
+  - **The glow** is separate and came at sixteen, with the leaf. Purple, faint at rest and casting no light, brighter with harder magic. His parents do not have it. Not mentioned before the gold-collar reveal. Almost gone in the hospital, then slowly back. A spell keeps its own color. He found it on his fourth night with magic, lifting a glass of water in secret: it flared, sank, and never went out.
+  - **Void is in his blood,** since the leaf. He overheard someone say *"It ought to be killing him."*
   - **The name:** a rich ancestor chose it because *Voss* is German for fox. A few generations later the family lost everything but the name, and **nobody agrees how; it stays a mystery.** Strangers hear old money. Aiden learns the truth in the rain scene; his butler voice becomes a shared habit.
   - **His parents** are Edwin and his wife, now **Vossworth.** They learned his heart had stopped from a copy of the waived hospital bill [17h].
   - He **felt the tear coming** and told nobody; no one learns this in V9 [3, item 7]. He loved Aiden from near the beginning.
@@ -254,6 +257,8 @@ Everything moves back **exactly 28 days, so weekdays do not change.** The full t
 
 ### How the world works
 - **A Director is issued on the tenth birthday.** The child puts it on, and the Director itself speaks to them (the Prologue). It comes off for a bath and for sleep. Silas already had a blue one when the gold replaced it at sixteen.
+- **Nature's Blessings** are the world's natural wonders that nobody made. The Tree is one, and the **Empowering Light Ray** is another. Say the Ray's full name first, then *the Ray*. Use the term lightly.
+- **How casting looks (author's reference photos).** Light lies over the caster's hands and forearms like a translucent second skin, brightest along the fingers. It starts white with faint shifting colors in it, then takes the spell's color. **Void** is a round black center with a dark violet rim, drinking and bending the light, inside a bright tangle of white and violet filaments that throws thin rays.
 - **Overusing magic wears reality thin.** Each spell costs the air a little; where too much is cast for too long, spells fail, the air turns cold, shadows point the wrong way, and in the end it tears. **What the public is told is only that *"magic makes the air tired"* and that a closed area is resting.** V9's Chapter 3 says the rest aloud.
 - **Time matches on both sides until someone forces a door.** Natural tears keep step; Ione's forced opening made the clocks slip. **Ada Fenn's watch stays unexplained** [2f].
 - **When someone is taken, every object leaves one small slip** in the records. Records go back to **2652.** Ada is the **eighth** case checked, Silas the **ninth** [17e].
@@ -277,6 +282,19 @@ Everything moves back **exactly 28 days, so weekdays do not change.** The full t
 ### Places at home
 - **The suite** is the whole top floor of Northcourt (never *Building A*): a double-height hall with a glass wall and a mezzanine. Kevin, Dex and Silas sleep on the ground level, Marcus above. One bathroom for four. Kevin's chair stood at the shared table [2k, 14a].
 - **The dome** is known on both sides before the climax [2d].
+
+### On the page in V9 Chapter One
+*What later chapters can lean on, or must not contradict.*
+- **Kevin** is not usually loud; the speech was practiced and came apart at **his sister's tenth birthday, the day she got her Director.** Those are the photos he deleted. His mom works two jobs.
+- **Marcus** bought the round. After Silas erased Kevin's cup, he folded the empty drinks carrier into his pocket and nodded to Silas. **Dex** was there, silent.
+- **Silas has not apologized.** Aiden told him he could just say sorry; he said *"I could,"* and left it. He has told Aiden he will file the storage request, and that if it is refused he will pay for Kevin's upgrade anonymously. He has never used his priority line before.
+- **The french toast bet:** Hana ruled it a dessert, so **Aiden owes a month of garlic knots at Gino's.** Her evidence came from the kitchen drone's public nutrition log.
+- **Hana** catches the door before it bangs, says *"Just in time!"* six minutes early, and gave Silas a cereal bar.
+- **The name:** Silas's father sold cloth in the fourth-tier market under it for thirty years. **Aiden does not know the butler voice stings**; Silas has not told him, because then he would stop.
+- **His blue collar** was taken at sixteen, and he never found out where it went.
+- **The suite:** he has lived in the walled-off corner of the top floor of Northcourt for about two years, **since he started at the Academy.**
+- **Planted:** the resuscitation debt headline, the thin spot near the practice courts and another in the Arcane Theory corridor, the door tag plates, and the no-casting rule on the Spine. **The campus lamps still need a place.**
+- **The wall** in Arcane Theory carries Void, Sunbeam, Glitch and Ascension. Students touch the other three for luck, never Void.
 
 ### The shape of the book
 - **53 chapters,** plus the Epilogue. The book opens with the Prologue, then the renamed *View Into the Future*, then Chapter One. **The tear is V9's Chapter 12.** New before it: the list (4), the Standard day (6), the house war (8), the rain (9), the gelato hunt (11). New near the end: Christmas (49). V8's Chapters 10 and 11 are joined [16].
@@ -1263,4 +1281,4 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 
 ---
 
-*End of Story Bible v37.*
+*End of Story Bible v38.*

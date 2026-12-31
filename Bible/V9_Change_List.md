@@ -31,7 +31,7 @@
 - [ ] **Thin the guilt** in V8's Chapters 1 to 5, so these two chapters carry it (16)
 - [ ] **After the tear:** Kevin finds the dish rack loaded wrong, with nobody to argue with (16)
 - [ ] The bed motif and the pre-tear routines (4)
-- [ ] The tag plates, the campus lamps and the no-casting rule on the Spine, before the tear (15, item 7)
+- [ ] The campus lamps, before the tear (15, item 7). *The tag plates and the no-casting rule on the Spine are in V9 Chapter 1.*
 - [ ] The night porter at Northcourt, who notices Silas has not come back (15, item 7)
 - [ ] Landing Day, mentioned once before the tear (2e)
 - [ ] **New Chapter 49: Christmas.** Hana's point of view, the gelato, the eleven minutes (2e)
@@ -82,7 +82,7 @@
 - [x] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
 - [x] Kevin's cup is plastic, then paper → Plastic *(17c)*
 
-*Beta written December 29, 2026: `Beta Chapters/Chapter 01.md`, waiting for the author.*
+***Approved December 31, 2026:** `Chapters V9/Chapter 01.md`.*
 
 ## Chapter 2 (V9: Chapter 2)
 
@@ -98,7 +98,7 @@
 - [ ] **Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2).** The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays *(17c, 1)*
 
 **Small slips**
-- [ ] *"The first one all day"* of Silas's laughs; he laughed in class in Ch1 → The first real one *(17c)*
+- [ ] *"The first one all day"* of Silas's laughs; in V9's Ch1 he laughs twice in class and smiles most of the way there → cut the count, or make it the first since Kevin that comes easily *(17c)*
 - [ ] He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) → What he hides is that he has already done it *(17c)*
 - [ ] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
 - [ ] The street guitarist is *she*, then *he* → *She* *(17c)*
