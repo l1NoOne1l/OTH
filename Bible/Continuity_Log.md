@@ -184,6 +184,21 @@ Nothing was reported.
 - `Chapters/Chapter 31.md` (Days Twenty-Two to Twenty-Three): Scarlett writes it.
 - Suggested fix: *"where it had been for three days"* or *"since before the walk"* (narration). Fix it together with 1.19.
 
+### Check of December 26, 2026 (the V9 rulings on PR #77)
+
+*The checks of December 18 to 25 are not yet entered in this log.*
+
+**1.26 The hotel at the cliff.** Status: **Resolved** (author: "Fix both slips," December 26, 2026; added to the S16 change list in `Bible/V9_Plan.md`, 14b).
+- `Bible/V9_Plan.md`, 14b (S16 ruling): *"The hotel is in the northwest of the city, in Barren Thornfield beside Gino's."*
+- `Chapters/Chapter 35.md`, line 226: the hotel is *"at the place where the city stopped and the cliff began and the sea lay flat and bright behind it."*
+- `Bible/Skyview_Setting_Detail.md`, 1.3: *"South: the sea."*
+- Fix: in V9, Ch35 line 226 becomes *"out at the northwest edge, where the city stopped"* (narration). Ch35 line 89 and Ch37 line 65 stay.
+
+**1.27 The setting file's compass.** Status: **Resolved** (author, the same message; the setting file is changed).
+- `Bible/V9_Plan.md`, 14b (S16 ruling): *"the center lies east and a little south of the hotel,"* a short walk from the ruined Academy.
+- `Bible/Skyview_Setting_Detail.md`, 1.3, before the fix: *"North: the Academy,"* with the core at the center.
+- Fix: the compass now reads *"Northwest: the Academy,"* with the core east and a little south of it.
+
 ---
 
 ## 2. Name clashes (cast name pass, December 11, 2026)

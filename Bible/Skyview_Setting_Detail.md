@@ -46,12 +46,12 @@ Tiers are **numbered downward from the core** (Ch38: the market's evacuation str
 
 ### 1.3 A working compass
 
-The chapters do not always agree on directions (**[Flag S12, S13, S16]**). This is the reconciled map adopted for drafting. Lines that contradict it are listed in the patch for V9.
+The chapters do not always agree on directions (**[Flag S12, S13]**). This is the reconciled map adopted for drafting. Lines that contradict it are listed in the patch for V9. **S16, the Barren City compass, is ruled (author, December 26, 2026; `Bible/V9_Plan.md`, 14b):** the center lies east and a little south of the hotel, and this compass is turned to match. The two timelines share it.
 
 - **South: the sea.** The tiers step down to the water in the south (Ch25, Ch29, Ch35). The cliff, the glass barrier, the Cormorant and Fell Street are along the southern seafront.
 - **The harbor** lies where the river reaches the sea, toward the east end of the seafront: the Office map puts Thornfield "a long way east" of Fell Street (Ch24), barges come "up from the east" on the river (Ch46 Beta), and the Mole and the harbor mouth can be seen from the high ground of the north side (Ch32). **[New]** (placement only).
 - **The center: the core** on its rise, with the cut and the civic square on its west side (Ch35, Ch37).
-- **North: the Academy** "on the high ground of the north side" (Ch24), "the Academy hill" (Ch33). It stands on a **high shoulder above the river gorge**, and the river runs along the foot of its wall (Ch26). It is the outermost ring of the central city. The Prologue's "lowest tier" survives in that sense, but nothing is below it except the river. **[New]** (reconciliation; Prologue/Ch1 wording is **[Flag S12]**).
+- **Northwest: the Academy** "on the high ground of the north side" (Ch24), "the Academy hill" (Ch33). It stands on a **high shoulder above the river gorge**, and the river runs along the foot of its wall (Ch26). It is the outermost ring of the central city. The Prologue's "lowest tier" survives in that sense, but nothing is below it except the river. **[New]** (reconciliation; Prologue/Ch1 wording is **[Flag S12]**). The chapters' *"north side"* means this northwest quarter of the city. **The core lies east and a little south of it** (S16 ruling, December 26, 2026), so a walk from the Academy to the center goes east, past the civic square first and on to the towers.
 - **Thornfield** spreads downhill from the Academy's east gate toward the river (Ch26, Ch28). **[New]** (the east gate is downhill).
 
 ### 1.4 Weather, light and seasons
@@ -133,7 +133,7 @@ The chapters do not always agree on directions (**[Flag S12, S13, S16]**). This 
 ### 3.1 At a glance
 
 - **What it is:** "the most prestigious magical academy on the planet" (Ch12), drawing students from across Areth (Ch5). A magical campus **for two hundred years** (Ch14). People call it "the university" in passing (Ch24, Ch28). The colors are **silver and blue** (Ch4, Ch6). The crest is a **stylized tree inside a ring of arcane sigils** (Ch1).
-- **Where it is:** the high ground of the north side (section 1.3). **You can see the Tree from every window on campus** (Ch38), and the central spires are always visible (Prologue).
+- **Where it is:** the high ground of the north side, in the northwest of the city (section 1.3). **You can see the Tree from every window on campus** (Ch38), and the central spires are always visible (Prologue).
 - **What it is built of:** two ages of building. The **old core** is stone, "Gothic spires" (Prologue, Ch2): Arcane Theory with its carved oak doors, the Astronomy tower (first decade of colonization), the biology wing, the old residence blocks, and the brick Sheds. Silver-green moss grows on the old buildings (Ch2). The **newer buildings** are **pale composite** (Ch24, Ch28), designed to match the old ones with a manufactured antique look (Ch2), and some Network buildings have **self-cleaning surfaces** (Ch2). Thornfield's brick starts where the composite stops (Ch28).
 - **Perimeter:** an **Academy wall** that meets the river on a long curve, with the river road running along its foot on a shelf above the water (Ch26). There are two gates, **north** and **east** (3.3). The Prologue's "authorized keycards" become **authorized Director tags** in V9 (**[Flag S9]**).
 
@@ -848,7 +848,7 @@ Small places added at the author's invitation ("libraries, stadiums, parks"). No
 
 ## 13. The Barren City (3307): the same ground, five hundred years on
 
-The Barren chapters are Skyview in ruin, so they double as a second survey of the same map. The directions there are the least settled in the manuscript (**[Flag S16]**).
+The Barren chapters are Skyview in ruin, so they double as a second survey of the same map. **The compass was ruled on December 26, 2026** (S16; `Bible/V9_Plan.md`, 14b): the hotel is in the northwest of the city, in Barren Thornfield beside Luca's (Gino's in V9), a short walk from the ruined Academy, and the center lies **east and a little south** of it, with the civic square first on the way in and the towers beyond it at the far east. Lines in the Barren chapters that disagree are on the ruling's change list for V9.
 
 ### 13.1 The hotel ("HOME")
 
