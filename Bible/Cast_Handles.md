@@ -58,7 +58,7 @@ This file is about **how a reader recognizes someone on the page**, not about ca
 
 | Name | Who they are to the reader | Handle to use on return |
 |---|---|---|
-| **Gino** (V9; V8: Luca) | Owner of Gino's, the friends' pizza place | A slim brown bear, not tall, in an apron and a hat; working the dough; never writes an order down. | Design by the author, December 31, 2026. Keep him small on the page. |
+| **Gino** (V9; V8: Luca) | Owner of Gino's, the friends' pizza place | A slim brown bear, not tall, in an apron and a hat; working the dough; never writes an order down. Keep him small on the page. (Author, December 31, 2026) |
 | **Samuel Vulpes** | Theo's father, the baker | Flour to the elbows; the thin scarf where his collar was; *cold one*. |
 | **Marisa Vulpes** | Theo's mother | The tea towel she is not using; a hand flat on an arm. |
 | **Clara Vulpes** | Theo's eldest sister, 19 | Closes her eyes at Theo's name; the van's rattle. |
