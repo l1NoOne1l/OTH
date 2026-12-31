@@ -13,7 +13,7 @@ You might feel the car lean when it goes through a crossing. Some people shut th
 **THE TREE**  
 Once a year, the big Tree in the middle of the city lets go of its leaves. That's called the Season of Choosing. I'll remind you the day before, so you can get a good spot.  
 If a leaf lands on you, you'll have magic. Most people who are chosen get a little, and some get more. They're called the Blessed, and when they're old enough they all go to school at Eldergrove Academy.  
-Once in a very long while, a leaf stops falling and goes back up, and a light comes down and turns it gold. Whoever gets that leaf is called Empowered. They can do nearly anything.  
+Once in a very long while, a leaf stops falling and goes back up, and a light comes down and turns it gold. That light is called the Empowering Light Ray. Whoever gets that leaf is called Empowered. They can do nearly anything.  
 I can't tell you who the Tree will pick. Nobody can. I won't show it on your tag, either, so if it's you, you'll have to tell people yourself.  
 **WHEN THE AIR FEELS FUNNY**  
 Magic makes the air tired.  

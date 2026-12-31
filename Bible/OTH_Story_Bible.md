@@ -1,6 +1,8 @@
-# ON THE HORIZON — Story Bible v36
+# ON THE HORIZON — Story Bible v37
 
 *Living reference document for the novel. Updated to reflect the Barren City door-map chapter, the collar answer, and the start of the build phase on both sides.*
+
+**What changed from v36 (December 29, 2026, at the author's request):** **The V9 rewrite has started.** The **V9 Prologue is approved** (`Chapters V9/00a-prologue.md`): the message a Director shows a child who puts it on for the first time. New canon from it: **a Director is issued on the tenth birthday**, and **overusing magic is what wears reality thin**, which V8 said only in its old Prologue. Also recorded: **53 chapters** with five new ones before the tear, the `Chapters V9/` folder, the order of the pass, and **four new Google Docs**.
 
 **What changed from v35 (December 28, 2026, at the author's request):** **V9 canon is now in the Bible.** The new **Section 0-c** holds everything the author has ruled for V9, and it wins over any older entry that describes V8. Corrected in place, because they were wrong or are now settled: when the Tree died, the storage rule, the start year of the Office's records, what closes over when someone is taken, who withdrew the guards, what Rook is, that the book is the first of a series, and who changes dialogue in V9.
 
@@ -63,7 +65,7 @@
   - **Barren timeline:** through **Day Twenty-Six** (the Epilogue, *The Ones Who Wait*, Luna's POV). **Scarlett and Lucas believe Silas died; Luna refuses to decide.** All three are injured. Word that *somebody came for them* has spread through Greave, and about fifty people are waiting at **Ferrow Halt** with things for the people they lost. The book ends on a cliffhanger: *"How many can you take?"*
 - **The contradiction handed to whatever comes next:** the Home side, having done one rescue, has decided the doors are too dangerous to keep open; the Barren side, having watched it, has just learned that someone can come for the missing.
 - **Open, by design:** ~~standalone or series~~ (**ruled: a series; V9 is book one,** Section 0-c); the household's fate; Voidheart after the climax (she watched him go and did nothing); the Ferrow Halt crowd; **how time runs between the sides** (Ost's two measurements disagree, and he asked that it be left a question); whether a door can open onto the same time twice; Lucas's map; the leaf's reserved functions; Ebon; who withdrew the Network detail on December 3rd; the harp woman; Luna's depot and the Order's four-year-old description of her; the informant at Greave.
-- **What comes next is V9,** the full-manuscript pass. **Read Section 0-c first: it is the canon for V9.** Everything planned for it lives in **`Bible/V9_Plan.md`**, including the one-month calendar shift, the Christmas confession scene, the photographs of the household, the character redesigns, and the banked continuity slips. Continuity patches waiting for rulings are in **`Patches/`** (for example `patch_wren_cut_v1.md`, the shear against the chisel).
+- **V9, the full-manuscript rewrite, is under way.** The Prologue is approved; Chapter One is next. Approved V9 chapters go in **`Chapters V9/`**; V8 stays untouched in `Chapters/`. **From Chapter 5 on, a V9 number and the same V8 number are different chapters:** the table, the order and the checkpoints are in `Bible/V9_Plan.md`, Section 16. **Read Section 0-c first: it is the canon for V9.** Everything planned for it lives in **`Bible/V9_Plan.md`**, including the one-month calendar shift, the Christmas confession scene, the photographs of the household, the character redesigns, and the banked continuity slips. Continuity patches waiting for rulings are in **`Patches/`** (for example `patch_wren_cut_v1.md`, the shear against the chisel).
 - **New canon from the last chapters worth knowing:** the city has a **protective dome** (a faint sheen from outside, a soft give at the back of the ears at the edge; it is why the Barren City fared better, and the heatwave weakened it). The **Elect car** has a faint pale yellow shield (v35; Ch48 still says white, see the spell-color patch) and blackout windows. **Silas's parents:** Edwin Northcott (cloth stall in the fourth-tier covered market) and his mother (unnamed), retired to Kellow on the market's fund. Full detail is in the chapter map and runway rows for Chapters 43 to 48 and the Epilogue.
 - **The benchmark chapter is Chapter Twenty-Nine** (`Chapters/Chapter 29.md`) for density, dialogue under pressure, and how the everyday magic and recurring objects are handled.
 - **Read before any new drafting or revision:** Section 0 (chapter map), the runway rows for the chapters involved, the relevant side of Section II, the Section III entries for everyone on the page, and Sections VII through VII-e (rules). For anything set after the end, read `Chapters/Chapter 48.md` and `Chapters/Epilogue.md` in full. **Follow `Bible/Thinking_Phase.md`** for brainstorming.
@@ -251,6 +253,8 @@ Everything moves back **exactly 28 days, so weekdays do not change.** The full t
 - **Barren side:** day numbers do not change. Day Three and Day Four are the right subtitles for Chapters Eleven and Thirteen.
 
 ### How the world works
+- **A Director is issued on the tenth birthday.** The child puts it on, and the Director itself speaks to them (the Prologue). It comes off for a bath and for sleep. Silas already had a blue one when the gold replaced it at sixteen.
+- **Overusing magic wears reality thin.** Each spell costs the air a little; where too much is cast for too long, spells fail, the air turns cold, shadows point the wrong way, and in the end it tears. **What the public is told is only that *"magic makes the air tired"* and that a closed area is resting.** V9's Chapter 3 says the rest aloud.
 - **Time matches on both sides until someone forces a door.** Natural tears keep step; Ione's forced opening made the clocks slip. **Ada Fenn's watch stays unexplained** [2f].
 - **When someone is taken, every object leaves one small slip** in the records. Records go back to **2652.** Ada is the **eighth** case checked, Silas the **ninth** [17e].
 - **The guards:** nobody sent them home. The duty is tied to the collar and cancels itself when the collar goes silent. Naomi says so in Chapter Forty-Seven [17h].
@@ -274,13 +278,17 @@ Everything moves back **exactly 28 days, so weekdays do not change.** The full t
 - **The suite** is the whole top floor of Northcourt (never *Building A*): a double-height hall with a glass wall and a mezzanine. Kevin, Dex and Silas sleep on the ground level, Marcus above. One bathroom for four. Kevin's chair stood at the shared table [2k, 14a].
 - **The dome** is known on both sides before the climax [2d].
 
+### The shape of the book
+- **53 chapters,** plus the Epilogue. The book opens with the Prologue, then the renamed *View Into the Future*, then Chapter One. **The tear is V9's Chapter 12.** New before it: the list (4), the Standard day (6), the house war (8), the rain (9), the gelato hunt (11). New near the end: Christmas (49). V8's Chapters 10 and 11 are joined [16].
+- **Almsgate Gardens** is seen alive by Silas on the gelato hunt, Saturday, October 28 [16].
+
 ### The ending
 - **V9 is the first book of a series.** Chapter Forty-Eight and the Epilogue keep their last lines. **The household never learns in V9 that Silas lived;** book two reveals it [15, item 3].
 - **The sealing is the price of Naomi's desk.** Silas works it out from the digest.
 - **Silas photographs the household** from Chapter Thirteen on [2g].
 
 ### Still open
-How many new pre-tear chapters there are, and which middle chapters are condensed [16]. Chapter numbers here are V8 numbers until that is settled.
+Chapter titles, chosen as each chapter is rewritten [14c]. **Chapter numbers in this Bible are V8 numbers** unless they say V9.
 
 ---
 
@@ -1198,7 +1206,8 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 
 **Workflow and file discipline:**
 
-- Manuscript is **split across two Google Docs** (the first hit the character limit, November 2026): **"[ V8 ] Novel - Part One"**, Doc ID `1MmQZYkMbxJoh5CswcTrzfY8YrEle1VxEVI7AoBbAwVI` (front matter through Chapter Thirty-One), and **"[ V8 ] Novel - Part Two"**, Doc ID `1trRe4UaRvguwVtMETLjgiMLuqQp7g5qu2bjjdhnNW98` (Chapter Thirty-Two onward; new chapters go here). *The Center Holds* reference draft (Parts One and Two) is a separate Doc, "The Center Holds part 1-2", ID `1IDGjCOJYnnsxn6WjxI9EN88UxcA09VKP1YFzxYleFMo`, beside the Voidheart profile (`1KqUHA-Ds2L_PFfRmxUOyjpNRbALHxPWjYCY01Jldni4`). **`read_file_content` returns the entire document** (~840k characters) to a local file — fetch **once per session** and slice locally rather than re-fetching. Beware: naive offset slicing can swallow an adjacent chapter, which caused a wrong word count for *Beneath the Tree* (reported 11,284; actual 8,125).
+- **V9 goes into four new Google Docs, which the author creates:** Part One (the Prologue, *View Into the Future*, V9 Chapters 1 to 12), Part Two (13 to 27), Part Three (28 to 40), Part Four (41 to 53 and the Epilogue). Google's limit is 1.02 million characters a doc. **The two V8 docs below stay unchanged as the reference copy.**
+- The V8 manuscript is **split across two Google Docs** (the first hit the character limit, November 2026): **"[ V8 ] Novel - Part One"**, Doc ID `1MmQZYkMbxJoh5CswcTrzfY8YrEle1VxEVI7AoBbAwVI` (front matter through Chapter Thirty-One), and **"[ V8 ] Novel - Part Two"**, Doc ID `1trRe4UaRvguwVtMETLjgiMLuqQp7g5qu2bjjdhnNW98` (Chapter Thirty-Two onward; new chapters go here). *The Center Holds* reference draft (Parts One and Two) is a separate Doc, "The Center Holds part 1-2", ID `1IDGjCOJYnnsxn6WjxI9EN88UxcA09VKP1YFzxYleFMo`, beside the Voidheart profile (`1KqUHA-Ds2L_PFfRmxUOyjpNRbALHxPWjYCY01Jldni4`). **`read_file_content` returns the entire document** (~840k characters) to a local file — fetch **once per session** and slice locally rather than re-fetching. Beware: naive offset slicing can swallow an adjacent chapter, which caused a wrong word count for *Beneath the Tree* (reported 11,284; actual 8,125).
 - One chapter per session-step; author approves before the next.
 - Each chapter delivered as its own new file in `Beta Chapters/`. **Superseded (v17):** the old "never overwrite a previously delivered file" rule now applies only until approval. On the author's explicit approval the Beta version overwrites the chapter in `Chapters/`; without that approval, ask first.
 - Critique flaws explicitly before rewriting; plot options as numbered lists.
@@ -1210,7 +1219,7 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 - **Hybrid V9 plan adopted (v19).** Chapter One revised now as the cinematic test case; Sections VII-c and VII-d apply to every new chapter; the full V9 cinematic line pass across the manuscript is deferred until the draft is complete.
 - **Chapter One — V9 cinematic pass, brought into `Chapters/`** (~9.0k, down from ~10.0k) at the author's request. Ends on a joke and a late laugh. **Formatting note:** its heading reads `# **CHAPTER ONE**` rather than the house form `# Chapter One`; left as the author wrote it.
   - **v22 fix:** the PR #3 merge had doubled `Chapters/Chapter 01.md` to 18,049 words. The duplicate (the same text without its heading and with blank lines) is removed; the file is byte-identical to the single 9,026-word V9 (`faedc61`).
-- **Prologue:** compression to a short in-world Network document **approved in principle (Fork A3). Not yet drafted.**
+- **Prologue: V9 version APPROVED (December 29, 2026),** `Chapters V9/00a-prologue.md`, about 570 words.
 - **Chapter Eight — REWRITTEN and approved** (~11.4k). Palms-open gesture appears here once, its only sanctioned use.
 - **Chapter Ten — REWRITTEN and approved** (~4.9k, short by design).
 - **Chapter Eleven — REWRITTEN and approved** (~7.7k).
@@ -1254,4 +1263,4 @@ Instances in Chapters 15 to 30 are **banked** in `Patches/v9_natural_speech_bank
 
 ---
 
-*End of Story Bible v36.*
+*End of Story Bible v37.*
