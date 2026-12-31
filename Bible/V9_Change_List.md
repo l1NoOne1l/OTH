@@ -109,39 +109,41 @@
 
 ## Chapter 2 (V9: Chapter 2)
 
+*Ticked items are in the Beta draft of December 31, 2026, which waits for the author's approval.*
+
 *From V9 Chapter 1:* the friends have already had a food argument that morning (french toast), and **Aiden owes a month of garlic knots at Gino's**. The knots get one nod, and the pineapple argument starts as round two.
 
 **What this chapter owes**
-- [ ] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
-- [ ] Hana's fig-and-honey gelato stays: it sets up the ordinary future. (3, item 2)
-- [ ] Needs a title and an opening that does not retell Chapter One. (14c, bank)
-- [ ] Hana goes home to a flat, not a dormitory. (S7)
+- [x] **Gino's,** owner Gino, *Gino's grandfather* on the sign. (2h)
+- [x] Hana's fig-and-honey gelato stays: it sets up the ordinary future. (3, item 2)
+- [x] Needs a title and an opening that does not retell Chapter One. (14c, bank)
+- [x] Hana goes home to a flat, not a dormitory. (S7)
 
 **Story fixes**
-- [ ] **Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2).** The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays *(17c, 1)*
+- [x] **Aiden's grandmother remembers Earth, which broke about two hundred years ago (Ch2).** The beach is a memory passed down through her family, older than she was. Her own ocean crossing on Areth stays *(17c, 1)*
 
 **Small slips**
-- [ ] *"The first one all day"* of Silas's laughs; in V9's Ch1 he laughs twice in class and smiles most of the way there → cut the count, or make it the first since Kevin that comes easily *(17c)*
-- [ ] He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) → What he hides is that he has already done it *(17c)*
-- [ ] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
-- [ ] The street guitarist is *she*, then *he* → *She* *(17c)*
+- [x] *"The first one all day"* of Silas's laughs; in V9's Ch1 he laughs twice in class and smiles most of the way there → cut the count, or make it the first since Kevin that comes easily *(17c)*
+- [x] He has not told Aiden he paid for the upgrade, but he told him he might (Ch1) → What he hides is that he has already done it *(17c)*
+- [x] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
+- [x] The street guitarist is *she*, then *he* → *She* *(17c)*
 
 **Brainstorm picks (author, December 31, 2026)**
-- [ ] **Title: *Double Order*.** Gino's knots, Kevin's doubled storage, and two secrets.
-- [ ] **Opens on the purchase, at lunch,** with Aiden two seats away. The question under the evening is whether Silas will tell them.
-- [ ] **The observatory at about half its length,** built on why he has avoided Earth for two years. New: a sign-up sheet by the door, booked weeks ahead, without his name on it.
-- [ ] **Thin spots:** the tower landing gets the full scene; the rest get a line or two. Every place stays, because Chapter 3 lists them. Hana catches him staring at the lamppost shadow and he lies.
-- [ ] **At the table:** Hana keeps count of the knots; the gelato clues; the beach, now thirdhand; Aiden steals off Silas's plate and nobody remarks on it; Hana asks about Kevin and Silas puts her off until Chapter 3.
-- [ ] **The gelato clues:** Hana remembers very little of what was around the shop. She was blind that day, so every clue is touch, sound or smell: **iron bars** under her hand (true), **running water** and **something baking** (both mislead Silas in V9's Chapter 11). Aiden says she is describing Gino's. **She tells them at the table that she was blind and lost;** the teasing stops for a moment, and she still wins.
-- [ ] **The guitarist:** Silas's fingers find the chord shapes against his leg. This plants that he can play. **Do not mention Aiden's grandmother's song here;** it belongs to the hotel guitar.
-- [ ] **All three walk Hana to the north gate shuttle,** with the campus lamps waking ahead of them. This is the lamp plant (15, item 7).
-- [ ] **Ends** late that night, when his storage request changes from *pending* to *opened*.
-- [ ] **Gino is a slim brown bear,** not tall, in an apron and a hat over his ordinary clothes. He should not take up much room or attention.
+- [x] **Title: *Double Order*.** Gino's knots, Kevin's doubled storage, and two secrets.
+- [x] **Opens on the purchase, at lunch,** with Aiden two seats away. The question under the evening is whether Silas will tell them.
+- [x] **The observatory at about half its length,** built on why he has avoided Earth for two years. New: a sign-up sheet by the door, booked weeks ahead, without his name on it.
+- [x] **Thin spots:** the tower landing gets the full scene; the rest get a line or two. Every place stays, because Chapter 3 lists them. Hana catches him staring at the lamppost shadow and he lies.
+- [x] **At the table:** Hana keeps count of the knots; the gelato clues; the beach, now thirdhand; Aiden steals off Silas's plate and nobody remarks on it; Hana asks about Kevin and Silas puts her off until Chapter 3.
+- [x] **The gelato clues:** Hana remembers very little of what was around the shop. She was blind that day, so every clue is touch, sound or smell: **iron bars** under her hand (true), **running water** and **something baking** (both mislead Silas in V9's Chapter 11). Aiden says she is describing Gino's. **She tells them at the table that she was blind and lost;** the teasing stops for a moment, and she still wins.
+- [x] **The guitarist:** Silas's fingers find the chord shapes against his leg. This plants that he can play. **Do not mention Aiden's grandmother's song here;** it belongs to the hotel guitar.
+- [x] **All three walk Hana to the north gate shuttle,** with the campus lamps waking ahead of them. This is the lamp plant (15, item 7).
+- [x] **Ends** late that night, when his storage request changes from *pending* to *opened*.
+- [x] **Gino is a slim brown bear,** not tall, in an apron and a hat over his ordinary clothes. He should not take up much room or attention.
 
 **Slips found in the brainstorm**
-- [ ] *"Thirty-one hours remaining"* → about thirty-seven at nine in the evening, if he filed mid-morning; recount for the hour of the last scene
-- [ ] *"The border is load-bearing"* and *"a load applied to a structure"* → retired word; new jokes
-- [ ] *"The keycard system"* at the tower → his tag
+- [x] *"Thirty-one hours remaining"* → about thirty-seven at nine in the evening, if he filed mid-morning; recount for the hour of the last scene
+- [x] *"The border is load-bearing"* and *"a load applied to a structure"* → retired word; new jokes
+- [x] *"The keycard system"* at the tower → his tag
 
 **Keep:** Hana winning the argument about the gelato.
 
