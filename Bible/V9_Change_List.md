@@ -14,7 +14,8 @@
 - [ ] Names, looks and colors, from `V9_Replacement_Lists.md`
 - [ ] Announced speech, bare replies and recaps, from `Patches/v9_natural_speech_bank_v1.md`
 - [ ] Contrast-corrections and pets, hand-checked
-- [ ] **The Ray's full name is the Empowering Light Ray** (author, December 31, 2026). Say it in full the first time it comes up in a chapter, then *the Ray*.
+- [ ] **The Ray's full name is the Empowering Light Ray** (author, December 31, 2026). Say it in full the first time it comes up in a chapter, then *the Ray*. The Prologue names it too.
+- [ ] **Nature's Blessings** (from the author's own first V8, December 31, 2026): the world's natural wonders that nobody made. The Tree of Sovereignty is one, and the Ray is another. Mentioned once in V9 Chapter 1; use it lightly.
 - [ ] **Silas's coloring blends** (author, December 31, 2026): cream turning gradually to dark purple at the muzzle and ears, dark purple hair, a purple tail fading to a cream tip. Void is **in his blood**, and the glow came from the leaf.
 - [ ] **How magic looks (author's two reference photos, December 29, 2026).** *Casting:* light lies over the caster's hands and forearms like a translucent second skin, brightest along the fingers and edges. It starts white with faint shifting colors in it, then takes the spell's color. *Void:* a round black center with a dark violet rim, drinking and bending the light around it, inside a loose bright tangle of white and violet filaments that throws thin rays. V9 Chapter 1 shows both. The rules are in the Bible's Magic System (v35).
 - [ ] The line pass (Plan, Section 11) and the length rule (Section 15, item 2)

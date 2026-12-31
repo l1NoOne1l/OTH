@@ -378,7 +378,7 @@ The plaza was filled past its edges, children up on their parents' shoulders, ev
 
 And then a leaf stopped.
 
-High up over the plaza, one of them simply halted and hung there, and a sound went through all those thousands of people at once. It began to rise. Out of the sky, from a source no one has ever traced, came the Empowering Light Ray. That's its name in the schoolbooks. I had colored it in with a yellow crayon when I was seven. Everybody around me just screamed, "The Ray!" and it came down to meet the leaf, a beam of blinding gold, and struck it, and turned every face in the plaza the same color for the space of one held breath. The purple burned off it. What was left was a gold I have never seen since, alive and glittering, with whole galaxies turning over in the grain of it.
+High up over the plaza, one of them simply halted and hung there, and a sound went through all those thousands of people at once. It began to rise. Out of the sky, from a source no one has ever traced, came the Empowering Light Ray. That's its name in the schoolbooks, which list it under Nature's Blessings, on the page after the Tree. I had colored it in with a yellow crayon when I was seven. Everybody around me just screamed, "The Ray!" and it came down to meet the leaf, a beam of blinding gold, and struck it, and turned every face in the plaza the same color for the space of one held breath. The purple burned off it. What was left was a gold I have never seen since, alive and glittering, with whole galaxies turning over in the grain of it.
 
 That much, people had at least heard of.
 
