@@ -151,21 +151,35 @@
 
 ## Chapter 3 (V9: Chapter 3)
 
+*Ticked items are in the Beta draft of January 2, 2027 (**Hot and Cold**), which waits for the author's approval.*
+
 **What this chapter owes**
-- [ ] *Mr. Vossworth* in the Network letter. (2h)
-- [ ] **Kevin's collar reads KEVIN,** not *K. VALE*. (2k)
-- [ ] The gelato comes back here. (3, item 2)
-- [ ] Long chapter whose question changes: check for a break, with the author's approval. (6)
-- [ ] Give the opening scene one simple emotional question. (6)
+- [x] *Mr. Vossworth* in the Network letter. (2h)
+- [x] **Kevin's collar reads KEVIN,** not *K. VALE*. (2k)
+- [x] The gelato comes back here. (3, item 2)
+- [x] Long chapter whose question changes: check for a break, with the author's approval. (6)
+- [x] Give the opening scene one simple emotional question. (6)
 
 **Story fixes**
-- [ ] **Kevin's deleted photos come back with the upgrade (Ch3).** The Network never really deleted them; it kept them until someone paid *(17c, 5)*
+- [x] **Kevin's deleted photos come back with the upgrade (Ch3).** The Network never really deleted them; it kept them until someone paid *(17c, 5)*
 
 **Small slips**
-- [ ] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
-- [ ] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
-- [ ] The court goes to *"maximum,"* then rises again → Near maximum the first time *(17c)*
-- [ ] Hana finds a signal that is **not** Void, then one that matches Silas's Void, both called the same → She separates the two and says which one came back *(17c)*
+- [x] The Exhibition is *"six weeks out"*; in V9 it is under four weeks from Chapter One (Sep 27 to Oct 22), and Silas submits on Oct 4 → *"Four weeks out"*; submissions close in about two weeks *(17c)*
+- [x] Court six was mentioned *"at breakfast"*; it was on the walk. Kevin's *"twelve hours"* is nearly a day → *"This morning"*; *"a day after"* *(17c)*
+- [x] The court goes to *"maximum,"* then rises again → Near maximum the first time *(17c)*
+- [x] Hana finds a signal that is **not** Void, then one that matches Silas's Void, both called the same → She separates the two and says which one came back *(17c)*
+
+**Brainstorm picks (author, January 2, 2027):** A2, B1, C2, D2, E1, F2, all of G, H2, I1. Aiden is mildly hurt by the lie, and the reader must be able to see it; it is settled on the court. Silas mentions the midnight *OPENED* in passing, while they are busy with the map.
+
+**How Hana learns to find thin spots (author, January 2, 2027)**
+- In Chapter 3 her eyes cannot see them at all. Silas says *cold*, and she marks what her eyes were recording at that second and place. It works like teaching her eyes what to look for.
+- **It has to move a step at a time before the tear.** At first he calls and she scans; then she starts to find them herself and sometimes needs him to confirm. Show a step in V9 Chapters 5 to 12 wherever a thin spot appears.
+- **Why it matters:** when the tear takes Silas, she has lost the person who confirms it and has to do it alone.
+- [ ] V9 Chapters 5, 7, 10 and 12: check every line where she detects an anomaly against this
+
+**The chalk map (author, January 2, 2027)**
+- A map of the campus with every thin spot on it: a circle, how cold out of ten, and the time. It is drawn on the terrace floor and washed away in the same scene; she keeps it in her eyes.
+- **Keep it different from the Barren map** (V8 Ch23; V9 Chapter 27), which shows people and things taken by the tears, is on paper, hangs on a wall and stays up. Scarlett marks that one with chalk crosses; consider another marker in V9.
 
 ## Chapter 4 (V9: Chapter 5)
 
