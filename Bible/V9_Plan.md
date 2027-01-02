@@ -875,7 +875,9 @@ Gathered from every earlier reply, patch, log entry and pull request, so nothing
 
 **Until a chapter is rewritten, the plan, the calendar and the lists keep using V8's numbers.** The change list shows both. **Watch out:** from Chapter 5 on, a V9 number and the same V8 number are different chapters.
 
-**WHERE THE PASS STANDS (December 31, 2026):** the Prologue and Chapter 1 are approved. **Chapter 2 is next.** One pull request per chapter.
+**WHERE THE PASS STANDS (January 2, 2027):** the Prologue and Chapters 1 and 2 are approved. **Chapter 3 is next.** One pull request per chapter.
+
+**More time together (author, January 2, 2027).** Chapter 2 worked because it lets the reader bond with the trio. Build on it in the chapters that follow: more time for Silas and Aiden, Silas and Hana, or all three.
 
 **HOW THE PASS RUNS (ruled December 29, 2026).**
 

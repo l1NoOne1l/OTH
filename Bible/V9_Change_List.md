@@ -109,7 +109,9 @@
 
 ## Chapter 2 (V9: Chapter 2)
 
-*Ticked items are in the Beta draft of December 31, 2026, which waits for the author's approval.*
+*APPROVED by the author, January 2, 2027; the chapter is `Chapters V9/Chapter 02.md`.*
+
+*New on the page, for later chapters to respect:* the lamp race (the campus lamps answer to footsteps, so Silas floats past them); Aiden pockets a bit of gravel from Silas's ruff; Hana's helpless hyena laugh, which she hates; she was blind for seven weeks, between March and May; Hana counts a month of knots as thirty orders, so Aiden pays until April 18th; Silas's grandmother taught him guitar; he left the message box empty on Kevin's upgrade. **Promised for "tomorrow":** the Kevin story, and by implication the lamppost; Aiden's chain (*"Bring a helmet"*).
 
 *From V9 Chapter 1:* the friends have already had a food argument that morning (french toast), and **Aiden owes a month of garlic knots at Gino's**. The knots get one nod, and the pineapple argument starts as round two.
 
